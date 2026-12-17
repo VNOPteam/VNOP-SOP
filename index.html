@@ -22215,13 +22215,25 @@ window.SOP_PAYLOAD = {
    "id": "SOP-021",
    "cat": "request",
    "title": {
-    "en": "Free Cancellation for VCC-Paid Bookings"
+    "en": "Free Cancellation for VCC-Paid Bookings",
+    "vi": "Hủy miễn phí booking thanh toán bằng VCC",
+    "ko": "VCC 결제 예약의 무료 취소 처리",
+    "ja": "VCC決済予約の無料キャンセル対応",
+    "zh": "VCC支付订单的免费取消处理"
    },
    "summary": {
-    "en": "Cancel the VCC and recover any amount already paid when a VCC booking is cancelled free of charge."
+    "en": "Cancel the VCC and recover any amount already paid when a VCC booking is cancelled free of charge.",
+    "vi": "Hủy VCC và thu hồi số tiền đã thanh toán khi booking VCC được hủy miễn phí.",
+    "ko": "VCC 예약이 무료 취소되는 경우 VCC를 취소하고 이미 지급된 금액을 회수합니다.",
+    "ja": "VCC予約が無料キャンセルとなる場合、VCCを取り消し、支払済みの金額を回収します。",
+    "zh": "当VCC订单免费取消时，取消VCC并追回已支付的款项。"
    },
    "purpose": {
-    "en": "To ensure that the hotel cannot charge the VCC, or that any amount already collected is refunded, for bookings approved for free cancellation."
+    "en": "To ensure that the hotel cannot charge the VCC, or that any amount already collected is refunded, for bookings approved for free cancellation.",
+    "vi": "Đảm bảo khách sạn không charge được VCC, hoặc phải hoàn lại tiền, đối với booking đã được đồng ý hủy miễn phí.",
+    "ko": "무료 취소가 승인된 예약에 대해 호텔이 VCC를 청구하지 못하도록 하거나, 이미 수취한 금액은 환불받도록 합니다.",
+    "ja": "無料キャンセルが承認された予約について、ホテルがVCCに請求できないようにし、受領済みの金額がある場合は返金されるようにします。",
+    "zh": "对于已获准免费取消的订单，确保酒店无法扣取VCC，或退还已收取的款项。"
    },
    "tags": [
     "VCC",
@@ -22351,6 +22363,486 @@ window.SOP_PAYLOAD = {
       "lines": [
        "Do not treat the case as completed until the VCC has been cancelled.",
        "Record in the booking: who approved the cancellation, the date, and the amount to be refunded or deducted."
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Áp dụng cho booking có payment type là VCC và được hủy miễn phí, trước hoặc sau cancellation deadline."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Kiểm tra booking, đổi giá, hủy VCC, yêu cầu khách sạn refund, báo team Kế toán."
+       ],
+       [
+        "Kế toán",
+        "Hỗ trợ refund, cập nhật deduction list, theo dõi và thực hiện deduct, gửi mail yêu cầu refund."
+       ],
+       [
+        "SCM",
+        "Làm việc lại với khách sạn khi Kế toán escalate."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Hủy trước cancellation deadline"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Hệ thống tự động đổi giá và tự động cancel VCC. Khách sạn không charge được VCC này nữa."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Đã qua deadline, khách sạn đồng ý FOC CXL"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Lưu email hoặc xác nhận đồng ý hủy miễn phí của khách sạn.",
+       "Kiểm tra khách sạn đã charge VCC chưa, hoặc OMH đã chuyển khoản cho khách sạn chưa.",
+       "Hủy booking.",
+       "Đổi giá về 0 (buying và selling).",
+       "BẮT BUỘC hủy VCC thủ công.",
+       "Bấm F5, kiểm tra trạng thái VCC là Fully Cancelled.",
+       "Nếu khách sạn đã charge hoặc OMH đã thanh toán, làm tiếp Trường hợp C."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "Quan trọng",
+      "lines": [
+       "Nếu không hủy VCC mà thẻ còn hạn, khách sạn vẫn có thể charge, dù đã đồng ý hủy miễn phí."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp C: Khách sạn đã charge VCC hoặc OMH đã chuyển khoản"
+     },
+     {
+      "t": "para",
+      "text": "VNOP gửi email cho khách sạn, CC team Kế toán, yêu cầu refund số tiền đã nhận."
+     },
+     {
+      "t": "h",
+      "text": "C1. Khách sạn đồng ý refund"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Cung cấp thông tin để khách sạn refund.",
+       "Chỉ đóng case khi Kế toán xác nhận đã nhận được tiền."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "C2. Khách sạn không refund, yêu cầu giữ tiền để deduct"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Lấy email xác nhận của khách sạn đồng ý deduct.",
+       "Báo Kế toán để cập nhật deduction list.",
+       "Kế toán theo dõi, làm việc với khách sạn để chọn future booking và deduct.",
+       "Nếu trong 3–6 tháng không có future booking để deduct, Kế toán gửi email yêu cầu khách sạn refund cho OMH.",
+       "Nếu khách sạn không phản hồi hoặc không đồng ý, Kế toán escalate cho SCM để làm việc lại với khách sạn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Không coi case là xong khi VCC chưa cancel.",
+       "Ghi vào booking: người đồng ý hủy, ngày, số tiền cần refund hoặc deduct."
+      ]
+     }
+    ],
+    "ko": [
+     {
+      "t": "h",
+      "text": "적용 범위"
+     },
+     {
+      "t": "para",
+      "text": "결제 유형이 VCC이며 취소 마감일 전 또는 후에 무료로 취소되는 예약에 적용됩니다."
+     },
+     {
+      "t": "h",
+      "text": "역할과 책임"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "예약 확인, 요금 변경, VCC 취소, 호텔에 환불 요청, 회계팀에 통보."
+       ],
+       [
+        "회계팀",
+        "환불 지원, 공제 목록(deduction list) 업데이트, 공제 추적 및 실행, 환불 요청 메일 발송."
+       ],
+       [
+        "SCM",
+        "회계팀이 에스컬레이션하면 호텔과 다시 협의."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 처리 절차"
+     },
+     {
+      "t": "h",
+      "text": "케이스 A: 취소 마감일 전 취소"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "시스템이 자동으로 요금을 변경하고 VCC를 취소합니다. 호텔은 해당 VCC를 더 이상 청구할 수 없습니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "케이스 B: 마감일이 지났으나 호텔이 무료 취소(FOC CXL)를 승인한 경우"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "호텔의 무료 취소 승인 이메일 또는 확인 내용을 보관합니다.",
+       "호텔이 이미 VCC를 청구했는지, 또는 OMH가 호텔에 계좌 이체로 지급했는지 확인합니다.",
+       "예약을 취소합니다.",
+       "요금을 0으로 변경합니다(buying 및 selling).",
+       "VCC를 수동으로 취소합니다. 이 단계는 필수입니다.",
+       "페이지를 새로고침(F5)하고 VCC 상태가 Fully Cancelled인지 확인합니다.",
+       "호텔이 이미 VCC를 청구했거나 OMH가 이미 지급한 경우, 케이스 C를 진행합니다."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "중요",
+      "lines": [
+       "VCC를 취소하지 않고 카드가 유효한 경우, 호텔이 무료 취소를 승인했더라도 여전히 청구할 수 있습니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "케이스 C: 호텔이 VCC를 청구했거나 OMH가 계좌 이체로 지급한 경우"
+     },
+     {
+      "t": "para",
+      "text": "VNOP는 회계팀을 참조(CC)하여 호텔에 이메일을 보내 수취한 금액의 환불을 요청합니다."
+     },
+     {
+      "t": "h",
+      "text": "C1. 호텔이 환불에 동의하는 경우"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "호텔이 환불하는 데 필요한 정보를 제공합니다.",
+       "회계팀이 입금을 확인한 후에만 케이스를 종료합니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "C2. 호텔이 환불하지 않고 공제용으로 금액 보유를 요청하는 경우"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "호텔이 공제에 동의한다는 확인 이메일을 받습니다.",
+       "회계팀에 알려 공제 목록(deduction list)을 업데이트하도록 합니다.",
+       "회계팀이 이를 추적하고 호텔과 협의하여 향후 예약을 선택해 공제합니다.",
+       "3~6개월 내에 공제할 향후 예약이 없으면, 회계팀이 호텔에 이메일을 보내 OMH로의 환불을 요청합니다.",
+       "호텔이 응답하지 않거나 동의하지 않으면, 회계팀이 SCM에 에스컬레이션하여 호텔과 다시 협의합니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "참고 사항"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "VCC가 취소되기 전까지는 케이스를 완료로 처리하지 않습니다.",
+       "예약에 취소 승인자, 날짜, 환불 또는 공제할 금액을 기록합니다."
+      ]
+     }
+    ],
+    "ja": [
+     {
+      "t": "h",
+      "text": "適用範囲"
+     },
+     {
+      "t": "para",
+      "text": "支払タイプがVCCで、キャンセル期限の前後を問わず無料でキャンセルされる予約に適用します。"
+     },
+     {
+      "t": "h",
+      "text": "役割と責任"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "予約の確認、料金の変更、VCCの取り消し、ホテルへの返金依頼、経理チームへの連絡。"
+       ],
+       [
+        "経理チーム",
+        "返金の支援、相殺リスト(deduction list)の更新、相殺の追跡と実施、返金依頼メールの送付。"
+       ],
+       [
+        "SCM",
+        "経理チームからエスカレーションされた場合、ホテルと再交渉。"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 手順"
+     },
+     {
+      "t": "h",
+      "text": "ケースA：キャンセル期限前のキャンセル"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "システムが自動的に料金を変更し、VCCを取り消します。ホテルはこのVCCに請求できなくなります。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "ケースB：期限を過ぎているが、ホテルが無料キャンセル(FOC CXL)を承認した場合"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "ホテルが無料キャンセルを承認したことを示すメールまたは確認を保存します。",
+       "ホテルがすでにVCCに請求していないか、またはOMHが銀行振込でホテルに支払済みでないかを確認します。",
+       "予約をキャンセルします。",
+       "料金を0に変更します(buyingとsellingの両方)。",
+       "VCCを手動で取り消します。この手順は必須です。",
+       "ページを更新(F5)し、VCCのステータスがFully Cancelledであることを確認します。",
+       "ホテルがすでにVCCに請求済み、またはOMHが支払済みの場合は、ケースCに進みます。"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "重要",
+      "lines": [
+       "VCCを取り消さず、カードが有効なままの場合、ホテルは無料キャンセルを承認した後でも請求できます。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "ケースC：ホテルがVCCに請求した、またはOMHが銀行振込で支払った場合"
+     },
+     {
+      "t": "para",
+      "text": "VNOPは経理チームをCCに入れてホテルにメールを送り、受領した金額の返金を依頼します。"
+     },
+     {
+      "t": "h",
+      "text": "C1. ホテルが返金に同意する場合"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "ホテルが返金するために必要な情報を提供します。",
+       "経理チームが入金を確認してから、ケースをクローズします。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "C2. ホテルが返金せず、相殺のために金額を保持したい場合"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "ホテルが相殺に同意する旨の確認メールを取得します。",
+       "経理チームに連絡し、相殺リスト(deduction list)を更新してもらいます。",
+       "経理チームが追跡し、ホテルと調整して今後の予約を選び、相殺します。",
+       "3～6か月以内に相殺できる今後の予約がない場合、経理チームがホテルにメールでOMHへの返金を依頼します。",
+       "ホテルが返信しない、または同意しない場合、経理チームはSCMにエスカレーションし、ホテルと再交渉します。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "注意事項"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "VCCが取り消されるまで、ケースを完了とみなさないでください。",
+       "予約に、キャンセル承認者、日付、返金または相殺する金額を記録します。"
+      ]
+     }
+    ],
+    "zh": [
+     {
+      "t": "h",
+      "text": "适用范围"
+     },
+     {
+      "t": "para",
+      "text": "适用于支付类型为VCC、在取消截止时间之前或之后免费取消的订单。"
+     },
+     {
+      "t": "h",
+      "text": "职责分工"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "检查订单、修改价格、取消VCC、要求酒店退款、通知财务团队。"
+       ],
+       [
+        "财务团队",
+        "协助退款、更新抵扣清单(deduction list)、跟进并执行抵扣、发送退款要求邮件。"
+       ],
+       [
+        "SCM",
+        "财务团队升级处理后，与酒店重新沟通。"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 处理流程"
+     },
+     {
+      "t": "h",
+      "text": "情况A：在取消截止时间前取消"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "系统会自动修改价格并取消VCC。酒店无法再扣取该VCC。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "情况B：已过截止时间，但酒店同意免费取消(FOC CXL)"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "保存酒店同意免费取消的邮件或确认记录。",
+       "检查酒店是否已扣取VCC，或OMH是否已通过银行转账向酒店付款。",
+       "取消订单。",
+       "将价格改为0(buying和selling)。",
+       "手动取消VCC。此步骤为必须执行。",
+       "刷新页面(F5)，确认VCC状态为Fully Cancelled。",
+       "如果酒店已扣取VCC或OMH已付款，请继续处理情况C。"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "重要",
+      "lines": [
+       "如果未取消VCC且卡仍在有效期内，即使酒店已同意免费取消，仍可能扣款。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "情况C：酒店已扣取VCC，或OMH已通过银行转账付款"
+     },
+     {
+      "t": "para",
+      "text": "VNOP向酒店发送邮件并抄送财务团队，要求退还已收款项。"
+     },
+     {
+      "t": "h",
+      "text": "C1. 酒店同意退款"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "向酒店提供退款所需的信息。",
+       "财务团队确认到账后方可结案。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "C2. 酒店不退款，要求保留款项用于抵扣"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "取得酒店同意抵扣的确认邮件。",
+       "通知财务团队更新抵扣清单(deduction list)。",
+       "财务团队跟进，并与酒店协商选择未来订单进行抵扣。",
+       "如果3–6个月内没有可抵扣的未来订单，财务团队发邮件要求酒店向OMH退款。",
+       "如果酒店不回复或不同意，财务团队升级至SCM，与酒店重新沟通。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "备注"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "VCC未取消前，不得视为处理完成。",
+       "在订单中记录：同意取消的人员、日期、需退款或抵扣的金额。"
       ]
      }
     ]
