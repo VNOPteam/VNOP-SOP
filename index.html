@@ -27585,6 +27585,953 @@ window.SOP_PAYLOAD = {
      }
     ]
    }
+  },
+  {
+   "id": "SOP-022",
+   "cat": "finance",
+   "title": {
+    "en": "Modetour: Register the Selling Rate (Land Cost)",
+    "vi": "Modetour: Đăng ký Selling Rate (Land Cost)",
+    "ko": "모두투어: 판매가(지상비) 등록",
+    "ja": "Modetour：販売価格（地上費）の登録",
+    "zh": "Modetour：登记销售价格（地接费）"
+   },
+   "summary": {
+    "en": "Register the land cost per person for every Modetour booking on the Modetour extranet, at least 14 days before check-in.",
+    "vi": "Đăng ký land cost mỗi khách cho từng booking Modetour trên Modetour extranet, chậm nhất 14 ngày trước check-in.",
+    "ko": "모두투어 예약마다 1인당 지상비를 체크인 14일 전까지 모두투어 extranet에 등록합니다.",
+    "ja": "Modetourの予約ごとに、1名あたりの地上費をチェックインの14日前までにModetourエクストラネットへ登録します。",
+    "zh": "在入住日至少14天前，将每个Modetour订单的每人地接费登记到Modetour外网系统。"
+   },
+   "purpose": {
+    "en": "To register the selling price (land cost) per person of each Modetour booking on the Modetour extranet. If a booking is not registered, OMH will not receive the payment from the AGT.",
+    "vi": "Đăng ký selling price (land cost) trên mỗi khách của từng booking Modetour lên Modetour extranet. Booking không được đăng ký thì OMH sẽ không nhận được thanh toán từ AGT.",
+    "ko": "모두투어 예약의 1인당 판매가(지상비)를 모두투어 extranet에 등록합니다. 등록하지 않으면 OMH는 AGT로부터 대금을 받을 수 없습니다.",
+    "ja": "Modetourの各予約の1名あたりの販売価格（地上費）をModetourエクストラネットに登録します。登録されない場合、OMHはAGTから支払いを受けられません。",
+    "zh": "将每个Modetour订单的每人销售价格（地接费）登记到Modetour外网系统。如未登记，OMH将无法从AGT收到款项。"
+   },
+   "tags": [
+    "Modetour",
+    "land cost",
+    "selling rate",
+    "extranet",
+    "모두투어"
+   ],
+   "version": "1.0",
+   "effective": "17-Dec-2026",
+   "by": "Operation",
+   "body": {
+    "en": [
+     {
+      "t": "h",
+      "text": "Scope"
+     },
+     {
+      "t": "para",
+      "text": "Applies to all bookings of the seller Modetour. Modetour (AGT) creates the booking in ELLIS; VNOP only registers its price."
+     },
+     {
+      "t": "para",
+      "text": "VNOP took over this task from the KR team in November 2026."
+     },
+     {
+      "t": "h",
+      "text": "Frequency and Deadline"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Do the task once a day.",
+       "Each booking must be registered at least 2 weeks (14 days) before its check-in date."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Procedure"
+     },
+     {
+      "t": "h",
+      "text": "Step 1 – Find the bookings to register"
+     },
+     {
+      "t": "para",
+      "text": "In ELLIS, list the bookings of the seller Modetour whose check-in is within the next 2 weeks and that are not registered yet."
+     },
+     {
+      "t": "h",
+      "text": "Step 2 – Get the Modetour booking number"
+     },
+     {
+      "t": "para",
+      "text": "Open the booking and take the number from the Special Request (e.g. JHA623ZEWL)."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Number missing (the AGT forgot to add it): do not guess. Email the AGT for the correct number, then continue."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Step 3 – Calculate the land cost per person"
+     },
+     {
+      "t": "para",
+      "text": "Land cost per person = total booking amount in ELLIS ÷ number of guests"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Use the total amount of the booking; do not split by room.",
+       "All Modetour bookings are in KRW, so no currency conversion.",
+       "Small remainder (about KRW 1–3): always adjust down, never up, so the total never exceeds the booking amount."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Example (illustrative figures): KRW 1,000,000 ÷ 3 guests = 333,333.33 → enter KRW 333,333 (not 333,334)."
+     },
+     {
+      "t": "h",
+      "text": "Step 4 – Register on the Modetour extranet"
+     },
+     {
+      "t": "para",
+      "text": "Log in at https://xcrs-www.modetour.com/login with the ID and password from your team lead, select the company 오마이호텔앤코 and click [Select]."
+     },
+     {
+      "t": "h",
+      "text": "4.1 Find the booking"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Go to Group Mgmt > Booking Mgmt > Booking Search (단체관리 > 예약관리 > 예약조회).",
+       "Departure date = check-in date of the ELLIS booking.",
+       "Product code = Modetour booking number from the Special Request.",
+       "Click [Search] (검색). Exactly one booking should come back.",
+       "Right-click the booking and choose Land Cost Registration (지상비등록)."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "No booking or several bookings in the results: check with the Modetour PIC before registering anything."
+     },
+     {
+      "t": "h",
+      "text": "4.2 Fill in the Land Cost screen"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Field",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Arrangement Type",
+        "Land Cost (지상비)"
+       ],
+       [
+        "Currency",
+        "KRW (₩)"
+       ],
+       [
+        "Land cost per person",
+        "Total ÷ number of guests (Step 3)"
+       ],
+       [
+        "Payment Type",
+        "Bank (은행)"
+       ],
+       [
+        "Purchase Remarks",
+        "OMH booking number (e.g. K26100210880H01)"
+       ],
+       [
+        "Applicable Passengers",
+        "Tick the guests of this booking (match by name)"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "Important",
+      "lines": [
+       "Passengers cannot be changed after saving. Check the number of guests, their names and the unit price before you click [Save] (저장)."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Step 5 – When the system will not accept the amount"
+     },
+     {
+      "t": "para",
+      "text": "The division can be correct and the system may still refuse to save, because the total land cost is higher than the booking amount on the Modetour side."
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Do not force it.",
+       "Email the AGT with the booking details and the error, and ask them to correct the data on their extranet.",
+       "The AGT corrects the data and replies by email.",
+       "After the reply, repeat Step 4 for this booking."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Keep track of these bookings until they are registered: there is no payment until then, and the 2-week deadline still counts."
+     },
+     {
+      "t": "h",
+      "text": "Daily Checklist"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "Checked all bookings with check-in within the next 2 weeks.",
+       "Emailed the AGT for bookings missing the Modetour booking number.",
+       "Unit price is correct (KRW, rounded down) and the right guests are ticked before saving.",
+       "Bookings with an amount error have been emailed to the AGT and are being tracked."
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Áp dụng cho mọi booking của seller Modetour. Modetour (AGT) tạo booking trên ELLIS, VNOP chỉ đăng ký giá."
+     },
+     {
+      "t": "para",
+      "text": "VNOP tiếp nhận task này từ KR team từ tháng 11-2026."
+     },
+     {
+      "t": "h",
+      "text": "Tần suất và deadline"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Làm mỗi ngày 1 lần.",
+       "Mỗi booking phải được đăng ký chậm nhất 2 tuần (14 ngày) trước ngày check-in."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tìm booking cần đăng ký"
+     },
+     {
+      "t": "para",
+      "text": "Trên ELLIS, lọc các booking của seller Modetour có check-in trong 2 tuần tới và chưa được đăng ký."
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Lấy Modetour booking number"
+     },
+     {
+      "t": "para",
+      "text": "Mở booking, lấy số trong Special Request (ví dụ: JHA623ZEWL)."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thiếu số (AGT quên ghi): không đoán, gửi email hỏi AGT số đúng rồi mới làm tiếp."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Tính land cost mỗi khách"
+     },
+     {
+      "t": "para",
+      "text": "Land cost / khách = tổng tiền booking trên ELLIS ÷ số khách"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Dùng tổng tiền của booking, không chia theo phòng.",
+       "Tất cả booking Modetour là KRW, không cần đổi ngoại tệ.",
+       "Có số lẻ (khoảng 1–3 KRW): luôn làm tròn xuống, không làm tròn lên, để tổng không vượt tiền booking."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Ví dụ (số minh họa): 1,000,000 KRW ÷ 3 khách = 333,333.33 → nhập 333,333 KRW (không nhập 333,334)."
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Đăng ký trên Modetour extranet"
+     },
+     {
+      "t": "para",
+      "text": "Đăng nhập https://xcrs-www.modetour.com/login bằng ID và password do team lead cung cấp, chọn company 오마이호텔앤코 rồi bấm [Select]."
+     },
+     {
+      "t": "h",
+      "text": "4.1 Tìm booking"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Vào Group Mgmt > Booking Mgmt > Booking Search (단체관리 > 예약관리 > 예약조회).",
+       "Departure date = ngày check-in của booking trên ELLIS.",
+       "Product code = Modetour booking number trong Special Request.",
+       "Bấm [Search] (검색). Kết quả phải ra đúng 1 booking.",
+       "Click chuột phải vào booking, chọn Land Cost Registration (지상비등록)."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Không ra booking nào hoặc ra nhiều booking: hỏi Modetour PIC trước khi đăng ký."
+     },
+     {
+      "t": "h",
+      "text": "4.2 Nhập thông tin Land Cost"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Trường",
+       "Giá trị nhập"
+      ],
+      "rows": [
+       [
+        "Arrangement Type",
+        "Land Cost (지상비)"
+       ],
+       [
+        "Currency",
+        "KRW (₩)"
+       ],
+       [
+        "Land cost per person",
+        "Tổng tiền ÷ số khách (Bước 3)"
+       ],
+       [
+        "Payment Type",
+        "Bank (은행)"
+       ],
+       [
+        "Purchase Remarks",
+        "OMH booking number (ví dụ: K26100210880H01)"
+       ],
+       [
+        "Applicable Passengers",
+        "Tick đúng khách của booking này (đối chiếu theo tên)"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "Quan trọng",
+      "lines": [
+       "Sau khi Save thì không đổi được danh sách khách. Kiểm tra số khách, tên khách và đơn giá trước khi bấm [Save] (저장)."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Khi hệ thống không cho lưu số tiền"
+     },
+     {
+      "t": "para",
+      "text": "Có trường hợp chia đúng nhưng hệ thống vẫn từ chối, do tổng land cost cao hơn tiền booking bên Modetour."
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Không cố nhập để lưu.",
+       "Gửi email cho AGT kèm thông tin booking và lỗi, đề nghị AGT sửa data trên extranet của họ.",
+       "AGT sửa xong sẽ email trả lời.",
+       "Nhận được trả lời thì làm lại Bước 4."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Theo dõi các booking này đến khi đăng ký xong: chưa đăng ký thì chưa được thanh toán, và deadline 2 tuần vẫn tính."
+     },
+     {
+      "t": "h",
+      "text": "Checklist hằng ngày"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "Đã kiểm tra các booking check-in trong 2 tuần tới.",
+       "Booking thiếu Modetour booking number đã gửi email hỏi AGT.",
+       "Đơn giá đúng (KRW, làm tròn xuống) và tick đúng khách trước khi Save.",
+       "Booking bị lỗi số tiền đã gửi email AGT và đang được theo dõi."
+      ]
+     }
+    ],
+    "ko": [
+     {
+      "t": "h",
+      "text": "적용 범위"
+     },
+     {
+      "t": "para",
+      "text": "셀러 모두투어의 모든 예약에 적용됩니다. 예약은 모두투어(AGT)가 ELLIS에 생성하며, VNOP는 가격만 등록합니다."
+     },
+     {
+      "t": "para",
+      "text": "VNOP는 2026년 11월부터 KR 팀에게서 이 업무를 인수했습니다."
+     },
+     {
+      "t": "h",
+      "text": "수행 주기 및 마감"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "하루에 한 번 수행합니다.",
+       "모든 예약은 체크인 날짜 최소 2주(14일) 전까지 등록해야 합니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 처리 절차"
+     },
+     {
+      "t": "h",
+      "text": "1단계 – 등록 대상 예약 찾기"
+     },
+     {
+      "t": "para",
+      "text": "ELLIS에서 셀러 모두투어의 예약 중 체크인이 2주 이내이며 아직 등록되지 않은 예약을 조회합니다."
+     },
+     {
+      "t": "h",
+      "text": "2단계 – 모두투어 예약번호 확인"
+     },
+     {
+      "t": "para",
+      "text": "예약을 열고 Special Request에서 번호를 확인합니다(예: JHA623ZEWL)."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "번호가 없는 경우(AGT가 누락): 추측하지 말고 AGT에 이메일로 정확한 번호를 요청한 후 진행합니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "3단계 – 1인당 지상비 계산"
+     },
+     {
+      "t": "para",
+      "text": "1인당 지상비 = ELLIS 예약 총액 ÷ 투숙객 수"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "예약 총액을 사용하며, 객실별로 나누지 않습니다.",
+       "모든 모두투어 예약은 KRW이므로 환전이 필요 없습니다.",
+       "소액의 나머지(약 1–3원)는 항상 내림 처리하여 총액이 예약 금액을 넘지 않도록 합니다."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "예시(가상 수치): 1,000,000원 ÷ 3명 = 333,333.33 → 333,333원 입력(333,334원 아님)."
+     },
+     {
+      "t": "h",
+      "text": "4단계 – 모두투어 extranet에 등록"
+     },
+     {
+      "t": "para",
+      "text": "https://xcrs-www.modetour.com/login 에 팀 리드에게 받은 ID와 비밀번호로 로그인한 후, 업체 오마이호텔앤코를 선택하고 [Select]를 클릭합니다."
+     },
+     {
+      "t": "h",
+      "text": "4.1 예약 조회"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "단체관리 > 예약관리 > 예약조회 메뉴로 이동합니다.",
+       "출발일 = ELLIS 예약의 체크인 날짜.",
+       "상품코드 = Special Request의 모두투어 예약번호.",
+       "[검색]을 클릭합니다. 예약이 정확히 1건 조회되어야 합니다.",
+       "예약을 마우스 오른쪽 버튼으로 클릭하고 지상비등록을 선택합니다."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "조회 결과가 없거나 여러 건인 경우: 등록하기 전에 모두투어 담당자(PIC)에게 확인합니다."
+     },
+     {
+      "t": "h",
+      "text": "4.2 지상비 화면 입력"
+     },
+     {
+      "t": "table",
+      "head": [
+       "항목",
+       "입력값"
+      ],
+      "rows": [
+       [
+        "Arrangement Type",
+        "지상비 (Land Cost)"
+       ],
+       [
+        "Currency",
+        "KRW (₩)"
+       ],
+       [
+        "Land cost per person",
+        "총액 ÷ 투숙객 수 (3단계)"
+       ],
+       [
+        "Payment Type",
+        "은행 (Bank)"
+       ],
+       [
+        "Purchase Remarks",
+        "OMH 예약번호(예: K26100210880H01)"
+       ],
+       [
+        "Applicable Passengers",
+        "해당 예약의 투숙객을 선택(이름 대조)"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "중요",
+      "lines": [
+       "저장 후에는 탑승객(투숙객)을 변경할 수 없습니다. [저장]을 클릭하기 전에 인원수, 이름, 단가를 확인하십시오."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5단계 – 시스템이 금액을 받지 않는 경우"
+     },
+     {
+      "t": "para",
+      "text": "계산이 정확해도 총 지상비가 모두투어 측 예약 금액보다 크면 저장이 거부될 수 있습니다."
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "억지로 저장하지 않습니다.",
+       "AGT에 예약 정보와 오류 내용을 이메일로 보내고 AGT extranet의 데이터를 수정해 달라고 요청합니다.",
+       "AGT가 데이터를 수정한 후 이메일로 회신합니다.",
+       "회신을 받으면 해당 예약에 대해 4단계를 다시 진행합니다."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "등록이 완료될 때까지 해당 예약을 계속 추적합니다. 등록 전에는 대금이 지급되지 않으며 2주 마감도 그대로 적용됩니다."
+     },
+     {
+      "t": "h",
+      "text": "일일 체크리스트"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "2주 이내 체크인 예약을 모두 확인했습니다.",
+       "모두투어 예약번호가 없는 예약은 AGT에 이메일을 보냈습니다.",
+       "저장 전에 단가(KRW, 내림)와 투숙객 선택이 정확한지 확인했습니다.",
+       "금액 오류 예약은 AGT에 이메일을 보내고 추적 중입니다."
+      ]
+     }
+    ],
+    "ja": [
+     {
+      "t": "h",
+      "text": "適用範囲"
+     },
+     {
+      "t": "para",
+      "text": "セラーModetourのすべての予約に適用します。予約はModetour（AGT）がELLISに作成し、VNOPは価格の登録のみを行います。"
+     },
+     {
+      "t": "para",
+      "text": "VNOPは2026年11月からKRチームよりこの業務を引き継いでいます。"
+     },
+     {
+      "t": "h",
+      "text": "頻度と期限"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "1日1回実施します。",
+       "各予約はチェックイン日の2週間（14日）前までに登録する必要があります。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 手順"
+     },
+     {
+      "t": "h",
+      "text": "ステップ1 – 登録対象の予約を探す"
+     },
+     {
+      "t": "para",
+      "text": "ELLISで、セラーModetourの予約のうち、チェックインが2週間以内で未登録のものを一覧表示します。"
+     },
+     {
+      "t": "h",
+      "text": "ステップ2 – Modetour予約番号を確認する"
+     },
+     {
+      "t": "para",
+      "text": "予約を開き、Special Requestから番号を確認します（例：JHA623ZEWL）。"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "番号がない場合（AGTの記入漏れ）：推測せず、AGTにメールで正しい番号を確認してから進めます。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "ステップ3 – 1名あたりの地上費を計算する"
+     },
+     {
+      "t": "para",
+      "text": "1名あたりの地上費 = ELLISの予約合計金額 ÷ 宿泊者数"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "予約の合計金額を使用し、部屋ごとに分割しません。",
+       "Modetourの予約はすべてKRWのため、通貨換算は不要です。",
+       "端数（約1〜3 KRW）は必ず切り捨て、合計が予約金額を超えないようにします。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "例（説明用の数値）：1,000,000 KRW ÷ 3名 = 333,333.33 → 333,333 KRWを入力（333,334ではありません）。"
+     },
+     {
+      "t": "h",
+      "text": "ステップ4 – Modetourエクストラネットに登録する"
+     },
+     {
+      "t": "para",
+      "text": "https://xcrs-www.modetour.com/login にチームリーダーから提供されたIDとパスワードでログインし、会社 오마이호텔앤코 を選択して[Select]をクリックします。"
+     },
+     {
+      "t": "h",
+      "text": "4.1 予約を検索する"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "団体管理 > 予約管理 > 予約照会（단체관리 > 예약관리 > 예약조회）に移動します。",
+       "出発日 = ELLIS予約のチェックイン日。",
+       "商品コード = Special RequestのModetour予約番号。",
+       "[検索]（검색）をクリックします。予約が1件だけ表示される必要があります。",
+       "予約を右クリックし、地上費登録（지상비등록）を選択します。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "該当なし、または複数件表示される場合：登録前にModetour担当者（PIC）に確認します。"
+     },
+     {
+      "t": "h",
+      "text": "4.2 地上費画面に入力する"
+     },
+     {
+      "t": "table",
+      "head": [
+       "項目",
+       "入力値"
+      ],
+      "rows": [
+       [
+        "Arrangement Type",
+        "地上費（지상비）"
+       ],
+       [
+        "Currency",
+        "KRW（₩）"
+       ],
+       [
+        "Land cost per person",
+        "合計金額 ÷ 宿泊者数（ステップ3）"
+       ],
+       [
+        "Payment Type",
+        "銀行（은행）"
+       ],
+       [
+        "Purchase Remarks",
+        "OMH予約番号（例：K26100210880H01）"
+       ],
+       [
+        "Applicable Passengers",
+        "この予約の宿泊者にチェックを入れる（氏名で照合）"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "重要",
+      "lines": [
+       "保存後は宿泊者を変更できません。[保存]（저장）をクリックする前に、人数・氏名・単価を確認してください。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "ステップ5 – システムが金額を受け付けない場合"
+     },
+     {
+      "t": "para",
+      "text": "計算が正しくても、地上費の合計がModetour側の予約金額を超えると保存できないことがあります。"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "無理に保存しません。",
+       "予約内容とエラーをAGTにメールし、AGT側エクストラネットのデータ修正を依頼します。",
+       "AGTがデータを修正し、メールで返信します。",
+       "返信を受けたら、その予約についてステップ4を再実施します。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "登録が完了するまで対象予約を管理します。未登録の間は支払いがなく、2週間の期限も適用されます。"
+     },
+     {
+      "t": "h",
+      "text": "毎日のチェックリスト"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "チェックインが2週間以内の予約をすべて確認した。",
+       "Modetour予約番号がない予約はAGTにメールした。",
+       "保存前に単価（KRW、切り捨て）と宿泊者の選択が正しいことを確認した。",
+       "金額エラーの予約はAGTにメールし、追跡している。"
+      ]
+     }
+    ],
+    "zh": [
+     {
+      "t": "h",
+      "text": "适用范围"
+     },
+     {
+      "t": "para",
+      "text": "适用于销售方Modetour的所有订单。订单由Modetour（AGT）在ELLIS中创建，VNOP仅负责登记价格。"
+     },
+     {
+      "t": "para",
+      "text": "自2026年11月起，VNOP从KR团队接手此项任务。"
+     },
+     {
+      "t": "h",
+      "text": "频率与截止时间"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "每天执行一次。",
+       "每个订单必须在入住日至少2周（14天）前完成登记。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 处理流程"
+     },
+     {
+      "t": "h",
+      "text": "步骤1 – 查找需登记的订单"
+     },
+     {
+      "t": "para",
+      "text": "在ELLIS中列出销售方Modetour、入住日在2周内且尚未登记的订单。"
+     },
+     {
+      "t": "h",
+      "text": "步骤2 – 获取Modetour订单号"
+     },
+     {
+      "t": "para",
+      "text": "打开订单，从Special Request中获取订单号（例如：JHA623ZEWL）。"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "缺少订单号（AGT漏填）：不要猜测，发邮件向AGT确认正确订单号后再继续。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "步骤3 – 计算每人地接费"
+     },
+     {
+      "t": "para",
+      "text": "每人地接费 = ELLIS订单总金额 ÷ 入住人数"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "使用订单总金额，不按房间分摊。",
+       "所有Modetour订单均为KRW，无需换汇。",
+       "如有少量尾差（约1–3 KRW）：一律向下取整，不得向上取整，确保总额不超过订单金额。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "示例（仅为说明用数字）：1,000,000 KRW ÷ 3人 = 333,333.33 → 输入333,333 KRW（不是333,334）。"
+     },
+     {
+      "t": "h",
+      "text": "步骤4 – 在Modetour外网系统登记"
+     },
+     {
+      "t": "para",
+      "text": "使用团队主管提供的ID和密码登录 https://xcrs-www.modetour.com/login，选择公司 오마이호텔앤코 后点击[Select]。"
+     },
+     {
+      "t": "h",
+      "text": "4.1 查找订单"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "进入 团体管理 > 预订管理 > 预订查询（단체관리 > 예약관리 > 예약조회）。",
+       "出发日期 = ELLIS订单的入住日期。",
+       "产品代码 = Special Request中的Modetour订单号。",
+       "点击[查询]（검색）。应只返回1个订单。",
+       "右键点击该订单，选择地接费登记（지상비등록）。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "查无订单或查出多个订单：登记前请先与Modetour负责人（PIC）确认。"
+     },
+     {
+      "t": "h",
+      "text": "4.2 填写地接费页面"
+     },
+     {
+      "t": "table",
+      "head": [
+       "字段",
+       "填写内容"
+      ],
+      "rows": [
+       [
+        "Arrangement Type",
+        "地接费（지상비）"
+       ],
+       [
+        "Currency",
+        "KRW（₩）"
+       ],
+       [
+        "Land cost per person",
+        "总金额 ÷ 入住人数（步骤3）"
+       ],
+       [
+        "Payment Type",
+        "银行（은행）"
+       ],
+       [
+        "Purchase Remarks",
+        "OMH订单号（例如：K26100210880H01）"
+       ],
+       [
+        "Applicable Passengers",
+        "勾选本订单的入住人（按姓名核对）"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "重要",
+      "lines": [
+       "保存后无法更改入住人。点击[保存]（저장）前，请核对人数、姓名和单价。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "步骤5 – 系统不接受金额时"
+     },
+     {
+      "t": "para",
+      "text": "即使计算正确，若地接费总额高于Modetour方的订单金额，系统仍可能拒绝保存。"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "不要强行保存。",
+       "将订单信息和错误内容发邮件给AGT，请其在自己的外网系统中更正数据。",
+       "AGT更正数据后会邮件回复。",
+       "收到回复后，对该订单重新执行步骤4。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "持续跟进此类订单直至登记完成：登记前不会收到款项，2周的截止时间仍然有效。"
+     },
+     {
+      "t": "h",
+      "text": "每日检查清单"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "已检查所有入住日在2周内的订单。",
+       "缺少Modetour订单号的订单已发邮件向AGT确认。",
+       "保存前已确认单价（KRW，向下取整）正确且勾选了正确的入住人。",
+       "金额报错的订单已发邮件给AGT并在跟进中。"
+      ]
+     }
+    ]
+   }
   }
  ]
 };
