@@ -28532,6 +28532,498 @@ window.SOP_PAYLOAD = {
      }
     ]
    }
+  },
+  {
+   "id": "SOP-023",
+   "cat": "request",
+   "title": {
+    "en": "Prepaid AGT: Voucher and Booking Requests",
+    "vi": "Prepaid AGT: Gửi Voucher và tạo Booking theo yêu cầu",
+    "ko": "선결제 AGT: 바우처 및 예약 요청 처리",
+    "ja": "前払いAGT：バウチャー・予約依頼の対応",
+    "zh": "预付AGT：凭证及订房请求处理"
+   },
+   "summary": {
+    "en": "Send booking vouchers as PDF and create non-refundable bookings on behalf of prepaid agencies.",
+    "vi": "Gửi voucher dạng PDF và tạo hộ booking non-refundable cho prepaid agency.",
+    "ko": "선결제 여행사에 바우처를 PDF로 발송하고 환불 불가 예약을 대신 생성합니다.",
+    "ja": "前払い旅行会社へバウチャーをPDFで送付し、返金不可予約を代理で作成します。",
+    "zh": "向预付旅行社发送PDF凭证，并代其创建不可退款订单。"
+   },
+   "purpose": {
+    "en": "To handle email requests from prepaid AGTs correctly: sending vouchers and creating non-refundable bookings on their behalf.",
+    "vi": "Xử lý đúng các yêu cầu qua email của Prepaid AGT: gửi voucher và tạo hộ booking non-refundable.",
+    "ko": "선결제 AGT의 이메일 요청(바우처 발송, 환불 불가 예약 대행 생성)을 정확히 처리합니다.",
+    "ja": "前払いAGTからのメール依頼（バウチャー送付、返金不可予約の代理作成）を正しく処理します。",
+    "zh": "正确处理预付AGT的邮件请求：发送凭证及代为创建不可退款订单。"
+   },
+   "tags": [
+    "prepaid",
+    "voucher",
+    "non-refundable",
+    "airtel",
+    "KROP"
+   ],
+   "version": "1.0",
+   "effective": "17-Dec-2026",
+   "by": "Operation",
+   "body": {
+    "en": [
+     {
+      "t": "h",
+      "text": "Scope"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Who: prepaid (prepay) agencies, the regular sellers that pay in advance. Requests mostly come from airtel (에어텔닷컴).",
+       "Channel: email to the KROP mailbox. NateOn is no longer used."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "VNOP took over this task from the KR team in November 2026."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Task",
+       "When",
+       "What VNOP does"
+      ],
+      "rows": [
+       [
+        "1. Voucher issue",
+        "The AGT asks for the voucher of a booking, before paying, or after paying but before the system shows “Paid”.",
+        "Copy the voucher, save it as a PDF and send it by email."
+       ],
+       [
+        "2. Booking on behalf",
+        "The AGT needs a non-refundable booking. Prepaid AGTs cannot create it themselves.",
+        "Create the booking in ELLIS with the AGT's own seller and ask the AGT to recheck it."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Procedure"
+     },
+     {
+      "t": "h",
+      "text": "Task 1 – Send the voucher as a PDF"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Receive the AGT email to KROP asking for the voucher of a booking.",
+       "Open the booking in ELLIS, go to its voucher and copy it into Word.",
+       "Save it as a PDF, file name = ELLIS booking number. Example: K26081110452H01.pdf",
+       "Reply to the AGT by email with the PDF attached. Nothing else is needed."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Task 2 – Create a non-refundable booking for the AGT"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "The AGT sends the booking details by email and asks VNOP to create it.",
+       "Create the booking in ELLIS with that AGT's own seller.",
+       "Tell the AGT the booking is created and ask them to recheck it."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Note",
+      "lines": [
+       "The booking is non-refundable. Check the seller, hotel, stay dates, room type and guest names against the AGT's email before creating it."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Checklist"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "The voucher file name is the ELLIS booking number.",
+       "The voucher matches the booking the AGT asked for before sending.",
+       "The booking made on behalf uses the AGT's own seller.",
+       "The AGT has been informed and asked to recheck the booking."
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Đối tượng: Prepaid (prepay) agency, là các regular seller thanh toán trước. Yêu cầu chủ yếu đến từ airtel (에어텔닷컴).",
+       "Kênh: email gửi vào mailbox KROP. NateOn không còn được sử dụng."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "VNOP tiếp nhận task này từ KR team từ tháng 11-2026."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Task",
+       "Khi nào",
+       "VNOP làm gì"
+      ],
+      "rows": [
+       [
+        "1. Gửi voucher",
+        "AGT xin voucher của booking: trước khi thanh toán, hoặc đã thanh toán nhưng hệ thống chưa hiện “Paid”.",
+        "Copy voucher, lưu PDF, gửi qua email."
+       ],
+       [
+        "2. Tạo booking hộ",
+        "AGT cần booking non-refundable. Prepaid AGT không tự tạo được.",
+        "Tạo booking trên ELLIS bằng đúng seller của AGT, nhờ AGT kiểm tra lại."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Task 1 – Gửi voucher dạng PDF"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Nhận email của AGT gửi đến KROP xin voucher của booking.",
+       "Mở booking trên ELLIS, vào voucher và copy sang Word.",
+       "Lưu thành PDF, tên file = ELLIS booking number. Ví dụ: K26081110452H01.pdf",
+       "Reply email cho AGT, đính kèm file PDF. Không cần làm gì thêm."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Task 2 – Tạo booking non-refundable cho AGT"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGT gửi thông tin booking qua email và nhờ VNOP tạo.",
+       "Tạo booking trên ELLIS bằng đúng seller của AGT đó.",
+       "Báo AGT booking đã được tạo và đề nghị AGT kiểm tra lại."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Lưu ý",
+      "lines": [
+       "Booking là non-refundable. Kiểm tra kỹ seller, khách sạn, ngày ở, loại phòng và tên khách theo email của AGT trước khi tạo."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Checklist"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "Tên file voucher đúng là ELLIS booking number.",
+       "Voucher đúng booking AGT yêu cầu trước khi gửi.",
+       "Booking tạo hộ dùng đúng seller của AGT.",
+       "Đã báo AGT và nhờ kiểm tra lại booking."
+      ]
+     }
+    ],
+    "ko": [
+     {
+      "t": "h",
+      "text": "적용 범위"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "대상: 선결제(prepay) 여행사, 즉 선불로 결제하는 고정 셀러. 요청은 주로 airtel(에어텔닷컴)에서 옵니다.",
+       "채널: KROP 메일함으로 오는 이메일. NateOn은 더 이상 사용하지 않습니다."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "VNOP는 2026년 11월부터 KR 팀에게서 이 업무를 인수했습니다."
+     },
+     {
+      "t": "table",
+      "head": [
+       "업무",
+       "시점",
+       "VNOP 조치"
+      ],
+      "rows": [
+       [
+        "1. 바우처 발행",
+        "AGT가 결제 전 또는 결제 후 시스템에 “Paid”가 표시되기 전에 예약 바우처를 요청하는 경우.",
+        "바우처를 복사해 PDF로 저장한 후 이메일로 발송합니다."
+       ],
+       [
+        "2. 예약 대행",
+        "AGT에 환불 불가 예약이 필요한 경우. 선결제 AGT는 직접 생성할 수 없습니다.",
+        "해당 AGT의 셀러로 ELLIS에 예약을 생성하고 AGT에 재확인을 요청합니다."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 처리 절차"
+     },
+     {
+      "t": "h",
+      "text": "업무 1 – 바우처를 PDF로 발송"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGT가 KROP으로 보낸 예약 바우처 요청 이메일을 확인합니다.",
+       "ELLIS에서 예약을 열고 바우처를 Word에 복사합니다.",
+       "PDF로 저장합니다. 파일명 = ELLIS 예약번호. 예: K26081110452H01.pdf",
+       "PDF를 첨부하여 AGT에 이메일로 회신합니다. 그 외 추가 작업은 없습니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "업무 2 – AGT의 환불 불가 예약 생성"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGT가 이메일로 예약 정보를 보내고 VNOP에 생성을 요청합니다.",
+       "해당 AGT의 셀러로 ELLIS에 예약을 생성합니다.",
+       "AGT에 예약 생성 완료를 알리고 재확인을 요청합니다."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "주의",
+      "lines": [
+       "환불 불가 예약입니다. 생성하기 전에 AGT 이메일과 셀러, 호텔, 투숙 날짜, 객실 유형, 투숙객 이름을 꼼꼼히 확인하십시오."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "체크리스트"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "바우처 파일명이 ELLIS 예약번호와 일치합니다.",
+       "발송 전에 AGT가 요청한 예약의 바우처인지 확인했습니다.",
+       "대행 예약에 AGT 본인의 셀러를 사용했습니다.",
+       "AGT에 알리고 예약 재확인을 요청했습니다."
+      ]
+     }
+    ],
+    "ja": [
+     {
+      "t": "h",
+      "text": "適用範囲"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "対象：前払い（prepay）の旅行会社（事前に支払う常時取引のセラー）。依頼は主にairtel（에어텔닷컴）から届きます。",
+       "経路：KROPメールボックスへのメール。NateOnは現在使用していません。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "VNOPは2026年11月からKRチームよりこの業務を引き継いでいます。"
+     },
+     {
+      "t": "table",
+      "head": [
+       "業務",
+       "タイミング",
+       "VNOPの対応"
+      ],
+      "rows": [
+       [
+        "1. バウチャー発行",
+        "AGTが支払い前、または支払い後でもシステムに「Paid」と表示される前に予約のバウチャーを依頼した場合。",
+        "バウチャーをコピーしてPDFで保存し、メールで送付します。"
+       ],
+       [
+        "2. 予約の代理作成",
+        "AGTが返金不可の予約を必要とする場合。前払いAGTは自分で作成できません。",
+        "そのAGT自身のセラーでELLISに予約を作成し、AGTに再確認を依頼します。"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 手順"
+     },
+     {
+      "t": "h",
+      "text": "業務1 – バウチャーをPDFで送付"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGTからKROPに届いた予約バウチャーの依頼メールを受け取ります。",
+       "ELLISで予約を開き、バウチャーをWordにコピーします。",
+       "PDFで保存します。ファイル名 = ELLIS予約番号。例：K26081110452H01.pdf",
+       "PDFを添付してAGTにメールで返信します。それ以外の対応は不要です。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "業務2 – AGTの返金不可予約を作成"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGTが予約内容をメールで送り、VNOPに作成を依頼します。",
+       "そのAGT自身のセラーでELLISに予約を作成します。",
+       "予約を作成したことをAGTに伝え、再確認を依頼します。"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "注意",
+      "lines": [
+       "返金不可の予約です。作成前に、セラー、ホテル、宿泊日、客室タイプ、宿泊者名をAGTのメールと照合してください。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "チェックリスト"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "バウチャーのファイル名がELLIS予約番号になっている。",
+       "送付前に、依頼された予約のバウチャーであることを確認した。",
+       "代理予約にAGT自身のセラーを使用した。",
+       "AGTに連絡し、予約の再確認を依頼した。"
+      ]
+     }
+    ],
+    "zh": [
+     {
+      "t": "h",
+      "text": "适用范围"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "对象：预付（prepay）旅行社，即提前付款的固定销售方。请求主要来自airtel（에어텔닷컴）。",
+       "渠道：发送至KROP邮箱的邮件。NateOn已不再使用。"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "自2026年11月起，VNOP从KR团队接手此项任务。"
+     },
+     {
+      "t": "table",
+      "head": [
+       "任务",
+       "触发时机",
+       "VNOP操作"
+      ],
+      "rows": [
+       [
+        "1. 出具凭证",
+        "AGT在付款前，或付款后但系统尚未显示“Paid”时索取订单凭证。",
+        "复制凭证，保存为PDF并通过邮件发送。"
+       ],
+       [
+        "2. 代为订房",
+        "AGT需要不可退款订单。预付AGT无法自行创建。",
+        "使用该AGT自己的销售方在ELLIS创建订单，并请AGT复核。"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. 处理流程"
+     },
+     {
+      "t": "h",
+      "text": "任务1 – 发送PDF凭证"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "收到AGT发至KROP索取订单凭证的邮件。",
+       "在ELLIS中打开订单，进入凭证并复制到Word。",
+       "保存为PDF，文件名 = ELLIS订单号。例如：K26081110452H01.pdf",
+       "回复邮件给AGT并附上PDF。无需其他操作。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "任务2 – 为AGT创建不可退款订单"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "AGT通过邮件发送订房信息，请VNOP创建订单。",
+       "使用该AGT自己的销售方在ELLIS创建订单。",
+       "告知AGT订单已创建，并请其复核。"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "注意",
+      "lines": [
+       "该订单不可退款。创建前请对照AGT邮件仔细核对销售方、酒店、入住日期、房型和客人姓名。"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "检查清单"
+     },
+     {
+      "t": "checklist",
+      "title": "",
+      "items": [
+       "凭证文件名为ELLIS订单号。",
+       "发送前确认是AGT索取的订单凭证。",
+       "代订订单使用了AGT自己的销售方。",
+       "已通知AGT并请其复核订单。"
+      ]
+     }
+    ]
+   }
   }
  ]
 };
