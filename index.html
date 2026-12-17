@@ -22210,6 +22210,151 @@ window.SOP_PAYLOAD = {
     ]
    },
    "revised": "05-Oct-2026"
+  },
+  {
+   "id": "SOP-021",
+   "cat": "request",
+   "title": {
+    "en": "Free Cancellation for VCC-Paid Bookings"
+   },
+   "summary": {
+    "en": "Cancel the VCC and recover any amount already paid when a VCC booking is cancelled free of charge."
+   },
+   "purpose": {
+    "en": "To ensure that the hotel cannot charge the VCC, or that any amount already collected is refunded, for bookings approved for free cancellation."
+   },
+   "tags": [
+    "VCC",
+    "FOC",
+    "cancellation",
+    "refund",
+    "deduction"
+   ],
+   "version": "1.0",
+   "effective": "17-Dec-2026",
+   "by": "Operation",
+   "body": {
+    "en": [
+     {
+      "t": "h",
+      "text": "Scope"
+     },
+     {
+      "t": "para",
+      "text": "This procedure applies to bookings with VCC payment type that are cancelled free of charge, either before or after the cancellation deadline."
+     },
+     {
+      "t": "h",
+      "text": "Responsibilities"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Check the booking, update the price, cancel the VCC, request a refund from the hotel, inform the Accounting team."
+       ],
+       [
+        "Accounting",
+        "Support the refund, update the deduction list, follow up and carry out deductions, send refund request emails."
+       ],
+       [
+        "SCM",
+        "Follow up with the hotel when Accounting escalates."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Procedure"
+     },
+     {
+      "t": "h",
+      "text": "Case A: Cancelled before the cancellation deadline"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "The system automatically updates the price and cancels the VCC. The hotel can no longer charge this VCC."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Case B: Deadline has passed and the hotel approves FOC cancellation"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Save the email or other confirmation showing the hotel approved the free cancellation.",
+       "Check whether the hotel has already charged the VCC, or OMH has already paid the hotel by bank transfer.",
+       "Cancel the booking.",
+       "Change the price to 0 (both buying and selling).",
+       "Cancel the VCC manually. This step is MANDATORY.",
+       "Refresh the page (F5) and verify that the VCC status is Fully Cancelled.",
+       "If the hotel has already charged the VCC or OMH has already paid, continue with Case C."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "crit",
+      "title": "Important",
+      "lines": [
+       "If the VCC is not cancelled and the card is still valid, the hotel can still charge it, even after approving the free cancellation."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Case C: The hotel has charged the VCC, or OMH has paid by bank transfer"
+     },
+     {
+      "t": "para",
+      "text": "VNOP emails the hotel, with the Accounting team in CC, to request a refund of the amount received."
+     },
+     {
+      "t": "h",
+      "text": "C1. The hotel agrees to refund"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Provide the information the hotel needs to make the refund.",
+       "Close the case only after Accounting confirms the money has been received."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "C2. The hotel does not refund and asks to keep the amount for deduction"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Obtain the hotel's email confirming that it agrees to the deduction.",
+       "Inform Accounting so they can update the deduction list.",
+       "Accounting follows up and works with the hotel to select a future booking and apply the deduction.",
+       "If there is no future booking to deduct from within 3–6 months, Accounting emails the hotel to request a refund to OMH.",
+       "If the hotel does not respond or does not agree, Accounting escalates to SCM to follow up with the hotel."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Notes"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Do not treat the case as completed until the VCC has been cancelled.",
+       "Record in the booking: who approved the cancellation, the date, and the amount to be refunded or deducted."
+      ]
+     }
+    ]
+   }
   }
  ]
 };
