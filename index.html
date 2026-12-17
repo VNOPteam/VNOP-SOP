@@ -3018,6 +3018,108 @@ window.SOP_PAYLOAD = {
        "及时告知代理商,以避免延误客人的行程准备。"
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking cần đổi tên khách, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Tiếp nhận yêu cầu đổi tên, xác định quốc gia của khách sạn, đánh giá điều kiện được đổi, liên hệ khách sạn (nếu cần) và thông báo kết quả cho agent."
+       ],
+       [
+        "Khách sạn",
+        "Phản hồi các câu hỏi về đổi tên từ team booking."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận & kiểm tra yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận yêu cầu đổi tên từ Agent (AGT).",
+       "Kiểm tra thông tin booking trên hệ thống (tên khách, khách sạn, ngày check-in, quốc gia của khách sạn)."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Xác định quốc gia của khách sạn"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Khách sạn ở Nhật Bản hoặc Hàn Quốc"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Kiểm tra lý do yêu cầu đổi tên.",
+       "Gõ sai / sai chính tả?",
+       "CÓ – Được phép đổi tên:",
+       "Sửa lại tên trên hệ thống.",
+       "Thông báo cho agent là tên đã được cập nhật.",
+       "Đóng booking.",
+       "KHÔNG – Không được phép đổi tên:",
+       "Thông báo cho agent là yêu cầu bị từ chối.",
+       "Báo cho agent biết khách sạn ở Nhật Bản/Hàn Quốc chỉ cho phép sửa lỗi gõ sai.",
+       "Đóng booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Khách sạn ở các quốc gia khác"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Liên hệ khách sạn để hỏi có được đổi tên không.",
+       "Khách sạn có đồng ý đổi tên không?",
+       "CÓ – Tiến hành đổi tên:",
+       "Cập nhật tên khách trên hệ thống.",
+       "Thông báo cho agent là tên đã được đổi thành công.",
+       "Đóng booking.",
+       "KHÔNG – Khách sạn từ chối yêu cầu:",
+       "Thông báo cho agent là khách sạn đã từ chối đổi tên.",
+       "Đóng booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Khách sạn Nhật Bản & Hàn Quốc: CHỈ được đổi tên khi gõ sai / sai chính tả. Tất cả lý do khác đều phải từ chối.",
+       "Các quốc gia khác: Luôn hỏi khách sạn trước khi xác nhận hoặc từ chối yêu cầu.",
+       "Ghi lại toàn bộ trao đổi với khách sạn và agent trên hệ thống booking.",
+       "Đảm bảo agent được thông báo kịp thời để tránh chậm trễ trong việc chuẩn bị đón khách."
+      ]
+     }
     ]
    }
   },
@@ -3591,6 +3693,141 @@ window.SOP_PAYLOAD = {
        "将与酒店和代理商的所有沟通记录在预订系统中。",
        "如果酒店未在预期时间内回复,请立即上报主管。",
        "在每个阶段都要及时告知代理商,以避免延误客人的行程准备。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đã confirm cần reconfirm, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Lấy thông tin booking từ ELLIS, kiểm tra tất cả các trường thông tin, cập nhật HCN khi khớp và liên hệ khách sạn để xử lý nếu có sai lệch."
+       ],
+       [
+        "Khách sạn",
+        "Phản hồi các câu hỏi và điều chỉnh thông tin booking khi phát hiện sai lệch."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận yêu cầu reconfirm"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận yêu cầu reconfirm từ Agent (AGT).",
+       "Mở booking trên hệ thống ELLIS."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Kiểm tra thông tin booking trên ELLIS"
+     },
+     {
+      "t": "para",
+      "text": "Kiểm tra tất cả các trường thông tin booking sau trên ELLIS so với xác nhận của khách sạn:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "#",
+       "Trường thông tin",
+       "Mô tả / Nội dung cần kiểm tra"
+      ],
+      "rows": [
+       [
+        "1",
+        "Tên khách",
+        "Kiểm tra họ tên đầy đủ của khách khớp chính xác giữa ELLIS và xác nhận của khách sạn."
+       ],
+       [
+        "2",
+        "Ngày check-in",
+        "Xác nhận ngày check-in đúng và khớp với booking gốc."
+       ],
+       [
+        "3",
+        "Ngày check-out",
+        "Xác nhận ngày check-out khớp với thời gian lưu trú dự kiến."
+       ],
+       [
+        "4",
+        "Giá phòng",
+        "Kiểm tra giá phòng khớp với giá đã thỏa thuận trong booking gốc."
+       ],
+       [
+        "5",
+        "Chính sách hủy",
+        "Xác nhận các điều khoản của chính sách hủy được thể hiện đúng trên hệ thống."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Tất cả thông tin đã khớp chưa?"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Tất cả thông tin đều khớp"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Cập nhật Hotel Confirmation Number (HCN) trên ELLIS.",
+       "Thông báo cho Agent là booking đã được reconfirm thành công.",
+       "Đóng booking. ✔ Hoàn tất."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Thông tin không khớp"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xác định (các) trường thông tin không khớp (ví dụ: sai tên khách, sai ngày, chênh lệch giá).",
+       "Liên hệ khách sạn để yêu cầu sửa thông tin không khớp.",
+       "Khách sạn có chỉnh sửa thông tin không?",
+       "CÓ: Kiểm tra lại nội dung đã cập nhật, sau đó cập nhật HCN trên ELLIS, thông báo cho agent, đóng booking. ✔ Hoàn tất.",
+       "KHÔNG / Không phản hồi: Escalate lên supervisor, follow up với khách sạn, thông báo cho agent về việc chậm trễ."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn kiểm tra ĐỦ cả năm trường thông tin trên ELLIS trước khi xác nhận là khớp — không được bỏ qua trường nào.",
+       "Nếu bất kỳ trường nào không khớp, chuyển sang Trường hợp B và liên hệ khách sạn trước khi cập nhật HCN.",
+       "Ghi lại toàn bộ trao đổi với khách sạn và agent trên hệ thống booking.",
+       "Nếu khách sạn không phản hồi trong thời gian dự kiến, escalate lên supervisor ngay.",
+       "Đảm bảo agent được thông báo kịp thời ở mọi giai đoạn để tránh chậm trễ trong việc chuẩn bị đón khách."
       ]
      }
     ]
@@ -4264,6 +4501,165 @@ window.SOP_PAYLOAD = {
        ]
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đang active mà agent gửi yêu cầu hủy miễn phí thay mặt khách, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Tiếp nhận yêu cầu hủy miễn phí, đánh giá lý do và chứng từ kèm theo, liên hệ khách sạn nếu cần và thông báo kết quả cho agent."
+       ],
+       [
+        "Hotel Operations",
+        "Xem xét và phản hồi các yêu cầu hủy miễn phí do VNOP chuyển đến."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận & kiểm tra yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận yêu cầu hủy miễn phí từ Agent (AGT).",
+       "Kiểm tra thông tin booking trên hệ thống (tên khách, khách sạn, ngày check-in, trạng thái booking).",
+       "Kiểm tra agent đã cung cấp lý do và chứng từ kèm theo chưa."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Đánh giá lý do hủy"
+     },
+     {
+      "t": "para",
+      "text": "Tham khảo Bảng tham chiếu lý do tại Mục 5 để xác định lý do có hợp lý hay không."
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Lý do hợp lý + Có chứng từ kèm theo"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ví dụ: chuyến bay bị hủy (có bằng chứng), thiên tai, người thân trong gia đình qua đời, cấp cứu y tế, lệnh cấm đi lại của chính phủ.",
+       "Liên hệ khách sạn để xin hủy miễn phí thay mặt agent.",
+       "Khách sạn phản hồi thế nào?",
+       "Khách sạn ĐỒNG Ý hủy miễn phí:",
+       "Thực hiện hủy miễn phí trên hệ thống.",
+       "Thông báo cho Agent là booking đã được hủy miễn phí thành công. ✔ Hoàn tất.",
+       "Khách sạn TỪ CHỐI yêu cầu hủy:",
+       "Thông báo cho Agent là booking không thể hủy miễn phí do chính sách của khách sạn.",
+       "Giữ booking ở trạng thái full charge. Booking vẫn active."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Không đưa ra lý do HOẶC lý do không hợp lý"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ví dụ: thay đổi kế hoạch du lịch, tìm được giá thấp hơn, sở thích cá nhân, không nêu lý do.",
+       "VNOP KHÔNG liên hệ khách sạn.",
+       "Auto-reject yêu cầu hủy ngay lập tức.",
+       "Thông báo cho Agent là yêu cầu đã bị từ chối — booking được giữ ở trạng thái full charge.",
+       "Đóng yêu cầu. Booking vẫn active với full charge."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp C: Booking Hard-Block (HB)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Với booking HB, nếu không có lý do chính đáng, VNOP chắc chắn sẽ từ chối tất cả yêu cầu hủy miễn phí.",
+       "Ngoại lệ: khách cung cấp đủ bằng chứng cho trường hợp bất khả kháng (force majeure), HOẶC AGT ghi trong email rằng khách sạn đã trực tiếp đồng ý với khách cho hủy miễn phí.",
+       "Trong các trường hợp ngoại lệ này, VNOP liên hệ SCM để xin phê duyệt yêu cầu FOC.",
+       "Thông báo cho Agent quyết định của SCM (đồng ý hoặc từ chối) và xử lý booking tương ứng."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Quan trọng – Booking HB",
+      "lines": [
+       "Với booking HB, TẤT CẢ yêu cầu hủy hoặc đổi ngày đều phải qua SCM. SCM là bên quyết định.",
+       "VNOP KHÔNG liên hệ trực tiếp khách sạn đối với các yêu cầu này."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "BẮT BUỘC có chứng từ kèm theo đối với lý do hợp lý (ví dụ: thông báo hủy chuyến của hãng bay, giấy xác nhận y tế, giấy chứng tử). Nếu không có chứng từ, yêu cầu được xử lý theo Trường hợp B.",
+       "VNOP KHÔNG liên hệ khách sạn đối với lý do không hợp lý trong bất kỳ trường hợp nào — không được tạo ngoại lệ.",
+       "Mọi quyết định (đồng ý hoặc từ chối) phải được ghi lại trên hệ thống booking kèm chi tiết lý do.",
+       "Agent phải được thông báo kịp thời ở mọi giai đoạn để tránh tranh chấp hoặc chậm trễ.",
+       "Nếu khách sạn không phản hồi trong thời gian dự kiến, escalate lên supervisor ngay."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Bảng tham chiếu lý do – Hợp lý và Không hợp lý:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "✔  Lý do hợp lý — Hỗ trợ",
+       "✘  Lý do không hợp lý — Auto Reject"
+      ],
+      "rows": [
+       [
+        "Hãng bay hủy chuyến (có bằng chứng)",
+        "Thay đổi kế hoạch du lịch / Đổi ý"
+       ],
+       [
+        "Thiên tai tại điểm đến",
+        "Tìm được giá thấp hơn ở nơi khác"
+       ],
+       [
+        "Người thân trong gia đình qua đời (có bằng chứng)",
+        "Sở thích cá nhân, không có lý do chứng minh"
+       ],
+       [
+        "Cấp cứu y tế / nhập viện (có bằng chứng)",
+        "Không nêu lý do"
+       ],
+       [
+        "Lệnh cấm đi lại của chính phủ hoặc bị từ chối visa",
+        "Yêu cầu được gửi sau ngày check-in"
+       ]
+      ]
+     }
     ]
    }
   },
@@ -4847,6 +5243,144 @@ window.SOP_PAYLOAD = {
        [
         "政府旅行禁令或签证被拒",
         "在原入住日期之后才提出申请"
+       ]
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đang active mà agent gửi yêu cầu đổi ngày (thay đổi ngày check-in và/hoặc check-out) thay mặt khách, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "VNOP",
+        "Tiếp nhận yêu cầu đổi ngày, đánh giá lý do và chứng từ kèm theo, liên hệ khách sạn nếu cần và thông báo kết quả cho agent."
+       ],
+       [
+        "Hotel Operations",
+        "Xem xét và phản hồi các yêu cầu đổi ngày do VNOP chuyển đến."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận & kiểm tra yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận yêu cầu đổi ngày từ Agent (AGT).",
+       "Kiểm tra thông tin booking trên hệ thống (tên khách, khách sạn, ngày check-in / check-out ban đầu, trạng thái booking).",
+       "Ghi nhận ngày check-in / check-out mới được yêu cầu.",
+       "Kiểm tra agent đã cung cấp lý do và chứng từ kèm theo chưa."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Đánh giá lý do đổi ngày"
+     },
+     {
+      "t": "para",
+      "text": "Tham khảo Bảng tham chiếu lý do tại Mục 5 để xác định lý do có hợp lý hay không."
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Lý do hợp lý + Có chứng từ kèm theo"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ví dụ: chuyến bay bị hủy/đổi lịch (có bằng chứng), thiên tai, người thân trong gia đình qua đời, cấp cứu y tế, lệnh cấm đi lại của chính phủ.",
+       "Liên hệ khách sạn để xin đổi ngày miễn phí thay mặt agent.",
+       "Khách sạn phản hồi thế nào?",
+       "Khách sạn ĐỒNG Ý đổi ngày miễn phí:",
+       "Cập nhật ngày check-in / check-out mới trên hệ thống.",
+       "Thông báo cho Agent là ngày của booking đã được đổi miễn phí thành công. ✔ Hoàn tất.",
+       "Khách sạn TỪ CHỐI yêu cầu đổi ngày:",
+       "Thông báo cho Agent là booking không thể đổi ngày miễn phí do chính sách của khách sạn.",
+       "Giữ booking theo ngày ban đầu với full charge. Booking vẫn active."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Không đưa ra lý do HOẶC lý do không hợp lý"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ví dụ: thay đổi kế hoạch du lịch, tìm được giá thấp hơn, sở thích cá nhân, không nêu lý do.",
+       "VNOP KHÔNG liên hệ khách sạn.",
+       "Auto-reject yêu cầu đổi ngày ngay lập tức.",
+       "Thông báo cho Agent là yêu cầu đã bị từ chối — booking được giữ theo ngày ban đầu với full charge.",
+       "Đóng yêu cầu. Booking vẫn active như khi đặt ban đầu."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "BẮT BUỘC có chứng từ kèm theo đối với mọi lý do hợp lý (ví dụ: thông báo đổi lịch bay của hãng bay, giấy xác nhận y tế, giấy chứng tử). Nếu không có chứng từ, xử lý yêu cầu theo Trường hợp B và auto-reject.",
+       "VNOP KHÔNG liên hệ khách sạn đối với lý do không hợp lý trong bất kỳ trường hợp nào — không có ngoại lệ.",
+       "Ghi rõ ngày mới được yêu cầu, lý do đưa ra và quyết định trên hệ thống booking.",
+       "Nếu khách sạn đồng ý đổi ngày, double-check cả ngày check-in và check-out đã được cập nhật đúng trên hệ thống trước khi thông báo cho agent.",
+       "Nếu khách sạn không phản hồi trong thời gian dự kiến, escalate lên supervisor ngay.",
+       "Agent phải được thông báo kịp thời ở mọi giai đoạn để tránh tranh chấp hoặc chậm trễ."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Bảng tham chiếu lý do – Hợp lý và Không hợp lý:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "✔  Lý do hợp lý — Hỗ trợ",
+       "✘  Lý do không hợp lý — Auto Reject"
+      ],
+      "rows": [
+       [
+        "Hãng bay hủy / đổi lịch chuyến bay (có bằng chứng)",
+        "Thay đổi kế hoạch du lịch / Đổi ý"
+       ],
+       [
+        "Thiên tai tại điểm đến",
+        "Tìm được giá thấp hơn hoặc ưu đãi tốt hơn ở nơi khác"
+       ],
+       [
+        "Người thân trong gia đình qua đời (có bằng chứng)",
+        "Sở thích cá nhân, không có lý do chứng minh"
+       ],
+       [
+        "Cấp cứu y tế / nhập viện (có bằng chứng)",
+        "Không nêu lý do"
+       ],
+       [
+        "Lệnh cấm đi lại của chính phủ hoặc bị từ chối visa",
+        "Yêu cầu được gửi sau ngày check-in ban đầu"
        ]
       ]
      }
@@ -5529,6 +6063,168 @@ window.SOP_PAYLOAD = {
        [
         "蜜月 / 纪念日布置(标准)",
         "特殊饮食餐食安排"
+       ]
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả special request do agent gửi thay mặt khách đối với booking đang active, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Team Booking",
+        "Tiếp nhận special request, xác định loại yêu cầu, auto-confirm yêu cầu Loại A, liên hệ khách sạn đối với yêu cầu Loại B và thông báo kết quả cho agent."
+       ],
+       [
+        "Hotel Operations",
+        "Xem xét và phản hồi các yêu cầu sắp xếp đặc biệt Loại B do VNOP chuyển đến."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận & kiểm tra yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận special request từ Agent (AGT).",
+       "Kiểm tra thông tin booking trên hệ thống (tên khách, khách sạn, ngày check-in / check-out, trạng thái booking).",
+       "Xác định và phân loại yêu cầu — tham khảo Bảng tham chiếu loại yêu cầu tại Mục 5."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Xử lý theo loại yêu cầu"
+     },
+     {
+      "t": "para",
+      "text": "Loại A – Yêu cầu đơn giản (theo sở thích)"
+     },
+     {
+      "t": "para",
+      "text": "Ví dụ: tầng cao, view đẹp, phòng đẹp, phòng yên tĩnh, gần thang máy, muốn phòng không hút thuốc."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "VNOP KHÔNG cần liên hệ khách sạn.",
+       "Auto-confirm cho Agent bằng câu trả lời chuẩn:"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "\"We have noted your request and forwarded it to the hotel. Please be advised that all requests are subject to hotel availability at the time of check-in.\""
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ghi lại yêu cầu và xác nhận đã gửi agent trên hệ thống booking.",
+       "Đóng yêu cầu. ✔ Hoàn tất."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Loại B – Yêu cầu sắp xếp đặc biệt"
+     },
+     {
+      "t": "para",
+      "text": "Ví dụ: đón sân bay, extra bed, nôi em bé, dịch vụ giao hàng, early check-in, late check-out, suất ăn đặc biệt."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Liên hệ khách sạn để kiểm tra tình trạng và xác nhận có đáp ứng được yêu cầu không.",
+       "Khách sạn có phản hồi không?",
+       "Khách sạn xác nhận yêu cầu:",
+       "Chuyển thông tin xác nhận của khách sạn cho agent (bao gồm phụ phí nếu có).",
+       "Ghi lại phản hồi của khách sạn và việc thông báo cho agent trên hệ thống booking.",
+       "Đóng yêu cầu. ✔ Hoàn tất.",
+       "Khách sạn không thể đáp ứng yêu cầu:",
+       "Thông báo cho Agent là khách sạn không thể đáp ứng yêu cầu.",
+       "Đề xuất phương án thay thế nếu có (ví dụ: dịch vụ khác, đối tác cung cấp).",
+       "Ghi lại kết quả trên hệ thống booking. Đóng yêu cầu.",
+       "Khách sạn KHÔNG phản hồi:",
+       "Follow up với khách sạn. Nếu vẫn không phản hồi, escalate lên supervisor.",
+       "Cập nhật cho agent về việc chậm trễ."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Yêu cầu Loại A luôn phải được thông báo kèm câu lưu ý chuẩn về tình trạng đáp ứng — không bao giờ cam kết với agent là sẽ đáp ứng được.",
+       "Yêu cầu Loại B luôn phải được kiểm tra với khách sạn trước khi confirm với agent — không được auto-confirm.",
+       "Nếu một yêu cầu nằm giữa Loại A và Loại B và không rõ ràng, xử lý như Loại B và hỏi khách sạn.",
+       "Luôn ghi lại loại yêu cầu, hành động đã thực hiện, phản hồi của khách sạn (nếu có) và việc thông báo cho agent trên hệ thống booking.",
+       "Nếu khách sạn tính thêm phí cho yêu cầu Loại B, thông báo rõ chi phí cho agent trước khi confirm.",
+       "Agent phải được thông báo kịp thời ở mọi giai đoạn để việc chuẩn bị đón khách diễn ra suôn sẻ."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Bảng tham chiếu loại yêu cầu – Loại A và Loại B:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Loại A – Yêu cầu đơn giản",
+       "Loại B – Yêu cầu sắp xếp đặc biệt"
+      ],
+      "rows": [
+       [
+        "Auto-confirm cho AGT (tùy tình trạng đáp ứng)",
+        "Hỏi khách sạn → Chuyển phản hồi cho AGT"
+       ],
+       [
+        "Phòng tầng cao",
+        "Đón / đưa sân bay"
+       ],
+       [
+        "View đẹp / view biển / view thành phố",
+        "Extra bed / nôi em bé"
+       ],
+       [
+        "Phòng đẹp / yên tĩnh",
+        "Dịch vụ giao hàng (hoa, bánh, quà)"
+       ],
+       [
+        "Gần thang máy / vị trí phòng cụ thể",
+        "Early check-in / late check-out"
+       ],
+       [
+        "Muốn phòng không hút thuốc",
+        "Phòng thông nhau / liền kề"
+       ],
+       [
+        "Trang trí trăng mật / kỷ niệm (tiêu chuẩn)",
+        "Sắp xếp suất ăn theo chế độ đặc biệt"
        ]
       ]
      }
@@ -6272,6 +6968,183 @@ window.SOP_PAYLOAD = {
         "代理商订单号",
         "核实订单信息 → 确定所需的下一步",
         "酒店或相关团队"
+       ]
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả cuộc gọi đến mà bộ phận front desk hoặc team quản lý booking nhận từ khách sạn hoặc agent (AGT) liên quan đến bất kỳ booking đang active nào."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Team Booking",
+        "Nghe máy, xác định người gọi, yêu cầu đúng số booking, kiểm tra thông tin booking, xử lý vấn đề và escalate hoặc thông báo cho bên liên quan."
+       ],
+       [
+        "Team liên quan / Supervisor",
+        "Tiếp nhận các case escalate hoặc công việc follow up theo chỉ đạo của team booking."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nghe máy với lời chào chuẩn & xác định người gọi"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nghe máy ngay với lời chào chuẩn của VNOP:"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "\"Good morning / afternoon / evening, this is [VNOP member name] speaking, how can I assist you?\""
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Dùng lời chào đúng theo thời điểm trong ngày:",
+       "Good morning  — trước 12:00 PM",
+       "Good afternoon — 12:00 PM đến 6:00 PM",
+       "Good evening  — sau 6:00 PM",
+       "Đề nghị người gọi cho biết họ là ai:",
+       "Anh/chị gọi từ khách sạn hay là agent (AGT)?",
+       "Nếu chưa rõ danh tính, hỏi tên công ty hoặc tên khách sạn để xác nhận."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Yêu cầu số booking"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Người gọi là khách sạn"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Yêu cầu khách sạn cung cấp ELLIS Booking Number.",
+       "Mở booking trên hệ thống ELLIS.",
+       "Đối chiếu thông tin booking với thông tin của khách sạn:",
+       "Tên khách",
+       "Ngày check-in / check-out",
+       "Loại phòng và giá",
+       "Trạng thái booking"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Người gọi là Agent (AGT)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Yêu cầu agent cung cấp Agent Booking Number.",
+       "Mở booking trên hệ thống bằng agent booking number.",
+       "Kiểm tra thông tin booking:",
+       "Tên khách",
+       "Ngày check-in / check-out",
+       "Tên khách sạn và trạng thái booking"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Nắm vấn đề & xử lý"
+     },
+     {
+      "t": "para",
+      "text": "Nếu người gọi là khách sạn:"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Lắng nghe vấn đề của khách sạn (ví dụ: hỏi về booking, vấn đề của khách, thay đổi booking, hủy hoặc special request).",
+       "Giải quyết và hỗ trợ vấn đề của khách sạn dựa trên thông tin booking đã kiểm tra.",
+       "Xác định việc cần follow up:",
+       "Thông báo cho Agent (AGT): chuyển lời nhắn hoặc cập nhật của khách sạn đến agent liên quan.",
+       "Thông báo cho team liên quan: escalate nội bộ nếu vấn đề cần bộ phận khác xử lý.",
+       "Ghi lại toàn bộ thông tin cuộc gọi, vấn đề được nêu và hành động đã thực hiện trên hệ thống booking."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Nếu người gọi là Agent (AGT):"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Lắng nghe yêu cầu hoặc vấn đề của agent (ví dụ: reconfirm, đổi tên, đổi ngày, hủy, special request).",
+       "Xác định bước tiếp theo dựa trên loại yêu cầu:",
+       "Liên hệ khách sạn: nếu yêu cầu cần khách sạn kiểm tra hoặc xử lý (ví dụ: reconfirm, sắp xếp đặc biệt, thay đổi booking).",
+       "Thông báo cho team liên quan: escalate nội bộ nếu yêu cầu cần bộ phận khác xử lý.",
+       "Tham khảo SOP tương ứng với loại yêu cầu cụ thể và thực hiện theo đó.",
+       "Ghi lại toàn bộ thông tin cuộc gọi, yêu cầu và hành động đã thực hiện trên hệ thống booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn xác định người gọi trước khi yêu cầu số booking — không bao giờ tự đoán loại người gọi.",
+       "Người gọi từ khách sạn phải cung cấp ELLIS booking number; người gọi là agent phải cung cấp Agent booking number. Không xử lý tiếp nếu chưa kiểm tra đúng số.",
+       "Toàn bộ thông tin cuộc gọi phải được ghi lại trên hệ thống booking ngay sau khi gọi, bao gồm: danh tính người gọi, số booking, vấn đề được nêu, hành động đã thực hiện và các bên đã được thông báo.",
+       "Nếu vấn đề được nêu nằm ngoài phạm vi của VNOP, escalate kịp thời đến team liên quan và thông báo cho người gọi các bước tiếp theo.",
+       "Luôn giữ thái độ chuyên nghiệp và lịch sự trong suốt cuộc gọi, bất kể vấn đề được nêu là gì.",
+       "Nếu người gọi không cung cấp được số booking hợp lệ, lịch sự đề nghị họ kiểm tra lại và gọi lại, hoặc đề nghị tra cứu booking bằng tên khách và ngày check-in như phương án phụ."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Bảng tra cứu nhanh xử lý cuộc gọi:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Người gọi",
+       "Số booking cần có",
+       "Hành động tiếp theo",
+       "Thông báo / Escalate đến"
+      ],
+      "rows": [
+       [
+        "Khách sạn",
+        "ELLIS Booking Number",
+        "Kiểm tra thông tin booking trên ELLIS → Hỗ trợ vấn đề của khách sạn",
+        "Agent hoặc team liên quan"
+       ],
+       [
+        "Agent (AGT)",
+        "Agent Booking Number",
+        "Kiểm tra thông tin booking → Xác định bước tiếp theo",
+        "Khách sạn hoặc team liên quan"
        ]
       ]
      }
@@ -7075,6 +7948,197 @@ window.SOP_PAYLOAD = {
        ]
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking cần reject với agent, do bộ phận front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Team Booking",
+        "Tiếp nhận yêu cầu reject, kiểm tra phương án upgrade/thay thế, gửi email reject, xử lý hủy, áp dụng compensation khi cần, xác định bên gây lỗi và follow up với khách sạn nếu cần."
+       ],
+       [
+        "Hotel Operations",
+        "Phản hồi việc phía khách sạn có thể chi trả compensation hay không."
+       ],
+       [
+        "Finance / Team liên quan",
+        "Nhận báo cáo compensation hàng tháng để theo dõi và xử lý."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Tiếp nhận yêu cầu reject & kiểm tra hạn hủy"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Tiếp nhận yêu cầu reject booking.",
+       "Kiểm tra chính sách hủy và hạn hủy của booking:",
+       "Hạn hủy còn XA (còn nhiều thời gian):",
+       "Ghi nhận booking và theo dõi.",
+       "Chờ và quan sát — nếu khách tự hủy booking trong thời hạn hủy miễn phí, VNOP KHÔNG phải compensation.",
+       "Nếu khách KHÔNG tự hủy trước hạn → tiến hành reject và áp dụng compensation cho AGT.",
+       "Hạn hủy SẮP ĐẾN hoặc đã QUA → chuyển ngay sang Bước 2."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Kiểm tra điều kiện compensation"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xem xét lý do reject — tham khảo Bảng tham chiếu compensation tại Mục 5.",
+       "Lý do được miễn (KHÔNG cần compensation):",
+       "Thiên tai tại điểm đến của khách sạn.",
+       "Cháy hoặc nổ tại khách sạn.",
+       "Khách sạn phá sản / đóng cửa vĩnh viễn.",
+       "Tất cả lý do reject khác → áp dụng compensation 1 đêm cho AGT."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Kiểm tra phương án upgrade & thay thế"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trước khi gửi reject, kiểm tra các nội dung sau với khách sạn:",
+       "Có thể upgrade phòng miễn phí cho khách không?",
+       "Nếu CÓ: đề xuất upgrade cho agent / khách — nếu được chấp nhận thì không cần reject, cập nhật booking tương ứng.",
+       "Có khách sạn thay thế không?",
+       "Nếu CÓ: chuyển sang Bước 3A.",
+       "Nếu KHÔNG có upgrade và KHÔNG có phương án thay thế: chuyển sang Bước 3B."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3A – Có khách sạn thay thế"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Đề xuất phương án khách sạn thay thế cho agent / khách.",
+       "Khách đồng ý khách sạn thay thế:",
+       "Tạo booking mới tại khách sạn thay thế.",
+       "Hủy booking ban đầu (miễn phí).",
+       "Áp dụng compensation đêm đầu tiên cho AGT (nếu không thuộc lý do được miễn).",
+       "Đóng case.",
+       "Khách từ chối khách sạn thay thế:",
+       "Chuyển sang Bước 3B."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3B – Không có phương án thay thế / Khách từ chối phương án thay thế"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Gửi email reject chính thức cho Agent (AGT).",
+       "Hủy booking trên hệ thống (miễn phí).",
+       "Áp dụng compensation đêm đầu tiên cho AGT (nếu không thuộc lý do được miễn).",
+       "Chuyển sang Bước 4."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Xác định bên gây lỗi (cho báo cáo compensation)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Với tất cả case có áp dụng compensation, xác định ai chịu trách nhiệm cho lỗi:",
+       "Lỗi từ phía khách sạn:",
+       "Liên hệ khách sạn để hỏi họ có sẵn sàng chi trả chi phí compensation không.",
+       "Ghi lại phản hồi của khách sạn (chi trả / không chi trả) trên hệ thống booking.",
+       "Đưa vào báo cáo compensation hàng tháng ở mục 'Hotel Fault'.",
+       "Lỗi từ phía VNOP:",
+       "Ghi nhận là lỗi nội bộ.",
+       "Đưa vào báo cáo compensation hàng tháng ở mục 'VNOP Fault'.",
+       "Ghi lại đầy đủ chi tiết compensation (mã booking, lý do, số tiền, bên gây lỗi) trên hệ thống booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Booking Agoda: Quy tắc reject đặc biệt"
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "QUY TẮC ĐẶC BIỆT CỦA AGODA — QUAN TRỌNG",
+      "lines": [
+       "Nếu Agoda phát hiện lý do reject là sai giá, compensation KHÔNG phải 1 đêm — mà là 100 USD mỗi phòng mỗi đêm.",
+       "QUY TẮC VNOP (chỉ đạo của CEO)\n  Không bao giờ ghi lý do reject sai sự thật. Không ghi \"Fully Booked\" khi nguyên nhân là sai giá. \n  Xử lý nguyên nhân gốc trước — kiểm tra và sửa rate/mapping trong ELLIS trước khi reject. \n  Escalate lên supervisor trước khi reject (xử lý như L2). Không tự ý reject. \n  Nếu không thể tránh việc reject, dùng kênh dispute/correction chính thức của Agoda với lý do chính xác, sau đó ghi log trên ELLIS"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn kiểm tra hạn hủy trước — nếu hạn còn xa, theo dõi booking và chỉ reject khi khách không tự hủy kịp thời.",
+       "Compensation bằng giá 1 đêm của booking áp dụng cho TẤT CẢ case reject NGOẠI TRỪ: thiên tai, cháy/nổ tại khách sạn và khách sạn phá sản.",
+       "Luôn kiểm tra upgrade miễn phí hoặc khách sạn thay thế trước khi tiến hành reject — cách này có thể giải quyết case mà không phải compensation.",
+       "Với mỗi case compensation, phải xác định và ghi nhận bên gây lỗi (lỗi khách sạn hay lỗi VNOP) cho báo cáo compensation hàng tháng.",
+       "Nếu lỗi từ phía khách sạn, luôn cố gắng thu hồi chi phí compensation từ khách sạn.\n.• Với case sai giá của Agoda, sửa rate/mapping trong ELLIS trước và escalate lên supervisor; không bao giờ ghi lý do reject sai sự thật. Rủi ro 100 USD/phòng/đêm được kiểm soát bằng cách ngăn việc đăng sai giá và dùng quy trình dispute chính thức của Agoda — không phải bằng cách khai sai lý do.",
+       "Mọi quyết định reject, số tiền compensation và trao đổi phải được ghi lại đầy đủ trên hệ thống booking."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Bảng tham chiếu compensation:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "✘  PHẢI compensation (giá 1 đêm)",
+       "✔  ĐƯỢC MIỄN compensation (không compensation)"
+      ],
+      "rows": [
+       [
+        "Khách sạn reject booking (sai giá, overbooking, v.v.)",
+        "Thiên tai tại điểm đến của khách sạn"
+       ],
+       [
+        "Lỗi nội bộ VNOP / sự cố hệ thống",
+        "Cháy hoặc nổ tại khách sạn"
+       ],
+       [
+        "Mọi lý do reject khác không nằm trong danh sách được miễn",
+        "Khách sạn phá sản / đóng cửa vĩnh viễn"
+       ]
+      ]
+     }
     ]
    }
   },
@@ -7794,6 +8858,177 @@ window.SOP_PAYLOAD = {
      {
       "t": "para",
       "text": "错误信息处理参考表:"
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking pending / failed hiển thị trên ELLIS, được bộ phận front desk hoặc team quản lý booking kiểm tra hai lần mỗi ngày. Cần đặc biệt lưu ý các booking xử lý qua các kênh CMS: Sanha, TL-Lincoln và Hotelink."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Team Booking",
+        "Kiểm tra ELLIS hai lần mỗi ngày để tìm booking pending/failed, đánh giá thông báo lỗi, xác minh với khách sạn và agent khi cần, và thực hiện hướng xử lý phù hợp."
+       ],
+       [
+        "Hotel Operations",
+        "Xác nhận đã nhận được booking bị failed hay chưa và xử lý hủy miễn phí nếu áp dụng."
+       ],
+       [
+        "Finance / Team liên quan",
+        "Tiếp nhận và xử lý báo cáo loss cho các case không giải quyết được."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Lịch kiểm tra hàng ngày"
+     },
+     {
+      "t": "para",
+      "text": "Công việc này phải được thực hiện hai lần mỗi ngày, vào mọi ngày làm việc:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Phiên kiểm tra",
+       "Thời gian khuyến nghị"
+      ],
+      "rows": [
+       [
+        "🌅  Kiểm tra buổi sáng",
+        "Đầu ca / 9:00 AM"
+       ],
+       [
+        "🌆  Kiểm tra buổi chiều",
+        "Cuối ca / 5:00 PM"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Mở ELLIS và lọc các booking có status: Pending hoặc Failed / Available.",
+       "Xem lại từng booking một — không được bỏ qua hàng loạt khi chưa kiểm tra error message."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Xem Error Message trên ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Với mỗi booking pending / failed, đọc kỹ error message trên ELLIS.",
+       "Xác định hành động cần làm dựa trên loại lỗi — tham khảo Error Action Reference Table ở Mục 5.",
+       "Lỗi có thể bỏ qua: xác nhận không có booking nào được truyền đi, ghi log là đã bỏ qua và đóng case.",
+       "Lỗi cần xử lý: chuyển sang Bước 3."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Booking qua CMS Channel — Cần đặc biệt cẩn thận"
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "CMS CHANNEL — YÊU CẦU ĐẶC BIỆT CẨN THẬN",
+      "lines": [
+       "Channel: Sanha  |  TL-Lincoln  |  Hotelink",
+       "Các CMS channel này có thể vẫn truyền booking đến khách sạn ngay cả khi booking hiển thị failed ở phía agent. Luôn liên hệ trực tiếp khách sạn để xác minh họ có nhận được booking hay không."
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Với tất cả booking qua Sanha, TL-Lincoln hoặc Hotelink — bất kể error message là gì — luôn liên hệ trực tiếp khách sạn để xác nhận họ có nhận được booking hay không.",
+       "Khách sạn KHÔNG nhận được booking:",
+       "Xác nhận với ELLIS rằng booking đã failed hoàn toàn.",
+       "Không cần xử lý thêm — ghi log là đã giải quyết (failed ở cả hai phía).",
+       "Khách sạn CÓ nhận được booking:",
+       "Chuyển sang Bước 4."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Khách sạn đã nhận booking bị failed"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Yêu cầu khách sạn hủy miễn phí, giải thích rằng booking đã failed ở phía agent."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Khách sạn đồng ý hủy miễn phí"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thực hiện hủy miễn phí với khách sạn.",
+       "Cập nhật ELLIS và đóng booking. ✔ Hoàn tất."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Khách sạn tính full charge (đã quá Cancellation Deadline)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Liên hệ Agent (AGT) để giải thích tình hình.",
+       "Thông báo cho agent rằng booking đã được confirm ở phía VNOP/khách sạn.",
+       "Kiểm tra với Agent:",
+       "Agent có thể confirm booking với khách → Khách chấp nhận booking:",
+       "Giữ booking như bình thường — không cần xử lý thêm. ✔ Hoàn tất.",
+       "Agent đã báo với khách là booking bị FAILED / cancelled:",
+       "Booking không thể đảo ngược.",
+       "Cập nhật Loss Report với đầy đủ chi tiết (booking ref, hotel charge, lý do).",
+       "Escalate lên supervisor và team liên quan để thu hồi loss nếu áp dụng được."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Việc kiểm tra này phải được thực hiện HAI LẦN mỗi ngày, không có ngoại lệ — buổi sáng và buổi chiều. Bỏ sót một lượt có thể khiến booking failed không được phát hiện và trở thành booking bị tính phí.",
+       "Luôn đọc error message trên ELLIS trước khi quyết định xử lý hay bỏ qua — không được mặc định mọi booking failed đều giống nhau.",
+       "Booking qua CMS channel (Sanha, TL-Lincoln, Hotelink) BẮT BUỘC phải xác minh trực tiếp với khách sạn — kể cả khi ELLIS hiển thị booking là failed.",
+       "Nếu khách sạn tính full charge do đã quá Cancellation Deadline và agent đã báo với khách là booking failed, loss phải được ghi vào Loss Report.",
+       "Không bao giờ mặc định booking failed là vô hại — luôn xác minh cả phía khách sạn và phía agent đã khớp nhau.",
+       "Mọi hành động đã thực hiện (đã check, đã xác minh, đã hủy, đã report loss) phải được ghi log vào ELLIS ngay lập tức."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Error Message Action Reference Table:"
      }
     ]
    }
@@ -8667,6 +9902,216 @@ window.SOP_PAYLOAD = {
        [
         "更容易与内容团队协调修复",
         "与内容团队协调,调查映射来源"
+       ]
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đang active được phát hiện lỗi mapping room type — từ OhMyHotel sang agent hoặc từ phía partner của agent — do front desk hoặc team quản lý booking xử lý, phối hợp với Content Team."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Xác nhận lỗi mapping với khách sạn, trao đổi với agent, thu thập voucher làm bằng chứng, follow up việc thanh toán chênh lệch giá và rà soát các booking tương lai."
+       ],
+       [
+        "Content Team",
+        "Điều tra nguồn gốc lỗi mapping, phối hợp với agent hoặc partner của agent để sửa mapping sai, và xác minh việc sửa đã được áp dụng."
+       ],
+       [
+        "Agent (AGT)",
+        "Cung cấp voucher của khách nếu có, xác nhận sai lệch mapping và thanh toán chênh lệch giá cho OhMyHotel khi áp dụng."
+       ],
+       [
+        "Khách sạn",
+        "Cung cấp dịch vụ theo room type họ nhận được trong booking, cung cấp voucher của khách cho OhMyHotel nếu khách không thể/không muốn thanh toán trực tiếp."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Xác định & Xác nhận lỗi mapping"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Booking sai mapping được xác định khi room type trên voucher của khách không khớp với room type khách sạn nhận được.",
+       "Liên hệ khách sạn để xác nhận room type họ nhận được trong booking.",
+       "Khách sạn phải cung cấp dịch vụ theo room type họ nhận được — KHÔNG phải room type hiển thị trên voucher của khách."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Trao đổi với khách"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Khách đồng ý ở room type mà khách sạn nhận được"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Không cần xử lý upgrade phòng thêm.",
+       "Chuyển sang Bước 3 để xử lý chênh lệch giá."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Khách muốn room type ghi trên voucher"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Lịch sự thông báo cho khách rằng room type trên voucher khác với room type khách sạn nhận được.",
+       "Nếu khách muốn room type theo voucher, khách phải thanh toán chênh lệch giá trực tiếp cho khách sạn.",
+       "Khách đồng ý thanh toán trực tiếp cho khách sạn:",
+       "Khách thanh toán phần chênh lệch với khách sạn. VNOP không cần xử lý thêm về room type.",
+       "Chuyển sang Bước 3 để xử lý thu hồi do mapping.",
+       "Khách từ chối thanh toán và khách sạn yêu cầu OhMyHotel chịu chi phí:",
+       "Yêu cầu khách sạn cung cấp voucher của khách cho OhMyHotel làm bằng chứng.",
+       "Chuyển sang Bước 3."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Thu thập voucher & Thu hồi chênh lệch giá từ AGT"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Có voucher"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Voucher từ khách xác nhận sai lệch room type — bằng chứng mạnh.",
+       "Liên hệ Agent (AGT) và giải thích rõ vấn đề mapping.",
+       "Yêu cầu agent thanh toán chênh lệch giá cho OhMyHotel.",
+       "Follow up liên tục với agent cho đến khi chênh lệch giá được thanh toán đầy đủ. ✔"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Không có voucher"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "VNOP vẫn liên hệ Agent và yêu cầu thanh toán chênh lệch giá.",
+       "Nếu agent yêu cầu voucher làm bằng chứng HOẶC agent phủ nhận booking này có lỗi mapping:",
+       "Sẽ rất khó buộc agent thanh toán chênh lệch giá.",
+       "Escalate lên supervisor. Ghi nhận case vào hệ thống.",
+       "Phối hợp với Content Team để điều tra và xác nhận lỗi mapping từ nguồn."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "QUAN TRỌNG — Voucher là bằng chứng then chốt",
+      "lines": [
+       "Sai mapping có thể phát sinh từ OhMyHotel → Agent, HOẶC từ phía partner của Agent.",
+       "Có voucher của khách sẽ giúp việc xác nhận lỗi mapping đến từ phía nào dễ hơn rất nhiều.",
+       "Luôn yêu cầu voucher từ khách sạn hoặc khách càng sớm càng tốt trong quá trình xử lý."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Phối hợp với Content Team để sửa mapping"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Báo lỗi mapping cho Content Team với đầy đủ chi tiết: booking reference, hotel name, room type sai trên voucher, room type đúng mà khách sạn nhận được, và tên agent/partner.",
+       "Content Team sẽ:",
+       "Điều tra xem lỗi mapping đến từ phía OhMyHotel hay phía partner của agent.",
+       "Liên hệ agent hoặc partner của agent để yêu cầu sửa mapping sai.",
+       "Kiểm tra và xác nhận mapping đã được sửa đúng.",
+       "VNOP phải follow up với Content Team để đảm bảo việc sửa đã hoàn tất và lỗi tương tự không tái diễn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Rà soát các booking tương lai"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi xác nhận lỗi mapping, kiểm tra ngay tất cả booking tương lai được tạo theo cùng mapping đó.",
+       "Với mỗi booking tương lai bị ảnh hưởng:",
+       "Liên hệ Agent để thông báo về lỗi mapping.",
+       "Yêu cầu Agent báo cho khách của họ room type đúng mà khách sẽ nhận tại khách sạn.",
+       "Đề nghị Agent xác nhận rằng khách đã nắm được room type đúng.",
+       "Ghi nhận tất cả xác nhận của agent vào hệ thống booking.",
+       "Tiếp tục theo dõi cho đến khi tất cả booking tương lai bị ảnh hưởng đã được thông báo và xác nhận."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn xác nhận với khách sạn trước — khách sạn phải cung cấp room type họ nhận được, không phải room type hiển thị trên voucher của khách.",
+       "Yêu cầu voucher của khách càng sớm càng tốt. Việc có voucher rất quan trọng để xác nhận lỗi mapping và thu hồi chênh lệch giá từ agent.",
+       "Sai mapping có thể phát sinh từ OhMyHotel hoặc từ partner của agent — VNOP và Content Team phải điều tra nguồn gốc trước khi quy trách nhiệm.",
+       "Nếu agent phủ nhận lỗi mapping và không có voucher, việc thu hồi chênh lệch giá sẽ rất khó. Escalate lên supervisor và ghi nhận toàn bộ kết quả tìm được.",
+       "VNOP phải follow up với agent về việc thanh toán chênh lệch giá cho đến khi thanh toán xong hoàn toàn — không đóng case khi chưa xác nhận được thanh toán.",
+       "Sau khi phát hiện bất kỳ lỗi mapping nào, luôn kiểm tra và trao đổi với agent về TẤT CẢ booking tương lai theo cùng mapping — không đợi đến khi khách đến.",
+       "Bắt buộc phối hợp với Content Team cho mọi case lỗi mapping — xử lý nguyên nhân gốc giúp tránh lỗi tương tự tái diễn ở các booking tương lai."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Việc có voucher hay không — Tóm tắt ảnh hưởng:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "✔  Có voucher",
+       "✘  Không có voucher"
+      ],
+      "rows": [
+       [
+        "Bằng chứng mạnh để xác nhận lỗi mapping",
+        "Khó chứng minh lỗi mapping với agent"
+       ],
+       [
+        "Liên hệ AGT và yêu cầu thanh toán chênh lệch giá",
+        "Vẫn yêu cầu AGT thanh toán phần chênh lệch"
+       ],
+       [
+        "Follow up cho đến khi chênh lệch giá được thanh toán đầy đủ",
+        "Nếu AGT yêu cầu voucher hoặc phủ nhận lỗi mapping — rất khó buộc thanh toán"
+       ],
+       [
+        "Dễ phối hợp sửa lỗi với Content Team hơn",
+        "Phối hợp với Content Team để điều tra nguồn mapping"
        ]
       ]
      }
@@ -10422,6 +11867,435 @@ window.SOP_PAYLOAD = {
        ]
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking Exclusive Rate (Hard/Soft Block) của các khách sạn Amanek cần tạo thủ công trên website đặt phòng của khách sạn, do front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Kiểm tra ELLIS để tìm booking cần tạo thủ công, hoàn tất booking trên website khách sạn, nhập HCN vào ELLIS, và theo dõi/hủy booking khi cần."
+       ],
+       [
+        "JP Team",
+        "Xác minh và tư vấn về chênh lệch giá giữa ELLIS và hệ thống đặt phòng của khách sạn trước khi tạo booking."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này gồm 3 giai đoạn:"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 1",
+      "lines": [
+       "Kiểm tra Reservation trên ELLIS"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 1.1 – Tìm các booking cần tạo thủ công"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Mở ELLIS và tìm theo một trong các cách sau:",
+       "Hotel Name: nhập tên khách sạn Amanek (ví dụ \"Amanek Beppu Yura-re\")",
+       "Hotel Code: nhập mã khách sạn (ví dụ 713510)",
+       "Chọn Check-in Date dựa theo Cancellation Deadline của các booking cần xử lý.",
+       "Đặt BKG Status là \"Reserved\" và Contract là \"Exclusive Rate\", sau đó click Search."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "",
+      "lines": [
+       "Chọn 'Reserved' ở BKG Status sẽ chỉ hiển thị các booking Exclusive Rate."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 1.2 – Xác định booking chưa có HCN"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trong kết quả tìm kiếm, tìm các reservation KHÔNG có số bên cạnh \"Reserved\" ở cột Booking Status.",
+       "Booking không có số = chưa được gán HCN = vẫn cần tạo booking khách sạn thủ công.",
+       "Booking đã có số = đã hoàn tất booking khách sạn. Bỏ qua booking này."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 1.3 – Mở chi tiết booking"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Click vào Booking Number của reservation cần đặt trên trang khách sạn để mở chi tiết.",
+       "Ghi lại tên khách, check-in date, check-out date, room type và số phòng."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "",
+      "lines": [
+       "Hoàn tất Giai đoạn 1 — Chuyển sang Giai đoạn 2."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 2",
+      "lines": [
+       "Đặt phòng trên website khách sạn"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.1 – Truy cập website Amanek"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Mở website chính thức của Amanek:"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "https://amanekhotels.jp/"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Click tab \"宿泊予約\" (Accommodation Reservation) ở góc trên bên phải.",
+       "Chọn Hotel Name, nhập check-in date, số đêm, số phòng và số khách, sau đó click Search."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.2 – Corporate Login"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Kéo xuống trên trang kết quả và click \"Corporate Login\".",
+       "Nhập thông tin đăng nhập corporate:"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Thông tin đăng nhập Corporate Login",
+      "lines": [
+       "Account: ohmyhotelnco-AMANEK",
+       "Access Key: XXXX"
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nếu đăng nhập thành công, màn hình sẽ hiện thông báo xác nhận."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.3 – Reserve Guest Room"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi đăng nhập, click \"Reserve Guest Room\" ở giữa phía dưới màn hình.",
+       "Chọn ngày check-in/check-out và số khách mong muốn, sau đó click Search."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.4 – Kiểm tra giá & Chọn phòng"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Kiểm tra room type và giá phòng hiển thị trên kết quả tìm kiếm.",
+       "Xác nhận giá khớp với Rate & Allotment trên ELLIS trước khi tiếp tục."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "QUAN TRỌNG — Quy tắc khi lệch giá",
+      "lines": [
+       "Nếu giá trên website khách sạn KHÔNG khớp với buying rate trên ELLIS, KHÔNG được tạo booking.",
+       "Liên hệ JP Team để kiểm tra và xác nhận giá đúng trước khi tiếp tục."
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi đã xác nhận, click \"Book Now\".",
+       "Trên màn hình Shopping Cart, click \"Login\"."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.5 – Đăng nhập bằng tài khoản OhMyHotel"
+     },
+     {
+      "t": "para",
+      "text": "Đăng nhập bằng tài khoản OhMyHotel để đảm bảo thẻ AMEX corporate được tự động điền cho thanh toán:"
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Tài khoản OhMyHotel (Thanh toán)",
+      "lines": [
+       "E-mail: booking@ohmyhotel.com",
+       "Password: XXXX",
+       "Thẻ: AMEX corporate card (tự động điền sau khi đăng nhập) — thông tin thẻ do Accounting giữ"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.6 – Nhập thông tin khách"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhập thông tin khách bắt buộc theo booking trên ELLIS: tên khách và giới tính. Email và số điện thoại được tự động điền.",
+       "Click \"Process to detailed information entry\" và trả lời các câu hỏi bổ sung.",
+       "Đặt giờ đến là 15:00.",
+       "Ngoại lệ: nếu tạo booking sau 15:00 cho check-in trong ngày → chọn khung giờ gần nhất còn chọn được.",
+       "Click \"Continue to guest information entry\"."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.7 – Thanh toán & Xác nhận Reservation"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ở phần Payment Information Entry, chọn thẻ AMEX có đuôi 1007.",
+       "Kiểm tra kỹ lại toàn bộ thông tin khách và giá phòng.",
+       "Click \"Reservation\" để hoàn tất booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.8 – Copy Reservation Number"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi reservation hoàn tất, một Reservation Number sẽ được tạo và hiển thị trên màn hình.",
+       "Copy Reservation Number này ngay lập tức."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "KHÔNG đóng trang này hoặc chuyển trang cho đến khi đã lưu Reservation Number.",
+      "lines": [
+       "Reservation Number chính là HCN — bắt buộc phải nhập vào ELLIS ở Giai đoạn 3.",
+       "Nếu làm mất số này, bạn sẽ phải đăng nhập lại website khách sạn để lấy lại."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "",
+      "lines": [
+       "Hoàn tất Giai đoạn 2 — Chuyển sang Giai đoạn 3."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 3",
+      "lines": [
+       "Nhập HCN vào ELLIS"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3.1 – Dán Reservation Number vào ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Quay lại ELLIS Booking Detail của reservation ở Giai đoạn 1.",
+       "Dán Reservation Number đã copy vào field [Confirm No.].",
+       "Click Save."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "CỰC KỲ QUAN TRỌNG — KHÔNG thay đổi Booking Status trên ELLIS.",
+      "lines": [
+       "Chỉ cập nhật field HCN (Confirm No.).",
+       "Booking status phải giữ nguyên."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "",
+      "lines": [
+       "Hoàn tất Giai đoạn 3 — Việc tạo booking thủ công đã xong."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình hủy booking"
+     },
+     {
+      "t": "para",
+      "text": "Khi một booking bị cancel trên ELLIS, booking đó cũng phải được hủy thủ công trên website đặt phòng của khách sạn."
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xác định các booking đã cancel trên ELLIS có booking khách sạn tương ứng (tức là đã được gán HCN).",
+       "Đăng nhập website khách sạn Amanek bằng thông tin đăng nhập corporate.",
+       "Tìm reservation bằng Reservation Number (HCN) và thực hiện hủy.",
+       "Xác nhận việc hủy đã hoàn tất ở phía khách sạn.",
+       "Ghi log thao tác hủy vào hệ thống booking ELLIS."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "BẮT BUỘC phải hủy trên website khách sạn khi booking bị cancel trên ELLIS.",
+      "lines": [
+       "Không hủy ở phía khách sạn có thể khiến khách sạn vẫn giữ reservation active cho một khách sẽ không đến — gây tranh chấp và có thể bị tính phí."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6. Công việc theo dõi hàng ngày"
+     },
+     {
+      "t": "h",
+      "text": "Hard Block — Check hàng ngày lúc 17:00 giờ VN"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Mỗi ngày lúc 17:00 (giờ Việt Nam), kiểm tra xem còn phòng nào chưa bán trong allocation Hard Block hay không.",
+       "Nếu còn phòng chưa bán mà chưa được tạo ở phía khách sạn → tạo trên website đặt phòng của khách sạn theo Giai đoạn 2.",
+       "Lưu ý: Khách sạn Soft Block KHÔNG cần tạo phòng chưa bán. Chỉ khách sạn Hard Block mới cần check hàng ngày này."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Booking check-in trong ngày (Last-Minute)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Với booking có ngày check-in trong ngày, BẮT BUỘC tạo booking trên hệ thống khách sạn càng sớm càng tốt.",
+       "Nếu booking không được tạo kịp thời, khách đến sẽ không có phòng, có thể phát sinh chi phí compensation."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Booking cần HCN theo yêu cầu của partner"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Một số booking được tạo ở phía khách sạn do partner yêu cầu HCN.",
+       "Với các booking này, theo dõi liên tục booking status trên ELLIS.",
+       "Nếu booking bị cancel trên ELLIS → hủy thủ công ngay ở phía khách sạn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn tạo booking dựa theo Cancellation Deadline — đây là căn cứ xác định booking nào cần xử lý trước.",
+       "Với booking check-in trong ngày, tạo booking khách sạn ngay khi nhận được trên ELLIS — không được trì hoãn.",
+       "Nếu giá trên website đặt phòng của khách sạn khác với buying rate trên ELLIS, KHÔNG tạo booking. Liên hệ JP Team trước.",
+       "Đối với Hotel AMANEK Osaka Namba: website yêu cầu zip code khi tạo booking. Sử dụng: Zip Code 542-0074, Country: Japan, Address: 1-9-7 Sennichimae, Chuo-ku, Osaka City, Osaka Prefecture.",
+       "Với booking nhiều hơn một phòng: hệ thống đặt phòng của khách sạn không hỗ trợ tạo nhiều phòng trong một lần nhập. Mỗi phòng phải được tạo thành một booking riêng (ví dụ 2 phòng = tạo booking hai lần).",
+       "Tên khách sạn trên ELLIS và trên website khách sạn có thể khác nhau — luôn tham khảo Hotel Name Reference Table bên dưới.",
+       "Khi cancel trên ELLIS, luôn kiểm tra xem có booking ở phía khách sạn không (đã gán HCN) và hủy trên cả website khách sạn."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Hotel Name Reference Table (ELLIS vs. Website khách sạn):"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Hotel Name trên ELLIS",
+       "Hotel Name trên website đặt phòng"
+      ],
+      "rows": [
+       [
+        "AMANEK Beppu YULA-RE (713510)",
+        "Amanek Beppu Yurari"
+       ],
+       [
+        "Hotel Amanek Shinjuku Kabukicho (834452)",
+        "Hotel Amanek Shinjuku Kabukicho"
+       ],
+       [
+        "Hotel AMANEK Osaka Namba (1001586)",
+        "Hotel Amanek Osaka Namba *(Rebranding, mở cửa lại ngày Dec 15, 2025)*"
+       ],
+       [
+        "HOTEL AMANEK Asakusa Sakurabashi (1001587)",
+        "Hotel Amanek Asakusa Sakurabashi *(Rebranding, mở cửa lại ngày Dec 29, 2025)*"
+       ]
+      ]
+     }
     ]
    },
    "applicable": "Amanek Hotels (Beppu Yula-RE, Shinjuku Kabukicho, Osaka Namba, Asakusa Sakurabashi)"
@@ -11793,6 +13667,340 @@ window.SOP_PAYLOAD = {
        "创建预订后立即记录ELLIS预订号,保存之前请勿离开当前页面。",
        "如果ELLIS中显示的价格与邮件中的价格不一致,请勿创建预订,先联系相关团队核实后再继续。",
        "所有已创建的预订(包括DMC和出差预订)都必须完整记录在ELLIS预订系统中。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho: DMC Booking: tất cả yêu cầu booking nhận qua email từ Webbeds DMC cần tạo thủ công trên ELLIS và confirm trên website dotwconnect.com. Business Trip Booking: tất cả yêu cầu booking VNOP nhận qua email từ PIC (Person In Charge) cho chuyến công tác tại Việt Nam."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Nhận email booking, tạo booking trên ELLIS, confirm trên website Webbeds DMC (chỉ DMC), và phản hồi PIC (Business Trip)."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "PHẦN A — WEBBEDS DMC BOOKING",
+      "lines": []
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình DMC Booking"
+     },
+     {
+      "t": "para",
+      "text": "Webbeds DMC sẽ tự động gửi email thông báo booking đến mailbox VNOP mỗi khi có booking mới được tạo. Email chứa đầy đủ thông tin cần thiết để tạo booking trên ELLIS."
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 1",
+      "lines": [
+       "Nhận & Xem email booking"
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận email thông báo booking từ Webbeds DMC trong mailbox VNOP.",
+       "Xem email và ghi lại tất cả thông tin booking cần thiết:",
+       "Tên khách sạn và mã khách sạn",
+       "Tên khách",
+       "Ngày Check-in / Check-out",
+       "Room type",
+       "Số phòng và số khách (người lớn / trẻ em)"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 2",
+      "lines": [
+       "Tạo booking trên ELLIS"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.1 – Mở Create Booking trên ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trên ELLIS, vào Create Booking.",
+       "Điền các field tìm kiếm sau:"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Field",
+       "Giá trị cần nhập"
+      ],
+      "rows": [
+       [
+        "Station",
+        "B2B"
+       ],
+       [
+        "Seller",
+        "200004 – Webbeds DMC"
+       ],
+       [
+        "Destination",
+        "Hotel code (ví dụ 886622) hoặc tên khách sạn theo email"
+       ],
+       [
+        "Check In / Out",
+        "Theo email booking"
+       ],
+       [
+        "Rooms / ADT / CHD",
+        "Theo email booking"
+       ],
+       [
+        "Direct Only",
+        "✔ Bắt buộc phải tick"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Click Search."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.2 – Chọn khách sạn & phòng"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trong kết quả tìm kiếm, tìm đúng khách sạn.",
+       "Click Select bên cạnh khách sạn để xem các room type và giá còn trống.",
+       "Xác minh room type và giá phòng khớp với thông tin trong email booking.",
+       "Kiểm tra cancellation policy (ví dụ Non Refundable sẽ hiển thị màu đỏ — xác nhận đúng như dự kiến).",
+       "Click Select ở đúng phòng để tiếp tục."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.3 – Điền chi tiết booking"
+     },
+     {
+      "t": "para",
+      "text": "Form Create Hotel Booking sẽ mở ra. Điền các phần sau:"
+     },
+     {
+      "t": "para",
+      "text": "Phần Booker"
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Thông tin ELLIS Booker",
+      "lines": [
+       "Booker ID: operationvn@ohmyhotel.com",
+       "Country Phone Number: 84",
+       "Mobile No: 911180438"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phần Booking Detail"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xem lại toàn bộ chi tiết booking được tự động điền (ngày, khách sạn, room type, cancellation policy) — xác minh khớp với email."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phần Travelers"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhập thông tin từng khách theo từng phòng:",
+       "Gender: chọn M hoặc F",
+       "Name (Local Language): nhập nếu có",
+       "Last Name / First Name (EN): nhập bằng tiếng Anh theo email booking",
+       "Child Birthday: nhập nếu áp dụng (đối với khách trẻ em)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2.4 – Rate, Special Requests & Create"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Phần Rate: xác minh Vendor Net và Billing Sum khớp với giá dự kiến trong email booking.",
+       "Special Requests (không bắt buộc): tick các ô phù hợp (Non Smoking Room, High Floor, Late Check In, Baby Cot, v.v.) theo yêu cầu của khách.",
+       "Thêm các special request khác ở phần free text (bằng tiếng Anh).",
+       "Click nút CREATE để hoàn tất booking trên ELLIS.",
+       "Ghi lại số booking ELLIS được tạo — số này sẽ cần ở Giai đoạn 3."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "KHÔNG đóng trang booking cho đến khi đã ghi lại số booking ELLIS.",
+      "lines": [
+       "Số booking này bắt buộc để confirm trên website Webbeds DMC ở Giai đoạn 3."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "GIAI ĐOẠN 3",
+      "lines": [
+       "Confirm booking trên website Webbeds DMC"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Sau khi tạo booking trên ELLIS, VNOP phải confirm booking trên website Webbeds DMC."
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Đăng nhập website Webbeds DMC",
+      "lines": [
+       "Website: https://www.dotwconnect.com/_extranet/login",
+       "ID: Ohmyhotel-Master",
+       "Password: XXXX"
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Đăng nhập website Webbeds DMC bằng thông tin đăng nhập ở trên.",
+       "Tìm booking — bằng một trong hai cách:",
+       "Click trực tiếp link confirmation trong email booking của Webbeds DMC (khuyến nghị), HOẶC",
+       "Tìm booking thủ công trên website.",
+       "Nhập số booking ELLIS vào ô Hotel Confirmation Number.",
+       "Hoàn tất việc confirm trên website Webbeds DMC."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "BẮT BUỘC confirm trên dotwconnect.com đối với tất cả booking Webbeds DMC.",
+      "lines": [
+       "Không confirm trên website WB nghĩa là agent sẽ không nhận được confirmation — có thể gây tranh chấp booking."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "PHẦN B — BUSINESS TRIP BOOKING",
+      "lines": []
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình Business Trip Booking"
+     },
+     {
+      "t": "para",
+      "text": "VNOP xử lý booking Business Trip cho Việt Nam. Các booking này được tạo trên ELLIS khi nhận được email yêu cầu từ PIC (Person In Charge)."
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nhận email từ PIC"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận email yêu cầu booking Business Trip từ PIC.",
+       "Xem email và xác nhận tất cả thông tin booking cần thiết:",
+       "Tên người đi công tác",
+       "Tên và địa điểm khách sạn",
+       "Ngày Check-in / Check-out",
+       "Room type và số phòng",
+       "Số khách",
+       "Các special request (nếu có)",
+       "Reply PIC để xác nhận đã nhận yêu cầu."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Tạo booking trên ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Làm theo các bước tạo booking trên ELLIS giống Phần A (Bước 2.1 – 2.4).",
+       "Dùng cùng thông tin Booker (operationvn@ohmyhotel.com).",
+       "Điều chỉnh Seller và các field tìm kiếm theo khách sạn và channel của booking business trip.",
+       "Hoàn tất và tạo booking trên ELLIS."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Thông báo cho PIC"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi tạo booking thành công trên ELLIS, reply email của PIC kèm:",
+       "Số booking ELLIS (confirmation number)",
+       "Tên khách sạn, room type, ngày check-in / check-out",
+       "Chi tiết cancellation policy"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Booking Business Trip không cần confirm trên website Webbeds DMC.",
+      "lines": [
+       "Booking Business Trip được confirm trực tiếp với PIC qua email — không cần confirm trên portal của bên thứ ba."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Đối với booking Webbeds DMC: luôn confirm trên dotwconnect.com sau khi tạo trên ELLIS — bước này là bắt buộc.",
+       "Ô 'Direct Only' trên ELLIS phải luôn được tick khi tìm kiếm cho booking Webbeds DMC.",
+       "Luôn xác minh room type, giá và cancellation policy khớp với email trước khi click Create.",
+       "Đối với booking Business Trip: tạo booking sớm nhất có thể sau khi nhận email của PIC — yêu cầu trong ngày rất gấp về thời gian.",
+       "Luôn ghi lại số booking ELLIS ngay sau khi tạo booking — không chuyển sang trang khác trước khi đã lưu số này.",
+       "Nếu rate hiển thị trên ELLIS khác với rate trong email, không tạo booking — liên hệ team liên quan để xác minh trước khi tiếp tục.",
+       "Tất cả booking đã tạo (cả DMC và Business Trip) phải được log đầy đủ thông tin trên hệ thống booking ELLIS."
       ]
      }
     ]
@@ -13192,6 +15400,346 @@ window.SOP_PAYLOAD = {
        "对于儿童客人,必须填写Child Birthday字段,以确保价格正确。"
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho mọi trường hợp VNOP nhận yêu cầu tạo booking thủ công trên ELLIS cho khách trực tiếp (B2C), do front desk hoặc team quản lý booking xử lý."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Nhận yêu cầu booking B2C, tạo booking trên ELLIS với đúng cấu hình B2C, và confirm thông tin booking cho người yêu cầu."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Khi nào cần tạo B2C Manual Booking?",
+      "lines": [
+       "VNOP tạo B2C manual booking khi nhận được yêu cầu book thay cho khách trực tiếp.",
+       "Các tình huống thường gặp: khách liên hệ trực tiếp VNOP, team nội bộ yêu cầu phòng cho khách, hoặc cần tạo lại booking thủ công."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nhận & confirm yêu cầu booking"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận yêu cầu booking B2C (qua email, điện thoại hoặc yêu cầu nội bộ).",
+       "Confirm và ghi lại tất cả thông tin bắt buộc:",
+       "Quốc tịch của khách",
+       "Tên hotel hoặc hotel code",
+       "Ngày check-in / check-out",
+       "Số phòng, số người lớn và trẻ em",
+       "Loại phòng mong muốn (nếu có chỉ định)",
+       "Tên khách",
+       "Các special request (nếu có)"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Tìm hotel trên ELLIS (Create Booking)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trên ELLIS, vào Create Booking.",
+       "Điền các trường tìm kiếm sau — lưu ý các giá trị riêng cho B2C:"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Field",
+       "Giá trị cần nhập"
+      ],
+      "rows": [
+       [
+        "Station",
+        "B2C\n⚠ Bắt buộc là B2C — không phải B2B"
+       ],
+       [
+        "Domain",
+        "ohmyhotel.com  HOẶC  ohmytrip.com\nChọn theo kênh đặt phòng của khách"
+       ],
+       [
+        "C.Nationality",
+        "Quốc tịch của khách (vd: KR – Korea)\nNhập đúng quốc tịch — thông tin này ảnh hưởng đến rate hiển thị"
+       ],
+       [
+        "Destination",
+        "Hotel code (vd: 886622) hoặc tên hotel\nTheo yêu cầu booking"
+       ],
+       [
+        "Check In / Out",
+        "Theo yêu cầu booking"
+       ],
+       [
+        "Rooms / ADT / CHD",
+        "Theo yêu cầu booking"
+       ],
+       [
+        "Direct Only",
+        "✔ Bắt buộc phải tick"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Click Search."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "B2C và B2B — Khác biệt chính",
+      "lines": [
+       "Station BẮT BUỘC set là B2C đối với booking của khách trực tiếp.",
+       "C.Nationality (Customer Nationality) là bắt buộc với B2C — trường này quyết định loại tiền của rate và giá hiển thị.",
+       "Với booking DMC/B2B, Station là B2B và bắt buộc chọn Seller. KHÔNG nhầm lẫn giữa hai cấu hình này."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Chọn hotel & kiểm tra giá phòng"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trong kết quả tìm kiếm, tìm đúng khách sạn.",
+       "Click Select bên cạnh khách sạn để xem các room type và giá còn trống.",
+       "Kiểm tra các điểm sau trước khi chọn phòng:",
+       "Loại phòng đúng với yêu cầu của khách",
+       "Rate (B.Sum Amount) hiển thị theo loại tiền thanh toán của khách (vd: KRW với khách Hàn Quốc)",
+       "Cancellation policy chính xác (Non Refundable hiển thị màu đỏ — xác nhận đây là điều đã dự kiến)",
+       "Bấm Select ở đúng phòng để chuyển sang form booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Điền form booking"
+     },
+     {
+      "t": "para",
+      "text": "Phần Booking Route"
+     },
+     {
+      "t": "para",
+      "text": "Phần này được tự động điền dựa trên kết quả tìm kiếm. Kiểm tra:"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Station: B2C",
+       "Domain: ohmyhotel.com hoặc ohmytrip.com (như đã chọn khi tìm kiếm)",
+       "Nationality: quốc tịch của khách (vd: KR)"
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phần Booker"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhập thông tin của thành viên team VNOP ở phần booker:"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Trường Booker",
+       "Giá trị"
+      ],
+      "rows": [
+       [
+        "Booker ID",
+        "Tài khoản của thành viên team VNOP (vd: Vicky Huynh – tu.htn@ohmyhotel.com)"
+       ],
+       [
+        "Name",
+        "Tự động điền theo Booker ID"
+       ],
+       [
+        "Country Phone Number",
+        "84 (Vietnam)"
+       ],
+       [
+        "Mobile No",
+        "911180438"
+       ],
+       [
+        "Email",
+        "Tự động điền theo Booker ID (vd: tu.htn@ohmyhotel.com)"
+       ]
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phần Booking Detail"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Rà soát toàn bộ thông tin booking được tự động điền: ngày, hotel, loại phòng, cancellation policy — xác nhận khớp với yêu cầu."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phần Travelers"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhập thông tin cho từng khách:",
+       "Gender: chọn M hoặc F cho từng khách",
+       "Name (Local Language): nhập bằng ngôn ngữ bản địa của khách nếu có (vd: tiếng Hàn)",
+       "Last Name / First Name (EN): nhập bằng tiếng Anh — bắt buộc",
+       "Child Birthday: nhập nếu có khách là trẻ em"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Rate, Special Requests & Create"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Phần Rate: kiểm tra Vendor Net, Billing Currency và Billing Sum chính xác.",
+       "Special Requests (không bắt buộc): tick các ô phù hợp (Non Smoking Room, High Floor, Late Check In, Baby Cot).",
+       "Nhập các yêu cầu đặc biệt khác (bằng tiếng Anh) vào ô nhập text tự do.",
+       "Click nút CREATE để hoàn tất booking trên ELLIS.",
+       "Ghi lại số booking ELLIS được tạo — đây là confirmation number cho khách."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "KHÔNG chuyển sang trang khác trước khi đã lưu số booking ELLIS.",
+      "lines": [
+       "Số booking phải được gửi cho người yêu cầu / khách làm xác nhận đặt phòng."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 6 – Confirm cho người yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi tạo booking, reply cho người yêu cầu (khách, team nội bộ hoặc PIC) các thông tin:",
+       "Số booking ELLIS (confirmation number)",
+       "Tên khách sạn, room type, ngày check-in / check-out",
+       "Chi tiết cancellation policy",
+       "Rate và loại tiền thanh toán"
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Booking B2C không cần confirm trên portal của bên thứ ba.",
+      "lines": [
+       "Khác với booking DMC của Webbeds, booking B2C KHÔNG cần confirm trên bất kỳ website bên ngoài nào.",
+       "Số booking ELLIS chính là xác nhận trực tiếp cho khách."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Booking B2C và B2B/DMC — Các khác biệt chính"
+     },
+     {
+      "t": "para",
+      "text": "Dùng bảng này để tra cứu nhanh, đảm bảo dùng đúng cấu hình:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Field",
+       "Booking B2C",
+       "Booking DMC / B2B"
+      ],
+      "rows": [
+       [
+        "Station",
+        "B2C",
+        "B2B"
+       ],
+       [
+        "Domain",
+        "ohmyhotel.com / ohmytrip.com",
+        "(Theo kênh của seller)"
+       ],
+       [
+        "C.Nationality",
+        "Quốc tịch của khách (vd: KR)",
+        "Không bắt buộc"
+       ],
+       [
+        "Seller",
+        "Không bắt buộc",
+        "200004 – Webbeds DMC"
+       ],
+       [
+        "Booker ID",
+        "ID của thành viên team VNOP",
+        "operationvn@ohmyhotel.com"
+       ],
+       [
+        "WB Confirmation",
+        "Không bắt buộc",
+        "Bắt buộc (dotwconnect.com)"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Station LUÔN phải set là B2C đối với booking của khách trực tiếp — không bao giờ dùng B2B cho yêu cầu B2C.",
+       "C.Nationality (Customer Nationality) là bắt buộc và phải đúng với quốc tịch thực tế của khách — ảnh hưởng trực tiếp đến loại tiền của rate và giá hiển thị.",
+       "Domain được chọn theo kênh: ohmyhotel.com hoặc ohmytrip.com.",
+       "Booker ID phải là của thành viên team VNOP đang tạo booking — không dùng tài khoản chung.",
+       "Luôn kiểm tra giá phòng và cancellation policy trước khi bấm Create — đặc biệt với phòng Non-Refundable.",
+       "Luôn gửi số booking ELLIS cho khách hoặc người yêu cầu ngay sau khi tạo.",
+       "Booking B2C không cần confirm trên bất kỳ website bên ngoài nào — khác với booking DMC.",
+       "Với khách trẻ em, phải điền trường Child Birthday để đảm bảo tính giá đúng."
+      ]
+     }
     ]
    }
   },
@@ -14229,6 +16777,257 @@ window.SOP_PAYLOAD = {
        "须在单笔预订层面识别差异,切勿在未说明涉及哪些预订的情况下就总金额提出争议。",
        "所有争议沟通(邮件、确认及结果)都必须记录在ELLIS预订系统中。",
        "多次跟进后仍未解决的争议,必须上报主管以便进一步处理。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả kênh agent do VNOP quản lý, bao gồm việc xuất invoice, thu tiền, đối soát và xử lý dispute cho mọi kỳ thanh toán (weekly, bi-weekly và monthly)."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Theo dõi kỳ thanh toán của invoice, thu tiền qua portal hoặc gửi email nhắc thanh toán invoice, export invoice từ ELLIS, đối soát với remittance của agent và xử lý dispute."
+       ],
+       [
+        "Agent (AGT)",
+        "Kiểm tra invoice, confirm số tiền và chuyển khoản thanh toán trước deadline đã thống nhất. Yêu cầu VNOP làm rõ nếu số tiền không khớp."
+       ],
+       [
+        "Finance / Team liên quan",
+        "Nhận và xử lý các khoản thanh toán đã confirm và loss report khi cần."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nắm kỳ thanh toán & chu kỳ invoice"
+     },
+     {
+      "t": "para",
+      "text": "Mỗi kênh có kỳ thanh toán riêng. ELLIS tự động gửi invoice cho agent theo chu kỳ thanh toán đã cấu hình."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Kỳ thanh toán",
+       "Mô tả",
+       "Thời điểm ELLIS gửi invoice"
+      ],
+      "rows": [
+       [
+        "Weekly",
+        "Mỗi 7 ngày",
+        "Tự động gửi hàng tuần theo ngày bắt đầu chu kỳ"
+       ],
+       [
+        "Bi-Weekly",
+        "Mỗi 14 ngày (2 lần/tháng)",
+        "Tự động gửi mỗi 2 tuần theo ngày bắt đầu chu kỳ"
+       ],
+       [
+        "Monthly",
+        "Mỗi tháng một lần",
+        "Tự động gửi vào cuối mỗi tháng billing"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "VNOP phải theo dõi lịch thanh toán của từng kênh và xử lý khi đến hạn kỳ invoice.",
+       "Tham chiếu kỳ thanh toán đã cấu hình của kênh để xác định khi nào sẽ nhận được thanh toán hoặc khi nào cần follow up."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Xác định loại kênh & cách thu tiền"
+     },
+     {
+      "t": "para",
+      "text": "Cách thu tiền phụ thuộc vào việc agent có payment portal hay không:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Loại kênh",
+       "Ví dụ",
+       "Cách thu tiền"
+      ],
+      "rows": [
+       [
+        "Agent CÓ Portal",
+        "Agoda, Ctrip, Meituan",
+        "Bấm nút 'Collect' trên portal của agent → Nhận tiền trong vòng 3–5 ngày làm việc"
+       ],
+       [
+        "Agent KHÔNG CÓ Portal",
+        "Các agent khác (không có portal)",
+        "VNOP gửi email nhắc thanh toán invoice → Agent kiểm tra và chuyển khoản trước deadline"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Agent CÓ Portal (vd: Agoda, Ctrip, Meituan)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Đăng nhập vào payment portal của agent.",
+       "Tìm invoice hoặc số dư chưa thanh toán của kỳ thanh toán hiện tại.",
+       "Bấm nút Collect / Request Payment trên portal.",
+       "Tiền sẽ về trong vòng 3–5 ngày làm việc.",
+       "Confirm đã nhận tiền trên ELLIS khi khoản thanh toán đã được ghi nhận."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Thu tiền qua Portal — Các điểm chính",
+      "lines": [
+       "Luôn bấm Collect trong đúng khung thời gian của kỳ thanh toán — thu trễ có thể làm chậm tiền về.",
+       "Không chờ agent chủ động thanh toán — VNOP phải thực hiện thu tiền qua portal."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Agent KHÔNG CÓ Portal"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Khi đến hạn kỳ invoice, gửi email nhắc thanh toán invoice cho agent.",
+       "Đính kèm invoice từ ELLIS trong email nhắc (export dạng PDF hoặc Excel).",
+       "Yêu cầu agent kiểm tra và chuyển khoản thanh toán trước deadline đã thống nhất."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Phản hồi của agent:"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Số tiền KHỚP → Agent tiến hành chuyển khoản cho OhMyHotel. Theo dõi và confirm đã nhận tiền.",
+       "Số tiền KHÔNG KHỚP → Agent yêu cầu VNOP kiểm tra và confirm. Chuyển sang Bước 3."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Export invoice từ ELLIS & đối soát"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Export invoice từ ELLIS dạng file Excel cho kỳ thanh toán liên quan.",
+       "Lấy remittance advice của agent (bảng chi tiết thanh toán do agent gửi).",
+       "So sánh từng dòng invoice ELLIS với remittance của agent:",
+       "Đối chiếu từng booking reference và số tiền trên cả hai chứng từ.",
+       "Xác định các booking có số tiền chênh lệch hoặc không có trong remittance.",
+       "Phân loại các chênh lệch:",
+       "Booking chưa được thanh toán hoàn toàn (có trong invoice ELLIS nhưng không có trong remittance của agent).",
+       "Booking được thanh toán một phần (số tiền trong remittance ít hơn số tiền trên invoice ELLIS).",
+       "Booking bị agent dispute (agent cho rằng số tiền không đúng).",
+       "Ghi lại tất cả chênh lệch phát hiện được kèm booking reference và số tiền."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Xử lý chênh lệch & mở dispute"
+     },
+     {
+      "t": "para",
+      "text": "Với bất kỳ booking nào chưa thanh toán hoặc thanh toán thiếu so với số tiền trên hệ thống ELLIS, VNOP phải mở dispute với agent."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tình huống dispute",
+       "VNOP cần làm"
+      ],
+      "rows": [
+       [
+        "Booking hoàn toàn chưa được thanh toán",
+        "Liên hệ AGT và yêu cầu thanh toán ngay. Cung cấp invoice và thông tin booking làm bằng chứng."
+       ],
+       [
+        "Booking thanh toán không đủ số tiền",
+        "Xác định số tiền còn thiếu. Liên hệ AGT yêu cầu thanh toán phần còn lại."
+       ],
+       [
+        "AGT dispute số tiền của booking",
+        "Export invoice từ ELLIS → So sánh từng dòng với remittance của AGT → Confirm hoặc điều chỉnh khi cần."
+       ],
+       [
+        "AGT yêu cầu kiểm tra & confirm",
+        "Export invoice ELLIS dạng Excel → Kiểm tra chênh lệch của booking cụ thể → Phản hồi AGT kết quả kiểm tra."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Quy trình dispute — Các quy tắc chính",
+      "lines": [
+       "Luôn dùng file Excel export từ ELLIS làm nguồn dữ liệu chính thức khi dispute số tiền với agent.",
+       "Cung cấp booking reference và số tiền cụ thể khi mở dispute — không gửi khiếu nại chung chung.",
+       "Follow up thường xuyên tất cả dispute đang mở cho đến khi được giải quyết hoàn toàn và đã confirm thanh toán.",
+       "Ghi lại toàn bộ trao đổi và kết quả dispute trên hệ thống booking ELLIS."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Theo dõi & đóng case"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi mở dispute, follow up với agent định kỳ cho đến khi toàn bộ số tiền còn nợ được thanh toán.",
+       "Khi đã nhận và confirm thanh toán, cập nhật booking status trên ELLIS tương ứng.",
+       "Nếu agent tiếp tục dispute và không đạt được hướng giải quyết, escalate lên supervisor.",
+       "Ghi lại kết quả cuối cùng (paid / partially paid / unresolved) trên hệ thống để làm báo cáo đối soát hàng tháng."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Mỗi kênh có phương thức thanh toán và kỳ thanh toán khác nhau — luôn kiểm tra cấu hình kênh trước khi gửi email nhắc hoặc thu tiền.",
+       "ELLIS tự động gửi invoice cho agent theo kỳ thanh toán — VNOP không cần gửi invoice lần đầu thủ công, chỉ gửi email nhắc khi quá hạn thanh toán.",
+       "Với agent có portal (Agoda, Ctrip, Meituan), VNOP phải chủ động bấm nút Collect trên portal — tiền về trong vòng 3–5 ngày làm việc.",
+       "Với agent không có portal, gửi email nhắc thanh toán invoice ngay khi đến hạn kỳ thanh toán — không chờ agent liên hệ VNOP trước.",
+       "Luôn export invoice ELLIS dạng file Excel trước khi đối soát với remittance của agent — đây là chứng từ chính thức để giải quyết dispute.",
+       "Xác định chênh lệch ở cấp từng booking — không bao giờ dispute theo tổng số tiền mà không chỉ rõ booking nào bị ảnh hưởng.",
+       "Tất cả trao đổi về dispute (email, confirmation và kết quả) phải được log trên hệ thống booking ELLIS.",
+       "Các dispute chưa được giải quyết sau nhiều lần follow up phải được escalate lên supervisor để xử lý tiếp."
       ]
      }
     ]
@@ -15349,6 +18148,277 @@ window.SOP_PAYLOAD = {
        "5家特殊酒店(提前3天或7天付款)需要另行追加导出 — 不要遗漏,否则付款会延迟。",
        "如果预订缺少HCN,请先向酒店跟进获取确认,再将其纳入付款清单。",
        "合并标准酒店与特殊酒店的导出文件时,请再次检查是否有重复预订。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "kv",
+      "title": "Thông tin chính",
+      "rows": [
+       [
+        "Tần suất công việc",
+        "Hàng ngày"
+       ],
+       [
+        "Deadline gửi",
+        "Mỗi ngày trước 11:15 AM"
+       ],
+       [
+        "Gửi cho",
+        "Vietnam Accounting Team"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đã confirm của hotel Việt Nam cần xử lý thanh toán, do VNOP phụ trách riêng. Bao gồm hotel thường (thanh toán trước 1 ngày) và hotel đặc biệt (thanh toán trước 3 ngày hoặc 7 ngày), chỉ áp dụng cho booking Prepay và Post-pay."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Hàng ngày export dữ liệu booking hotel từ ELLIS, áp dụng tất cả filter loại trừ, tổng hợp danh sách thanh toán và gửi cho Vietnam Accounting Team trước 11:15 AM."
+       ],
+       [
+        "Vietnam Accounting Team",
+        "Nhận danh sách thanh toán hàng ngày từ VNOP và xử lý thanh toán cho hotel tương ứng."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy tắc chính cần nắm trước khi bắt đầu"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Deadline gửi hàng ngày",
+      "lines": [
+       "File yêu cầu thanh toán BẮT BUỘC phải được gửi cho Vietnam Accounting Team mỗi ngày trước 11:15 AM.",
+       "Đây là deadline hàng ngày bắt buộc, không thương lượng — không được trễ."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.1 – Thời gian thanh toán trước theo loại hotel"
+     },
+     {
+      "t": "para",
+      "text": "Phần lớn hotel Việt Nam yêu cầu thanh toán trước ngày check-in 1 ngày. Tuy nhiên, có 5 hotel đặc biệt yêu cầu thanh toán trước 3 hoặc 7 ngày tùy theo hợp đồng riêng."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Nhóm hotel",
+       "Thời gian thanh toán trước",
+       "Khoảng ngày check-in cần export"
+      ],
+      "rows": [
+       [
+        "Hotel thường (tất cả hotel còn lại)",
+        "1 ngày trước check-in",
+        "Hôm nay + 1 ngày (các check-in ngày mai)"
+       ],
+       [
+        "Hotel đặc biệt Group A (thanh toán trước 3 ngày)",
+        "3 ngày trước check-in",
+        "Hôm nay + 3 ngày"
+       ],
+       [
+        "Hotel đặc biệt Group B (thanh toán trước 7 ngày)",
+        "7 ngày trước check-in",
+        "Hôm nay + 7 ngày"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.2 – Loại booking được đưa vào & bị loại trừ"
+     },
+     {
+      "t": "para",
+      "text": "Chỉ booking Prepay và Post-pay được đưa vào danh sách thanh toán. Các trường hợp sau phải loại trừ:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "✘  Loại khỏi danh sách thanh toán",
+       "Lý do"
+      ],
+      "rows": [
+       [
+        "Booking VCC (Virtual Credit Card)",
+        "Thanh toán được VCC xử lý tự động — không cần làm yêu cầu thanh toán thủ công."
+       ],
+       [
+        "Booking qua vendor bên thứ ba (hotel VN nhưng vendor không phải trực tiếp là hotel)",
+        "Tiền thanh toán trả cho vendor bên thứ ba, không trả cho hotel Việt Nam. Xử lý riêng."
+       ],
+       [
+        "Booking đã thanh toán",
+        "Thanh toán đã được xử lý — không thanh toán trùng."
+       ],
+       [
+        "Booking CHƯA CÓ Hotel Confirmation Number (HCN)",
+        "Hotel chưa confirm booking — không thanh toán cho đến khi nhận và xác nhận được HCN."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Yêu cầu HCN — Quy tắc quan trọng",
+      "lines": [
+       "TẤT CẢ booking trong danh sách thanh toán BẮT BUỘC phải có Hotel Confirmation Number (HCN).",
+       "HCN xác nhận hotel đã nhận và ghi nhận booking.",
+       "Bất kỳ booking nào CHƯA CÓ HCN phải bị loại khỏi danh sách thanh toán cho đến khi lấy được HCN.",
+       "Không xử lý thanh toán cho booking chưa được hotel confirm."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình thực hiện"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Export booking của hotel thường"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Trên ELLIS, vào Hotel Booking Export.",
+       "Set các điều kiện filter sau:",
+       "Check-in Date: Hôm nay + 1 (các check-in ngày mai)",
+       "Country / Region: Vietnam",
+       "Vendor: Hotel trực tiếp (loại vendor bên thứ ba)",
+       "Payment Type: chỉ Prepay và Post-pay (loại VCC)",
+       "Payment Status: chưa thanh toán (loại các booking đã thanh toán)",
+       "HCN: chỉ booking đã có / đã confirm",
+       "Export kết quả ra file Excel.",
+       "Rà soát và loại bỏ các booking VCC, booking qua vendor bên thứ ba hoặc booking chưa có HCN còn sót lại sau filter."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Export booking của hotel đặc biệt (thanh toán trước 3 ngày & 7 ngày)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Export thêm cho 5 hotel đặc biệt có yêu cầu thanh toán trước.",
+       "Chạy 2 lần export riêng với ngày check-in điều chỉnh:"
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "#",
+       "Export",
+       "Điều kiện filter"
+      ],
+      "rows": [
+       [
+        "1",
+        "Hotel thường",
+        "Hotel booking export → Check-in date = Hôm nay +1 | Country = Vietnam | Vendor = Direct (hotel) | Payment type = Prepay hoặc Post-pay | Status = Chưa thanh toán | HCN = Đã có"
+       ],
+       [
+        "2",
+        "Hotel đặc biệt (3 ngày)",
+        "Hotel booking export → Check-in date = Hôm nay +3 | Country = Vietnam | Hotel = chỉ hotel đặc biệt Group A | Payment type = Prepay hoặc Post-pay | Status = Chưa thanh toán | HCN = Đã có"
+       ],
+       [
+        "3",
+        "Hotel đặc biệt (7 ngày)",
+        "Hotel booking export → Check-in date = Hôm nay +7 | Country = Vietnam | Hotel = chỉ hotel đặc biệt Group B | Payment type = Prepay hoặc Post-pay | Status = Chưa thanh toán | HCN = Đã có"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Áp dụng cùng các filter loại trừ (không VCC, không vendor bên thứ ba, không booking đã thanh toán, bắt buộc có HCN) cho từng file export của hotel đặc biệt."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Tổng hợp danh sách thanh toán"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Gộp kết quả của cả 3 lần export (hotel thường + đặc biệt Group A + đặc biệt Group B) vào một file Excel tổng hợp.",
+       "Đảm bảo không có booking bị trùng giữa các file export.",
+       "Rà soát lần cuối danh sách tổng hợp:",
+       "Kiểm tra tất cả booking đều có HCN hợp lệ.",
+       "Xác nhận payment type chỉ là Prepay hoặc Post-pay.",
+       "Xác nhận không có booking VCC hoặc booking qua vendor bên thứ ba.",
+       "Xác nhận không có booking đã thanh toán.",
+       "Kiểm tra đã áp dụng đúng ngày check-in cho từng nhóm hotel."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Gửi cho Vietnam Accounting Team"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi đã kiểm tra danh sách thanh toán tổng hợp, gửi file Excel cho Vietnam Accounting Team.",
+       "Deadline gửi: mỗi ngày trước 11:15 AM — không có ngoại lệ.",
+       "Email cần bao gồm:",
+       "File Excel danh sách thanh toán tổng hợp đính kèm.",
+       "Tóm tắt ngắn gọn (số lượng booking, tổng số tiền thanh toán nếu có, ngày).",
+       "Sau khi gửi, ghi nhận việc đã gửi vào daily tracking record."
+      ]
+     },
+     {
+      "t": "checklist",
+      "title": "Checklist trước khi gửi",
+      "items": [
+       "□ Mọi booking trong danh sách đều đã có HCN",
+       "□ Đã loại bỏ booking VCC",
+       "□ Đã loại bỏ booking qua vendor bên thứ ba",
+       "□ Đã loại bỏ booking đã thanh toán",
+       "□ Đã đưa vào các file export của hotel đặc biệt (3 ngày và 7 ngày)",
+       "□ Không có booking trùng trong danh sách gộp",
+       "□ Đã gửi file cho Vietnam Accounting Team trước 11:15 AM"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Đây là task HÀNG NGÀY — danh sách thanh toán phải được chuẩn bị và gửi vào mọi ngày làm việc, không có ngoại lệ.",
+       "Deadline gửi là 11:15 AM giờ Việt Nam — chuẩn bị danh sách sớm để có thời gian rà soát trước khi gửi.",
+       "Ngày thanh toán = Ngày check-in trừ đi thời gian thanh toán trước (1, 3 hoặc 7 ngày tùy nhóm hotel).",
+       "Chỉ đưa vào booking Prepay và Post-pay — booking VCC được loại trừ vì thẻ ảo tự động xử lý thanh toán.",
+       "Phải loại trừ booking hotel Việt Nam có vendor là bên thứ ba — tiền thanh toán trả cho bên thứ ba, không trả trực tiếp cho hotel Việt Nam.",
+       "Mọi booking trong danh sách thanh toán BẮT BUỘC phải có Hotel Confirmation Number (HCN) — đây là xác nhận hotel đã ghi nhận booking. Không bao giờ thanh toán khi chưa có HCN.",
+       "5 hotel đặc biệt (thanh toán trước 3 ngày hoặc 7 ngày) cần export riêng bổ sung — không được bỏ sót, nếu không sẽ bị thanh toán trễ.",
+       "Nếu booking thiếu HCN, follow up với hotel để lấy confirmation trước khi đưa vào danh sách thanh toán.",
+       "Kiểm tra kỹ booking trùng khi gộp file export của hotel thường và hotel đặc biệt."
       ]
      }
     ]
@@ -16549,6 +19619,297 @@ window.SOP_PAYLOAD = {
        "对所有未结追偿案件持续跟进——不得在没有跟进计划的情况下任由案件无人回应。",
        "收到款项后,在系统中确认收款并正式关闭案件。",
        "所有沟通、证据和结果都必须记录在ELLIS预订系统中,以保证完整的审计追踪。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả trường hợp lỗi mapping khiến OhMyHotel phát sinh extra charge, tiếp theo bước nhận diện và xử lý lỗi mapping ban đầu được mô tả trong SOP-010."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Kiểm tra extra charge, xác định bên có lỗi, cập nhật Loss Report hoặc tiến hành thu hồi chi phí, thu thập bằng chứng và follow up đến khi giải quyết xong."
+       ],
+       [
+        "Content Team",
+        "Điều tra và xác nhận nguồn gốc lỗi mapping (phía OMH hay phía agent/đối tác) và cung cấp tài liệu chứng minh."
+       ],
+       [
+        "Agent (AGT)",
+        "Thừa nhận lỗi mapping, cung cấp email xác nhận từ team liên quan của họ và thanh toán extra charge nếu lỗi thuộc về phía họ."
+       ],
+       [
+        "Finance / Team liên quan",
+        "Xử lý các cập nhật Loss Report và các khoản thanh toán nhận được."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Xử lý ban đầu khi phát sinh lỗi mapping"
+     },
+     {
+      "t": "para",
+      "text": "Khi phát hiện lỗi mapping, phải thực hiện song song ngay các việc sau (xem SOP-010 để biết cách xử lý mapping đầy đủ):"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thông báo cho Agent về lỗi mapping.",
+       "Phối hợp với hotel để xử lý tình huống của khách hiện tại.",
+       "Phối hợp với Content Team để điều tra và sửa mapping sai.",
+       "Sau đó chuyển sang Bước 2 để kiểm tra extra charge."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Kiểm tra Extra Charge"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi xác định được lỗi mapping, kiểm tra xem có phát sinh extra charge hay không."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Không có Extra Charge"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nếu không có chênh lệch tài chính giữa nội dung đã book và thực tế được cung cấp — không áp dụng extra charge.",
+       "Chờ Content Team hoặc Agent confirm lỗi mapping đã được sửa.",
+       "Khi đã confirm sửa xong → Đóng case. ✔ Hoàn tất."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Có Extra Charge"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Có extra charge khi OMH trả cho hotel nhiều hơn so với booking ban đầu (do sai lệch mapping).",
+       "Chuyển sang Bước 3 để xác định bên có lỗi."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Thế nào được tính là Extra Charge?",
+      "lines": [
+       "Hotel tính phí OMH theo hạng phòng cao hơn so với hạng phòng đã book/đã báo giá ban đầu.",
+       "Chênh lệch rate giữa loại phòng đã book và loại phòng thực tế được cung cấp là số tiền extra charge.",
+       "Số tiền này được xác nhận bằng invoice / payment record trên ELLIS, thể hiện số tiền OMH thực trả cho hotel."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Xác định bên có lỗi"
+     },
+     {
+      "t": "para",
+      "text": "Xác định bên nào chịu trách nhiệm cho lỗi mapping — điều này quyết định OMH tự chịu khoản loss hay thu hồi từ agent."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Bên có lỗi",
+       "Trách nhiệm chịu Extra Charge",
+       "VNOP cần làm"
+      ],
+      "rows": [
+       [
+        "Phía OhMyHotel (OMH)",
+        "OMH chịu toàn bộ extra charge",
+        "Cập nhật Loss Report kèm toàn bộ lịch sử booking. Không tính phí cho agent."
+       ],
+       [
+        "Phía Agent / Sub-Agent",
+        "Agent chịu trách nhiệm trả extra charge",
+        "VNOP tiến hành quy trình thu hồi chi phí từ agent. Xem Bước 4."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Lỗi mapping từ phía OMH"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "OMH chịu trách nhiệm trả extra charge — không thể chuyển khoản loss này sang cho agent.",
+       "Cập nhật Loss Report với các thông tin sau:",
+       "Số booking reference",
+       "Tên hotel và ngày check-in",
+       "Loại phòng đã book so với loại phòng thực tế được cung cấp",
+       "Số tiền extra charge",
+       "Toàn bộ lịch sử booking và tài liệu chứng minh",
+       "Đóng case thu hồi. Loss Report được dùng làm hồ sơ lưu nội bộ. ✔"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Lỗi mapping từ phía Agent / Sub-Agent"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Agent chịu trách nhiệm — VNOP tiến hành quy trình thu hồi chi phí.",
+       "Chuyển sang Bước 4."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Thu thập bằng chứng để thu hồi chi phí"
+     },
+     {
+      "t": "para",
+      "text": "Trước khi liên hệ agent yêu cầu thanh toán, thu thập đầy đủ tài liệu chứng minh cần thiết. Bằng chứng chắc chắn sẽ tăng đáng kể khả năng thu hồi thành công."
+     },
+     {
+      "t": "table",
+      "head": [
+       "#",
+       "Bằng chứng / Tài liệu",
+       "Mục đích & ghi chú"
+      ],
+      "rows": [
+       [
+        "1",
+        "Guest Voucher",
+        "Thể hiện loại phòng / rate khách đã book. Chứng minh sai lệch giữa nội dung đã book và thực tế nhận được — bằng chứng chính để xác nhận lỗi mapping."
+       ],
+       [
+        "2",
+        "ELLIS Invoice / Payment Record",
+        "Thể hiện số tiền extra charge OMH đã thực trả cho hotel. Đây là bằng chứng tài chính cho khoản loss phát sinh do lỗi mapping."
+       ],
+       [
+        "3",
+        "Email xác nhận lỗi mapping",
+        "Email từ team liên quan của agent (technical / mapping team / đối tác) xác nhận có lỗi mapping ở phía họ. Đây là tài liệu quan trọng nhất để thu hồi chi phí."
+       ],
+       [
+        "4",
+        "Lịch sử booking & bảng so sánh",
+        "Chi tiết booking từ ELLIS thể hiện loại phòng đã book so với loại phòng nhận được. Chứng minh sự khác biệt đã gây ra extra charge."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Tài liệu quan trọng nhất",
+      "lines": [
+       "Email xác nhận lỗi mapping từ team liên quan của agent (technical/mapping/partner team) là bằng chứng quan trọng nhất.",
+       "Không có email này thì rất khó yêu cầu agent thanh toán.",
+       "Luôn yêu cầu email này trước khi chuyển sang bước thu hồi tiền."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Gửi yêu cầu thu hồi chi phí cho Agent"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Soạn email chính thức yêu cầu thu hồi chi phí gửi agent, bao gồm:",
+       "Giải thích rõ ràng về lỗi mapping và nguyên nhân xảy ra.",
+       "Số tiền phụ phí OMH đã phải chịu và bảng chi tiết cách tính.",
+       "Đính kèm toàn bộ bằng chứng hỗ trợ: guest voucher, ELLIS invoice, booking history, email xác nhận mapping error.",
+       "Yêu cầu rõ ràng đề nghị agent thanh toán số tiền phụ phí cho OMH.",
+       "Hạn thanh toán.",
+       "Gửi email yêu cầu thu hồi đến đúng người liên hệ phụ trách của agent.",
+       "Ghi lại ngày gửi email và nội dung vào booking system."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 6 – Follow up cho đến khi giải quyết xong"
+     },
+     {
+      "t": "para",
+      "text": "Sau khi gửi yêu cầu thu hồi, theo dõi phản hồi và follow up khi cần:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tình huống",
+       "VNOP cần làm"
+      ],
+      "rows": [
+       [
+        "Agent không phản hồi sau email đầu tiên",
+        "Gửi email follow up cho agent. Tiếp tục follow up định kỳ cho đến khi nhận được phản hồi."
+       ],
+       [
+        "Agent khiếu nại hoặc từ chối khoản phí",
+        "Cung cấp thêm bằng chứng (voucher, invoice, email xác nhận mapping error). Escalate lên supervisor nếu agent tiếp tục từ chối."
+       ],
+       [
+        "Agent xác nhận thanh toán",
+        "Follow up liên tục cho đến khi tiền thực tế về tài khoản của OMH. Không đóng case cho đến khi thanh toán được xác nhận."
+       ],
+       [
+        "Đã nhận thanh toán",
+        "Xác nhận đã nhận tiền. Cập nhật booking record trong ELLIS. Đóng case. ✔ Done."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Quy tắc Follow-Up",
+      "lines": [
+       "Không bao giờ đóng case thu hồi ở trạng thái 'pending' mà chưa lên lịch follow up.",
+       "Đặt nhắc lịch follow up cho mọi case còn mở — nếu không có phản hồi trong khoảng thời gian hợp lý, gửi thêm email.",
+       "Không ngừng follow up cho đến khi có một trong hai kết quả: đã nhận được thanh toán, hoặc case đã được escalate chính thức và supervisor đóng."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "SOP này áp dụng sau khi lỗi mapping ban đầu đã được xác định và xử lý theo SOP-010 (How to Handle Wrong Mapping Booking).",
+       "Luôn kiểm tra có phát sinh phụ phí hay không trước khi tiếp tục — nếu không có phụ phí, đóng case sau khi xác nhận mapping đã được sửa.",
+       "Phải xác định rõ bên có lỗi trước khi thực hiện bất kỳ hành động thu hồi nào. Không tính phí cho agent nếu lỗi xuất phát từ phía OMH.",
+       "Nếu lỗi mapping từ phía OMH, cập nhật Loss Report ngay lập tức — đây là bắt buộc để theo dõi nội bộ và xác định trách nhiệm.",
+       "Mapping Error Confirmation Email từ team của agent là tài liệu quan trọng nhất để thu hồi — luôn yêu cầu sớm nhất có thể.",
+       "Nếu không có guest voucher hoặc email xác nhận mapping error thì rất khó thu hồi được phụ phí từ agent.",
+       "Follow up đều đặn tất cả case thu hồi còn mở — không để case không có phản hồi mà không lên lịch follow up.",
+       "Khi đã nhận được thanh toán, xác nhận đã nhận tiền trên hệ thống và đóng case chính thức.",
+       "Tất cả trao đổi, bằng chứng và kết quả phải được ghi lại trong ELLIS booking system để có đầy đủ audit trail."
       ]
      }
     ]
@@ -17886,6 +21247,331 @@ window.SOP_PAYLOAD = {
        "如确认为 OMH 错误,请立即更新 Loss Report 并关闭追偿案件,该笔费用无法向代理商追回。",
        "所有争议操作、回复、跟进和结果都必须记录在 ELLIS 预订系统中,以保证完整的审计追踪。",
        "如出现以下情况,请上报主管:长时间跟进后仍无回复,或多次被拒绝且没有明确的解决途径。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking đã được xác nhận là agent chưa thanh toán hoặc thanh toán thiếu, sau quy trình đối soát invoice mô tả trong SOP-014. Bao gồm dispute qua portal (Agoda, Ctrip, Qunar) và dispute qua email (tất cả agent còn lại)."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Xác định booking chưa thanh toán, chuẩn bị bằng chứng, gửi dispute qua đúng kênh, theo dõi kết quả, follow up và đóng case."
+       ],
+       [
+        "Team IT / SCM",
+        "Điều tra khi lý do từ chối của agent cho thấy có thể có lỗi hệ thống hoặc cấu hình từ phía OMH."
+       ],
+       [
+        "Finance / Team liên quan",
+        "Xử lý cập nhật Loss Report và ghi nhận các khoản thanh toán đã nhận."
+       ],
+       [
+        "Agent (AGT)",
+        "Xem xét dispute, phản hồi quyết định và xử lý thanh toán nếu dispute được chấp nhận."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Thông tin chính — Phương thức dispute theo loại agent"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Loại Agent",
+       "Ví dụ",
+       "Phương thức Dispute",
+       "Kiểm tra kết quả"
+      ],
+      "rows": [
+       [
+        "Agent CÓ Portal",
+        "Agoda, Ctrip, Qunar",
+        "Gửi dispute trực tiếp trên portal của agent",
+        "Kiểm tra portal thường xuyên — kết quả được cập nhật trên portal"
+       ],
+       [
+        "Agent KHÔNG CÓ Portal",
+        "Các agent khác (không có portal)",
+        "Gửi email dispute đến PIC của agent",
+        "Theo dõi hộp thư email để nhận phản hồi của agent"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "⏳  Quan trọng — Thời gian phản hồi khác nhau tùy Agent",
+      "lines": [
+       "Mỗi agent có quy trình dispute và thời gian phản hồi khác nhau.",
+       "Một số agent phản hồi trong vài ngày; số khác có thể mất vài tuần.",
+       "VNOP phải follow up thường xuyên — không chờ phản hồi một cách thụ động.",
+       "Luôn đặt nhắc lịch follow up sau mỗi lần gửi dispute hoặc email follow up."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình thực hiện"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Xác nhận booking chưa được thanh toán"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xác định cụ thể (các) booking chưa thanh toán hoặc thanh toán thiếu dựa trên đối soát invoice (tham khảo SOP-014).",
+       "Kiểm tra trong ELLIS:",
+       "Booking đã được confirm và còn hiệu lực (không bị cancel).",
+       "OMH đã thanh toán cho hotel cho booking này.",
+       "Booking có trên invoice gửi agent nhưng không nằm trong khoản agent đã chuyển trả (remittance).",
+       "Ghi lại booking reference, số tiền phải thu và agent chịu trách nhiệm."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Chuẩn bị bằng chứng"
+     },
+     {
+      "t": "para",
+      "text": "Bằng chứng mạnh làm tăng đáng kể tỷ lệ dispute thành công. Chuẩn bị các tài liệu sau trước khi gửi:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "#",
+       "Bằng chứng / Tài liệu",
+       "Mục đích"
+      ],
+      "rows": [
+       [
+        "1",
+        "Email của hotel — Không Free Cancellation",
+        "Email từ hotel xác nhận KHÔNG đồng ý free cancellation. Chứng minh booking là khoản phí hợp lệ mà OMH có nghĩa vụ phải trả."
+       ],
+       [
+        "2",
+        "Hotel Invoice / Biên nhận thanh toán",
+        "Invoice hoặc biên nhận chính thức thể hiện OMH đã thanh toán cho hotel cho booking này. Đây là bằng chứng thanh toán mạnh nhất và là bằng chứng chính cho dispute."
+       ],
+       [
+        "3",
+        "Booking Confirmation & chi tiết",
+        "ELLIS booking record thể hiện toàn bộ booking history: confirmation number, ngày, room type, rate và status."
+       ],
+       [
+        "4",
+        "Chênh lệch giữa Agent Invoice / Remittance",
+        "Bằng chứng thể hiện booking có trên invoice OMH gửi agent nhưng không nằm trong khoản thanh toán / remittance của agent. Chỉ rõ booking cụ thể chưa được thanh toán."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Lưu ý về bằng chứng",
+      "lines": [
+       "Hotel invoice / biên nhận thanh toán là tài liệu thuyết phục nhất — chứng minh OMH đã trả tiền và không thể được refund.",
+       "Email của hotel xác nhận không free cancellation cho thấy khoản phí là hợp lệ và không thể tránh được.",
+       "Luôn đính kèm toàn bộ bằng chứng ngay trong lần gửi đầu tiên — gửi lại do thiếu tài liệu sẽ làm chậm việc giải quyết."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Gửi Dispute"
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp A: Agent có Portal (Agoda, Ctrip, Qunar)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Đăng nhập vào portal của agent.",
+       "Vào mục quản lý dispute hoặc case.",
+       "Gửi dispute cho booking cụ thể chưa được thanh toán, đính kèm toàn bộ bằng chứng.",
+       "Ghi lại số case hoặc mã tham chiếu của dispute để theo dõi.",
+       "Kiểm tra portal thường xuyên để cập nhật — kết quả dispute sẽ được đăng trên portal."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp B: Agent không có Portal (tất cả agent còn lại)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Soạn email dispute chính thức gửi đến PIC của agent.",
+       "Email cần bao gồm:",
+       "Booking reference và số tiền đang dispute.",
+       "Giải thích rõ lý do booking được xem là chưa thanh toán.",
+       "Đính kèm toàn bộ bằng chứng (hotel invoice, email hotel không cho cancel miễn phí, chi tiết booking).",
+       "Yêu cầu rõ ràng đề nghị agent kiểm tra và xử lý thanh toán.",
+       "Hạn phản hồi.",
+       "Gửi email và ghi lại ngày gửi, người nhận và nội dung vào booking system."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Theo dõi & Follow Up"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi gửi dispute, chủ động theo dõi phản hồi:",
+       "Agent có portal: kiểm tra portal thường xuyên (hằng ngày hoặc vài ngày một lần) để cập nhật status của case.",
+       "Agent không có portal: theo dõi hộp thư email để nhận trả lời của agent.",
+       "Nếu không nhận được phản hồi trong khoảng thời gian hợp lý, gửi email follow up hoặc kiểm tra lại portal.",
+       "Ghi lại mọi lần follow up vào booking system kèm ngày và kết quả."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Quy tắc Follow-Up — Không dừng cho đến khi giải quyết xong",
+      "lines": [
+       "Không đóng hoặc bỏ case chỉ vì không có phản hồi.",
+       "Đặt nhắc lịch follow up sau mỗi lần gửi — thời gian phản hồi khác nhau rất nhiều tùy agent.",
+       "Tiếp tục follow up cho đến khi dispute được giải quyết chính thức (thành công hoặc không thành công).",
+       "Nếu follow up kéo dài mà vẫn không có phản hồi → escalate lên supervisor."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Xử lý kết quả Dispute"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Kết quả Dispute",
+       "VNOP cần làm"
+      ],
+      "rows": [
+       [
+        "✔  Dispute thành công",
+        "Follow up liên tục cho đến khi tiền về tài khoản của OMH. Sau khi nhận được, xác nhận đã nhận tiền, cập nhật booking record trong ELLIS và đóng case. ✔ Done."
+       ],
+       [
+        "✘  Dispute không thành công",
+        "Xem kỹ lý do từ chối của agent. Dispute lại dựa trên thông tin mới được cung cấp. Nếu lý do từ chối cho thấy có lỗi từ phía OMH → kiểm tra với team IT / SCM. Nếu xác nhận lỗi của OMH → cập nhật Loss Report và đóng case."
+       ],
+       [
+        "⏳  Agent không phản hồi",
+        "Tiếp tục follow up bằng email nhắc định kỳ. Thời gian phản hồi khác nhau tùy agent — cần kiên trì. Escalate lên supervisor nếu sau thời gian follow up kéo dài vẫn không có phản hồi."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 6 – Dispute lại nếu không thành công"
+     },
+     {
+      "t": "para",
+      "text": "Nếu dispute lần đầu bị từ chối, xem lý do của agent và dispute lại tương ứng:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Lý do từ chối của Agent",
+       "Hành động tiếp theo của VNOP"
+      ],
+      "rows": [
+       [
+        "Agent cho rằng booking đã bị cancel / không còn hiệu lực",
+        "Cung cấp ELLIS booking confirmation và biên nhận thanh toán cho hotel để chứng minh booking hợp lệ và đã được thanh toán."
+       ],
+       [
+        "Agent cho rằng số tiền không đúng",
+        "Export lại ELLIS invoice và so sánh từng dòng. Cung cấp bảng chi tiết đã chỉnh sửa và gửi lại dispute."
+       ],
+       [
+        "Agent cho rằng lỗi từ hệ thống hoặc cấu hình của OMH",
+        "Escalate cho team IT / SCM điều tra. Nếu xác nhận lỗi của OMH → cập nhật Loss Report và đóng case (không thể thu hồi từ agent)."
+       ],
+       [
+        "Agent yêu cầu bổ sung tài liệu",
+        "Thu thập và cung cấp nhanh các tài liệu được yêu cầu. Gửi lại dispute kèm bằng chứng bổ sung."
+       ],
+       [
+        "Agent từ chối mà không có lý do rõ ràng",
+        "Dispute lại với bộ bằng chứng đầy đủ. Nếu vẫn bị từ chối → escalate lên supervisor để xử lý tiếp."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Khi nào cần Escalate cho IT / SCM",
+      "lines": [
+       "Nếu lý do từ chối của agent cho thấy lỗi từ phía OMH (ví dụ: sự cố hệ thống, gửi sai dữ liệu, lỗi cấu hình), VNOP phải escalate nội bộ trước khi dispute lại.",
+       "Phối hợp với team IT hoặc SCM để điều tra khiếu nại.",
+       "Nếu xác nhận lỗi của OMH → cập nhật Loss Report và đóng case. KHÔNG dispute lại nếu đã xác nhận lỗi từ phía OMH."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 7 – Đóng Case"
+     },
+     {
+      "t": "para",
+      "text": "Case dispute có thể được đóng trong hai điều kiện:"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Dispute thành công → Đã nhận thanh toán: xác nhận đã nhận tiền trong ELLIS, cập nhật booking record, ghi lại kết quả giải quyết và đóng case. ✔",
+       "Dispute không thành công (đã xác nhận lỗi của OMH): cập nhật Loss Report với đầy đủ chi tiết, ghi lại kết quả và đóng case dưới dạng loss. ✔"
+      ]
+     },
+     {
+      "t": "checklist",
+      "title": "Checklist đóng Case",
+      "items": [
+       "□ Đã xác nhận tiền về tài khoản OMH (nếu thành công)",
+       "□ Đã cập nhật ELLIS booking record",
+       "□ Đã cập nhật Loss Report (nếu xác nhận lỗi của OMH)",
+       "□ Đã ghi lại toàn bộ trao đổi và bằng chứng trong ELLIS",
+       "□ Case đã được đánh dấu đóng chính thức"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Mỗi agent có quy trình dispute và thời gian phản hồi khác nhau — thời gian phản hồi có thể từ vài ngày đến vài tuần.",
+       "Agent có portal (Agoda, Ctrip, Qunar) phải dispute trên portal của họ — không gửi dispute qua email cho các agent này.",
+       "Agent không có portal được dispute qua email đến PIC — luôn dùng đúng người liên hệ.",
+       "Luôn chuẩn bị và đính kèm toàn bộ bằng chứng trước khi gửi dispute lần đầu — không đợi gửi xong mới đi thu thập tài liệu.",
+       "Hotel invoice / biên nhận thanh toán và email của hotel không cho free cancellation là những bằng chứng mạnh nhất — ưu tiên lấy được các tài liệu này.",
+       "Kiểm tra status dispute trên portal thường xuyên và follow up các dispute qua email — không bao giờ chờ phản hồi một cách thụ động.",
+       "Nếu lý do từ chối của agent chỉ ra lỗi hệ thống hoặc cấu hình của OMH, escalate cho IT / SCM trước khi dispute lại.",
+       "Nếu xác nhận lỗi của OMH, cập nhật Loss Report ngay và đóng case thu hồi — không thể thu hồi khoản phí từ agent.",
+       "Mọi hành động dispute, phản hồi, follow up và kết quả phải được ghi lại trong ELLIS booking system để có đầy đủ audit trail.",
+       "Escalate lên supervisor nếu: follow up kéo dài mà không có phản hồi, hoặc bị từ chối nhiều lần mà không có hướng giải quyết rõ ràng."
       ]
      }
     ]
@@ -19299,6 +22985,350 @@ window.SOP_PAYLOAD = {
        "内部 override 报告必须每月编制并发送两次(每次开具发票后),这与每半年一次、与 Agoda 的外部对账是分开且相互独立的。",
        "内部报告的收件人为 CEO、Director 和越南会计团队。该报告仅供内部管理层了解,不向 Agoda 共享。",
        "为便于审计,请始终保留 Agoda override 清单、ELLIS 导出文件、对账记录、Agoda 发票以及门户扣款确认记录。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "kv",
+      "title": "Thông tin chính",
+      "rows": [
+       [
+        "Tần suất (bên ngoài)",
+        "Mỗi 6 tháng — Kỳ 1 (10 Mar–09 Sep) & Kỳ 2 (10 Sep–09 Mar)"
+       ],
+       [
+        "Tần suất (Internal Report)",
+        "Hai lần mỗi tháng — sau mỗi lần gửi invoice"
+       ],
+       [
+        "Người nhận Internal Report",
+        "CEO, Director, Vietnam Accounting Team"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "para",
+      "text": "Quy trình này áp dụng cho tất cả booking Agoda trong mỗi kỳ override 6 tháng. Bao gồm cả quy trình đối soát bên ngoài với Agoda và việc lập báo cáo override nội bộ cho ban quản lý OMH."
+     },
+     {
+      "t": "h",
+      "text": "Trách nhiệm"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Front Desk / Booking Team (VNOP)",
+        "Nhận danh sách override của Agoda, export dữ liệu ELLIS, đối soát số tiền, trao đổi với Agoda và lập báo cáo override nội bộ."
+       ],
+       [
+        "CEO, Director, Vietnam Accounting Team",
+        "Nhận và xem xét báo cáo override nội bộ hai lần mỗi tháng."
+       ],
+       [
+        "Agoda",
+        "Gửi danh sách override sau khi kết thúc mỗi kỳ, xuất invoice cho số tiền override đã xác nhận và áp dụng khoản deduct trên portal."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Tổng quan — Agoda Override là gì?"
+     },
+     {
+      "t": "para",
+      "text": "Agoda Override là khoản commission OMH trả lại cho Agoda dựa trên tổng doanh thu nhận được từ Agoda trong mỗi kỳ 6 tháng. Tỷ lệ commission được xác định theo bậc doanh thu (tier) mà OMH đạt được trong kỳ."
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Override hoạt động như thế nào",
+      "lines": [
+       "OMH thu tiền từ Agoda cho các booking hotel trong suốt kỳ.",
+       "Cuối mỗi kỳ 6 tháng, Agoda tính tổng doanh thu OMH đã nhận từ Agoda.",
+       "Dựa trên tổng này, tỷ lệ commission (override) được áp dụng theo bảng tier.",
+       "Số tiền override sau đó được deduct vào khoản thanh toán tháng tiếp theo của OMH qua Agoda portal."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.1 – Bảng Tier Commission Override"
+     },
+     {
+      "t": "para",
+      "text": "Tỷ lệ override được xác định theo tổng doanh thu USD nhận từ Agoda trong kỳ:"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tier",
+       "Từ (USD)",
+       "Đến (USD)",
+       "Override %"
+      ],
+      "rows": [
+       [
+        "Tier 1",
+        "$1,000,000.00",
+        "$2,000,000.00",
+        "0.5%"
+       ],
+       [
+        "Tier 2",
+        "$2,000,000.00",
+        "$3,000,000.00",
+        "1.0%"
+       ],
+       [
+        "Tier 3",
+        "$3,000,000.00",
+        "$4,000,000.00",
+        "1.5%"
+       ],
+       [
+        "Tier 4",
+        "$4,000,000.00",
+        "$5,000,000.00",
+        "2.0%"
+       ],
+       [
+        "Tier 5",
+        "$5,000,000.00",
+        "$6,000,000.00",
+        "2.5%"
+       ],
+       [
+        "Tier 6",
+        "$6,000,000.00",
+        "Trên",
+        "3.0%"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Lưu ý về đơn vị tiền tệ",
+      "lines": [
+       "Override được tính bằng USD dựa trên tổng doanh thu.",
+       "Tuy nhiên, số tiền override của từng booking được thể hiện theo đơn vị tiền của selling rate của booking đó (ví dụ: JPY, KRW, VND, v.v.).",
+       "Khoản deduct cuối cùng trên Agoda portal sẽ theo đúng selling currency gốc của booking."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.2 – Lịch kỳ & Timeline"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Kỳ",
+       "Kỳ Override",
+       "Agoda gửi danh sách Override",
+       "Tần suất Internal Report"
+      ],
+      "rows": [
+       [
+        "Kỳ 1",
+        "10 Mar – 09 Sep",
+        "~Tháng 11 (2 tháng sau khi kết thúc kỳ)",
+        "Hai lần mỗi tháng (sau mỗi lần gửi invoice)"
+       ],
+       [
+        "Kỳ 2",
+        "10 Sep – 09 Mar",
+        "~Tháng 5 (2 tháng sau khi kết thúc kỳ)",
+        "Hai lần mỗi tháng (sau mỗi lần gửi invoice)"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình thực hiện"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nhận danh sách Override của Agoda"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Agoda sẽ gửi danh sách override khoảng 2 tháng sau khi kết thúc mỗi kỳ:",
+       "Kỳ 1 (10 Mar – 09 Sep) → Nhận danh sách override khoảng tháng 11",
+       "Kỳ 2 (10 Sep – 09 Mar) → Nhận danh sách override khoảng tháng 5",
+       "Xem danh sách override Agoda gửi — trong đó có tất cả booking được đưa vào tính override của kỳ, kèm số tiền override tương ứng."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Export dữ liệu booking từ ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Export báo cáo hotel booking / invoice từ ELLIS cho đúng kỳ mà danh sách override của Agoda bao gồm.",
+       "Filter dữ liệu export khớp với ngày của kỳ override Agoda.",
+       "File export cần có: booking reference, ngày check-in, selling amount, selling currency và payment status."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Đối soát dữ liệu ELLIS với danh sách Override của Agoda"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "So sánh từng dòng danh sách override của Agoda với file export từ ELLIS.",
+       "Kiểm tra chênh lệch ở các mục:",
+       "Booking reference (booking có ở bên này nhưng không có ở bên kia)",
+       "Selling amount (số tiền Agoda liệt kê khác với dữ liệu trên ELLIS)",
+       "Selling currency (đơn vị tiền không khớp giữa danh sách Agoda và ELLIS)",
+       "Phân loại kết quả thành Matched hoặc Not Matched."
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       "Kết quả kiểm tra",
+       "VNOP cần làm"
+      ],
+      "rows": [
+       [
+        "✔  Số tiền khớp (Amount Matched)",
+        "1. Confirm số tiền override với Agoda.\n2. Yêu cầu Agoda xuất và gửi invoice chính thức cho số tiền override.\n3. Kiểm tra invoice nhận từ Agoda.\n4. Số tiền override sẽ được deduct trực tiếp vào khoản thanh toán tháng tiếp theo trên Agoda portal.\n5. Kiểm tra portal để xác minh khoản deduct đã được áp dụng.\n6. Khi đã xác nhận deduct, hoàn tất và đóng kỳ."
+       ],
+       [
+        "✘  Số tiền không khớp (Amount Not Matched)",
+        "1. Xác định cụ thể các booking sai số tiền.\n2. Gửi lại các booking không khớp cho Agoda kèm nội dung chỉnh sửa.\n3. Yêu cầu Agoda loại các booking sai khỏi danh sách override.\n4. Sau khi đã loại, kiểm tra lại danh sách đã chỉnh sửa.\n5. Nếu danh sách đã chỉnh sửa khớp → tiếp tục theo các bước 'Amount Matched' ở trên."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Confirm & yêu cầu Invoice từ Agoda"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi danh sách override đã được kiểm tra và thống nhất, gửi email xác nhận chính thức cho Agoda gồm:",
+       "Xác nhận danh sách override đã được kiểm tra và chính xác.",
+       "Tổng số tiền override đã xác nhận.",
+       "Yêu cầu Agoda xuất và gửi invoice chính thức cho số tiền override.",
+       "Kiểm tra invoice nhận từ Agoda — xác minh số tiền khớp với override đã thống nhất."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 5 – Xác minh khoản deduct trên Agoda Portal"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Số tiền override sẽ được Agoda deduct vào khoản thanh toán tháng tiếp theo của OMH trên portal.",
+       "Đăng nhập Agoda portal và kiểm tra khoản deduct đã được áp dụng đúng.",
+       "Khi khoản deduct đã được xác nhận trên portal → đóng case override bên ngoài của kỳ này. ✔"
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6. Báo cáo Override nội bộ (Hai lần mỗi tháng)"
+     },
+     {
+      "t": "para",
+      "text": "Ngoài quy trình bên ngoài 6 tháng một lần với Agoda, VNOP phải lập và gửi Agoda Override Report nội bộ cho ban lãnh đạo và team kế toán hai lần mỗi tháng."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Hạng mục báo cáo",
+       "Chi tiết"
+      ],
+      "rows": [
+       [
+        "Tên báo cáo",
+        "Agoda Override Internal Report"
+       ],
+       [
+        "Tần suất",
+        "Hai lần mỗi tháng — lập sau mỗi lần gửi invoice cho Agoda"
+       ],
+       [
+        "Cơ sở tính",
+        "Tính theo kỳ của Agoda (10 Mar–09 Sep / 10 Sep–09 Mar)"
+       ],
+       [
+        "Đơn vị tiền tệ",
+        "Đơn vị tiền của selling rate của từng booking (khác nhau theo booking)"
+       ],
+       [
+        "Người nhận",
+        "CEO, Director, Vietnam Accounting Team"
+       ],
+       [
+        "Mục đích",
+        "Theo dõi nội bộ số tiền override lũy kế theo từng kỳ — không gửi cho Agoda"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Override nội bộ và bên ngoài — Điểm khác biệt chính",
+      "lines": [
+       "Bên ngoài (OMH ↔ Agoda): Override được kiểm tra và deduct mỗi 6 tháng theo kỳ của Agoda.",
+       "Nội bộ (VNOP → Ban quản lý): Báo cáo override được lập và gửi HAI LẦN MỖI THÁNG sau mỗi lần gửi invoice.",
+       "Báo cáo nội bộ theo dõi mức override lũy kế trong suốt kỳ để ban quản lý nắm được.",
+       "Báo cáo nội bộ KHÔNG gửi cho Agoda — chỉ dùng cho mục đích quản lý và kế toán nội bộ."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6.1 – Các bước lập Internal Report"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau mỗi lần gửi invoice Agoda (hai lần mỗi tháng), tính số tiền override lũy kế của kỳ hiện tại.",
+       "Dùng đơn vị tiền của selling rate của từng booking — không quy đổi về một loại tiền.",
+       "Tổng hợp báo cáo override thể hiện:",
+       "Tổng số booking trong kỳ tính đến hiện tại",
+       "Tổng doanh thu lũy kế (quy đổi USD để đối chiếu tier)",
+       "Tier hiện tại và tỷ lệ override áp dụng",
+       "Số tiền override lũy kế theo từng booking (theo selling currency)",
+       "Tổng số tiền override phải trả của kỳ tính đến hiện tại",
+       "Gửi báo cáo cho: CEO, Director và Vietnam Accounting Team.",
+       "Ghi lại ngày gửi và người nhận vào hồ sơ theo dõi."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Kỳ Agoda Override từ 10 Mar đến 09 Sep (Kỳ 1) và từ 10 Sep đến 09 Mar (Kỳ 2) — các ngày này cố định và do Agoda quy định.",
+       "Danh sách override của Agoda được gửi khoảng 2 tháng sau khi kết thúc kỳ — khoảng tháng 11 (cho Kỳ 1) và tháng 5 (cho Kỳ 2).",
+       "Commission override được tính bằng USD để xác định tier, nhưng số tiền override của từng booking được thể hiện theo đơn vị tiền của selling rate của booking đó.",
+       "Nếu danh sách override của Agoda không khớp với ELLIS, xác định cụ thể các booking không khớp và gửi lại cho Agoda chỉnh sửa trước khi confirm.",
+       "Số tiền override được deduct vào khoản thanh toán tháng tiếp theo của OMH trên Agoda portal — luôn xác minh khoản deduct đã được áp dụng đúng trước khi đóng case.",
+       "Báo cáo override nội bộ phải được lập và gửi HAI LẦN mỗi tháng (sau mỗi invoice) — việc này tách biệt và độc lập với đợt đối soát bên ngoài 6 tháng một lần với Agoda.",
+       "Người nhận báo cáo nội bộ gồm: CEO, Director và Vietnam Accounting Team — báo cáo này chỉ để ban quản lý nội bộ nắm thông tin, không chia sẻ với Agoda.",
+       "Luôn lưu hồ sơ gồm danh sách override của Agoda, file export ELLIS, ghi chú đối soát, invoice Agoda và xác nhận deduct trên portal để phục vụ audit."
       ]
      }
     ]
@@ -21602,6 +25632,572 @@ window.SOP_PAYLOAD = {
        "每月复盘响应时效表现、Teams升级的合规情况、总数核对以及反复出现的映射失败。发生重大事件或合同变更后,须修订本SOP。"
       ]
      }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Thông tin tài liệu"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Chủ sở hữu",
+        "OP · CT · GSM"
+       ],
+       [
+        "Áp dụng cho",
+        "OP, CT, GSM, SCM và tất cả team xử lý vấn đề mapping phía client/downstream"
+       ],
+       [
+        "Phiên bản",
+        "2.1 — Final"
+       ],
+       [
+        "Ngày hiệu lực",
+        "26 August 2026"
+       ],
+       [
+        "Phân loại",
+        "Chỉ lưu hành nội bộ"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "info",
+      "title": "Nguyên tắc vận hành cốt lõi",
+      "lines": [
+       "Ohmyhotel bảo vệ khách và hotel trước tiên. Việc xác định trách nhiệm và thu hồi chi phí thực hiện sau, dựa trên bằng chứng và SLA/addendum áp dụng với client."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "1. Tổng quan quy trình từ đầu đến cuối"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "Xác minh — OP kiểm tra bằng chứng và booking.",
+       "Xác định trách nhiệm — OMH hay Client/downstream.",
+       "Client CS — thông báo ngay và yêu cầu xử lý.",
+       "GSM PIC — escalate lần hai sau khi hết thời hạn phản hồi.",
+       "Final Notice — bảo lưu quyền thu hồi chi phí; bảo vệ khách.",
+       "Đóng — xác nhận chi phí, việc chỉnh sửa và các future booking."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Nếu Client CS giải quyết được case ngay, đóng ở Bước 3. Nếu không giải quyết được hoặc không phản hồi, chuyển sang escalate GSM."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "2. Phạm vi và phân loại"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Loại",
+       "Tiêu chí",
+       "Quy tắc xử lý"
+      ],
+      "rows": [
+       [
+        "Type 1 Confirmed Wrong Mapping",
+        "Phòng đã confirm ban đầu khác với guest voucher hoặc phòng thực tế được cung cấp",
+        "OP xử lý ngay + CT rà soát nguyên nhân gốc"
+       ],
+       [
+        "Type 2 Potential Mapping",
+        "Future booking có cùng tổ hợp hotel, channel, room type và mapping như Type 1",
+        "OP chủ động kiểm tra trước check-in"
+       ],
+       [
+        "Lỗi do OMH",
+        "Lỗi mapping thủ công hoặc lỗi thiết lập dữ liệu nội bộ của OMH",
+        "Thông báo client ngay; OMH xử lý"
+       ],
+       [
+        "Lỗi do Client",
+        "Lỗi của client, downstream agent hoặc hệ thống downstream",
+        "Client CS → GSM PIC → final notice/xử lý chi phí"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "3. Vai trò và trách nhiệm"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Team",
+       "Trách nhiệm chính"
+      ],
+      "rows": [
+       [
+        "OP",
+        "Kiểm tra booking/voucher, liên hệ Client CS, bảo vệ khách, giải quyết ảnh hưởng tại chỗ, lưu bằng chứng và hồ sơ chi phí"
+       ],
+       [
+        "CT",
+        "Kiểm tra mapping portal/cài đặt nội bộ, điều tra nguyên nhân gốc, yêu cầu chỉnh sửa và xác minh đã hoàn tất"
+       ],
+       [
+        "GSM",
+        "Escalate lên Client PIC, quản lý trao đổi thương mại và trách nhiệm chi phí, quản lý SLA/addendum của client"
+       ],
+       [
+        "SCM",
+        "Giải thích với hotel và hỗ trợ đổi phòng, upgrade hoặc chỗ ở thay thế"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4. Thời gian phản hồi nội bộ"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Mức độ nghiêm trọng",
+       "Tình huống",
+       "Phản hồi thực chất của Client CS",
+       "Escalate lên GSM"
+      ],
+      "rows": [
+       [
+        "Critical",
+        "Khách đang chờ tại hotel",
+        "30 phút",
+        "Ngay sau 30 phút"
+       ],
+       [
+        "Urgent",
+        "Check-in trong vòng 24 giờ",
+        "1 giờ",
+        "Ngay sau 1 giờ"
+       ],
+       [
+        "Normal",
+        "Còn hơn 24 giờ mới check-in",
+        "4 giờ làm việc",
+        "Nếu trong ngày chưa giải quyết được"
+       ],
+       [
+        "Potential",
+        "Future booking có cùng tổ hợp mapping",
+        "1 ngày làm việc",
+        "Ngày làm việc tiếp theo"
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Phản hồi thực chất",
+      "lines": [
+       "Chỉ phản hồi đã tiếp nhận như 'checking' là chưa đủ. Phản hồi phải có ít nhất một trong các nội dung: phòng cuối cùng đã xác nhận, đã thông báo cho khách, chấp thuận chi phí, hoặc thời điểm giải quyết chắc chắn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.1 Thời điểm bắt đầu tính thời gian phản hồi của Client"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thời gian phản hồi bắt đầu tính từ khi OP gửi thông báo đầu tiên đến kênh CS chính thức do Client chỉ định.",
+       "Với case Critical, OP phải gửi ngay booking number, hotel, giờ check-in, điểm sai lệch về phòng và hành động yêu cầu, kể cả khi bằng chứng hỗ trợ chưa đầy đủ; bằng chứng còn lại có thể gửi sau.",
+       "Phản hồi đã tiếp nhận hoặc chỉ ghi 'checking' không được tính là phản hồi thực chất.",
+       "Thời hạn phản hồi là hạn cho phản hồi thực chất, không nhất thiết là phải giải quyết xong hoàn toàn trong cùng khoảng thời gian đó."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.2 Thời gian rà soát nội bộ của CT"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Mức độ nghiêm trọng",
+       "CT rà soát ban đầu",
+       "Ngoài giờ trực của CT"
+      ],
+      "rows": [
+       [
+        "Critical",
+        "Trong vòng 30 phút khi CT đang trực",
+        "OP bảo vệ khách trước; CT ưu tiên xử lý khi bắt đầu ca trực tiếp theo"
+       ],
+       [
+        "Urgent",
+        "Trong vòng 4 giờ",
+        "Ưu tiên xử lý khi bắt đầu ca coverage tiếp theo"
+       ],
+       [
+        "Normal / Potential",
+        "Trong vòng 1 ngày làm việc",
+        "Xử lý vào ngày làm việc tiếp theo"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.3 Quy định khi Client/AGT không phản hồi (No-Response)"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tình huống",
+       "Thời hạn phản hồi ban đầu",
+       "Nếu không phản hồi"
+      ],
+      "rows": [
+       [
+        "Ảnh hưởng đến khách đang lưu trú",
+        "1 giờ",
+        "Escalate GSM ngay lập tức"
+       ],
+       [
+        "Check-in trong vòng 24 giờ",
+        "4 giờ",
+        "Escalate GSM ngay lập tức"
+       ],
+       [
+        "Yêu cầu chỉnh sửa thông thường",
+        "1 ngày làm việc",
+        "CT gửi reminder lần đầu"
+       ],
+       [
+        "Không phản hồi sau reminder",
+        "Thêm 1 ngày làm việc",
+        "GSM escalate lên Client PIC"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.4 GSM escalation qua Teams"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Phân công một GSM PIC chính (Primary) và một GSM PIC dự phòng (Backup) cho từng client, đồng thời duy trì danh sách liên hệ dùng chung và luôn cập nhật.",
+       "Tất cả GSM escalation phải được đăng trên kênh Teams được chỉ định, kèm tên client, số booking, mức độ nghiêm trọng (severity), giờ check-in, thời gian đã trôi qua, hành động cần thực hiện và bằng chứng.",
+       "Nếu GSM PIC chính (Primary) không phản hồi trong vòng 10 phút kể từ thông báo trên Teams, tag GSM PIC dự phòng (Backup) ngay trong cùng bài đăng đó.",
+       "Nếu GSM PIC dự phòng (Backup) không phản hồi trong vòng thêm 10 phút, tag GSM Head.",
+       "Trong khi chờ GSM phản hồi, OP có thể thực hiện hành động bảo vệ khách ở mức tối thiểu cần thiết trong hạn mức phê duyệt áp dụng."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "4.5 CT escalate lên GSM (sau khi đã liên hệ AGT, lỗi mapping chưa được giải quyết)"
+     },
+     {
+      "t": "para",
+      "text": "Nếu lỗi mapping vẫn chưa được giải quyết sau khi CT đã yêu cầu AGT chỉnh sửa, CT escalate lên GSM trong các khung thời gian dưới đây theo mức độ nghiêm trọng."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Mức độ nghiêm trọng",
+       "Tình huống",
+       "Escalate lên GSM sau khi đã liên hệ AGT (chưa giải quyết được)"
+      ],
+      "rows": [
+       [
+        "Critical",
+        "Khách đang chờ",
+        "15 phút"
+       ],
+       [
+        "Urgent",
+        "Check-in trong vòng 24h",
+        "2–4h"
+       ],
+       [
+        "Normal",
+        "Khách đã check-in",
+        "1 ngày"
+       ],
+       [
+        "Cụ thể",
+        "Booking sắp tới trong vòng N ngày",
+        "\"N-1\" ngày"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5. Quy trình xử lý lỗi thuộc về OMH"
+     },
+     {
+      "t": "list",
+      "ordered": true,
+      "items": [
+       "OP hoặc CT xác nhận lỗi, đồng thời xác định bằng chứng và các booking bị ảnh hưởng.",
+       "GSM hoặc người được chỉ định phụ trách thông báo ngay cho client rằng lỗi thuộc về OMH.",
+       "OP và SCM bảo vệ quyền lợi khách và hoạt động của khách sạn bằng cách đổi phòng, upgrade hoặc giải pháp thay thế.",
+       "OMH ứng trước các chi phí cần thiết trong thẩm quyền phê duyệt áp dụng và lưu lại toàn bộ bằng chứng.",
+       "CT chỉnh sửa mapping và kiểm tra việc chỉnh sửa đã có hiệu lực.",
+       "OP kiểm tra các booking tương lai có cùng điều kiện, thông báo kết quả cho client và đóng case."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "tip",
+      "title": "Quy tắc mặc định",
+      "lines": [
+       "Khi đã xác nhận lỗi thuộc về OMH, OMH xử lý ngay mà không chờ client phản hồi."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "5.1 Phê duyệt chi phí khẩn cấp"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Chi phí",
+       "Người phê duyệt",
+       "Case Critical"
+      ],
+      "rows": [
+       [
+        "Tối đa USD 200",
+        "OP Manager",
+        "Được ứng trước; phê duyệt bổ sung trong vòng 1 ngày làm việc"
+       ],
+       [
+        "USD 201–1,000",
+        "OP Director",
+        "Được ứng trước; phê duyệt bổ sung trong vòng 1 ngày làm việc"
+       ],
+       [
+        "Trên USD 1,000",
+        "CEO",
+        "Chỉ được ứng trước ở mức cần thiết; CEO phê duyệt bổ sung trong vòng 1 ngày làm việc"
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Mọi khoản ứng trước phải giới hạn ở mức chi phí tối thiểu cần thiết để ngăn khách hoặc khách sạn bị ảnh hưởng thêm.",
+       "Phải lưu receipt, xác nhận của khách sạn và lịch sử ra quyết định cho mọi khoản chi phí.",
+       "Phê duyệt chi phí nội bộ và việc thu hồi chi phí từ Client là hai quyết định riêng biệt."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6. Quy trình xử lý lỗi thuộc về Client"
+     },
+     {
+      "t": "h",
+      "text": "6.1 Level 1 — Client CS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "OP xác minh số booking, khách sạn, ngày check-in, phòng gốc, guest voucher, phòng được cấp, chi phí phát sinh thêm và bằng chứng.",
+       "OP gửi ngay thông báo bằng văn bản cho Client CS và yêu cầu xác nhận phòng cuối cùng, việc thông báo cho khách và trách nhiệm chi phí.",
+       "Nếu Client CS đưa ra hướng giải quyết thực chất trong thời hạn phản hồi, OP xác nhận hành động phía khách sạn/khách và đóng case."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6.2 Level 2 — GSM escalate lên Client PIC"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nếu Client CS không phản hồi hoặc không giải quyết được trong thời hạn phản hồi, OP escalate nội bộ lên GSM ngay lập tức.",
+       "GSM liên hệ Client PIC và, khi cần, người phụ trách cấp cao hơn.",
+       "GSM yêu cầu xác nhận bằng văn bản về nguyên nhân gốc, phòng cuối cùng, thông báo cho khách, upgrade/phương án thay thế, trách nhiệm chi phí và thời gian giải quyết."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "6.3 Level 3 — Final Notice và hành động ưu tiên khách (Guest-First)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nếu cả Client CS và Client PIC đều không phản hồi, OP gửi thông báo cuối cùng bằng văn bản và copy GSM PIC.",
+       "OP và SCM thực hiện các hành động hợp lý cần thiết để tránh khách hoặc khách sạn bị ảnh hưởng thêm.",
+       "OP ghi nhận các chi phí phát sinh hợp lý, có bằng chứng và claim các chi phí này theo hợp đồng, SLA và addendum áp dụng.",
+       "Trước khi addendum được ký, sử dụng thông báo bảo lưu quyền (reservation-of-rights) thay vì khẳng định trách nhiệm của client đã được xác lập chắc chắn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "7. Quy trình vận hành Type 1 và Type 2"
+     },
+     {
+      "t": "h",
+      "text": "7.1 Type 1 — Confirmed Wrong Mapping (xác nhận mapping sai)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Lấy voucher mà khách thực tế đã nhận từ khách sạn hoặc client.",
+       "So sánh booking OMH, phòng gốc, guest voucher, phòng client đã xác nhận và phòng khách sạn cấp.",
+       "Báo ngay cho Client CS và xác nhận việc thông báo cho khách, phòng cuối cùng và trách nhiệm chi phí phát sinh thêm.",
+       "OP theo sát đến khi ảnh hưởng đến khách được giải quyết, sau đó bàn giao việc rà soát nguyên nhân gốc cho CT."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "7.2 Type 2 — Potential Mapping (mapping có khả năng sai)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Xác định các booking tương lai có cùng tổ hợp khách sạn, channel, room type và mapping như Type 1.",
+       "Xác nhận room type cuối cùng mà client hoặc downstream agent cung cấp cho khách đối với từng booking.",
+       "Chuyển ngay bất kỳ trường hợp nào xác nhận bị lệch sang Type 1 và theo dõi các case rủi ro cao cho đến khi check-in."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "7.3 Trích xuất đầy đủ và đối chiếu các booking bị ảnh hưởng"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Ngay sau khi một case Type 1 được xác nhận, OP phải trích xuất từ hệ thống toàn bộ booking có cùng tổ hợp khách sạn, channel, room type và mapping.",
+       "Tập dữ liệu phải bao gồm cả các booking tương lai và các booking đã qua ngày check-in tính đến ngày rà soát.",
+       "Phân loại mọi booking thành: đã cancel, đã gửi yêu cầu kiểm tra, client đã phản hồi xong, sắp đến ngày check-in, đã qua ngày check-in, chưa gửi, hoặc đang điều tra.",
+       "Đối chiếu tổng của tất cả các nhóm trạng thái với tổng số booking trích xuất từ hệ thống. Không được để booking nào chưa phân loại.",
+       "Trước khi gửi, đối chiếu dữ liệu từ hệ thống nguồn với danh sách gửi đi; sau khi gửi, kiểm tra số lượng thực tế đã gửi và đã nhận.",
+       "Một OP reviewer thứ hai hoặc OP Manager phải kiểm tra tổng số lượng, lý do loại trừ và kết quả gửi.",
+       "Chỉ đóng task khi số booking chưa phân loại, chưa gửi và chưa xử lý đều bằng 0."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Kiểm soát bắt buộc khi đóng case",
+      "lines": [
+       "Tổng số booking từ hệ thống = đã cancel + đã gửi + đã phản hồi xong + sắp đến ngày check-in + đã qua ngày check-in + đang điều tra. Mỗi booking phải có người phụ trách, trạng thái và thời điểm cập nhật gần nhất."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "7.4 Booking đã qua ngày check-in hoặc được phát hiện hồi tố"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Không loại trừ hoặc đóng một booking chỉ vì đã qua ngày check-in.",
+       "OP phải xác nhận lại (hồi tố) phòng thực tế đã cấp và khách có được thông báo hay không, dựa trên hồ sơ của Client, khách sạn, CS nội bộ, booking và API.",
+       "Rà soát xem khách có ở phòng hoặc khách sạn khác hay không, và có phát sinh complaint, refund, compensation, surcharge, chênh lệch settlement hoặc claim từ Client hay không.",
+       "Nếu xác nhận có sai lệch hoặc ảnh hưởng thực tế, chuyển case thành incident Type 1 hồi tố và áp dụng quy trình về chi phí, trách nhiệm và hành động khắc phục.",
+       "Ngay cả khi không phát hiện ảnh hưởng, vẫn phải ghi lại nguyên nhân bỏ sót, phạm vi booking bị ảnh hưởng, người phụ trách và biện pháp phòng ngừa.",
+       "Chia sẻ kết quả rà soát hồi tố và nội dung dự kiến trao đổi với Client cho GSM, CT và SCM."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "8. Bằng chứng bắt buộc và tiêu chí đóng case"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Bằng chứng bắt buộc",
+       "Tiêu chí đóng case"
+      ],
+      "rows": [
+       [
+        "Chi tiết booking OMH và phòng gốc",
+        "Ảnh hưởng đến khách/khách sạn đã được giải quyết"
+       ],
+       [
+        "Thông tin voucher/phòng mà khách thực tế đã nhận",
+        "Đã xác nhận phòng cuối cùng và việc thông báo cho khách"
+       ],
+       [
+        "Xác nhận của khách sạn và ghi nhận xử lý tại chỗ",
+        "Đã ghi nhận trách nhiệm chi phí hoặc bảo lưu quyền"
+       ],
+       [
+        "Lịch sử trao đổi với Client CS/PIC",
+        "CT đã hoàn tất chỉnh sửa và kiểm tra"
+       ],
+       [
+        "Receipt của upgrade, khách sạn thay thế hoặc di chuyển",
+        "Đã rà soát các booking tương lai có cùng điều kiện"
+       ],
+       [
+        "File trích xuất hệ thống, danh sách gửi đi và lịch sử gửi",
+        "Số lượng đã đối chiếu khớp, đã hoàn tất review lần hai và số booking chưa xử lý bằng 0"
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "8.1 Khi không lấy được Guest Voucher"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thu thập bằng chứng thay thế tốt nhất có thể: booking confirmation của Client, xác nhận bằng văn bản hoặc hồ sơ PMS của khách sạn, email/ảnh chụp màn hình app của khách, API logs, hoặc trao đổi với Client CS.",
+       "Việc không có voucher không được làm chậm trễ các hành động cần thiết để bảo vệ khách.",
+       "Phân loại case là Suspected Mapping Issue cho đến khi có đủ bằng chứng thay thế hoặc Client thừa nhận trách nhiệm.",
+       "Không kết luận trách nhiệm chi phí của Client khi case vẫn ở trạng thái Suspected; CT tiếp tục điều tra kỹ thuật."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "9. Mẫu nội dung Final Notice chuẩn"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "Tiếng Anh",
+      "lines": [
+       "Case này có vẻ thuộc trách nhiệm của Client hoặc downstream agent của Client, và chưa nhận được phản hồi thực chất nào trong thời hạn phản hồi yêu cầu. Để ngăn khách và khách sạn bị ảnh hưởng thêm, Ohmyhotel sẽ tiến hành các hành động hợp lý cần thiết. Ohmyhotel bảo lưu quyền thu hồi các chi phí phát sinh có bằng chứng, theo thỏa thuận, SLA và addendum áp dụng."
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "한국어",
+      "lines": [
+       "본 건은 고객사 또는 하위 에이전트 측 맵핑 오류로 판단되며, 정해진 시간 내 실질적인 회신을 받지 못했습니다. 고객과 호텔의 추가 피해를 방지하기 위해 Ohmyhotel이 필요한 합리적 조치를 우선 진행합니다. 이에 따라 발생하는 증빙 가능한 추가 비용에 대한 청구 권리를 유보하며, 적용 가능한 계약·SLA·부속합의서에 따라 후속 처리하겠습니다."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "10. Quản trị (Governance)"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "SOP này quy định việc xử lý nội bộ. Nghĩa vụ phản hồi với client và việc phân bổ chi phí phải được quy định trong một Mapping Error Handling SLA Addendum riêng.",
+       "OP chịu trách nhiệm xử lý case; CT chịu trách nhiệm chỉnh sửa; GSM chịu trách nhiệm escalation với client và addendum với bên ngoài; SCM chịu trách nhiệm phối hợp với khách sạn.",
+       "Hàng tháng rà soát kết quả đáp ứng thời gian phản hồi, việc tuân thủ escalation qua Teams, đối chiếu số lượng booking và các lỗi mapping lặp lại. Cập nhật SOP này sau mỗi incident nghiêm trọng hoặc khi hợp đồng thay đổi."
+      ]
+     }
     ]
    },
    "revised": "26-Aug-2026"
@@ -22205,6 +26801,148 @@ window.SOP_PAYLOAD = {
        "务必先查看跟进文件,以避免重复处理任务。",
        "关房是优先任务——应先于日常工作处理,以避免损失和赔偿。",
        "每一项关房在关闭案例前,都必须由第二位成员进行双重核查。"
+      ]
+     }
+    ],
+    "vi": [
+     {
+      "t": "h",
+      "text": "Phạm vi"
+     },
+     {
+      "t": "kv",
+      "title": "",
+      "rows": [
+       [
+        "Khách sạn VN, TH",
+        "VNOP hỗ trợ ngoài giờ làm việc, ngày lễ và cuối tuần."
+       ],
+       [
+        "Khách sạn SG, HK, TW",
+        "VNOP là team phụ trách chính."
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "v": "warn",
+      "title": "Nguyên tắc chính",
+      "lines": [
+       "Task Stop Sell phải được ưu tiên xử lý để tránh mọi loss hoặc compensation.",
+       "Bắt buộc phải có bước double check để tránh bỏ sót."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Quy trình"
+     },
+     {
+      "t": "h",
+      "text": "Bước 1 – Nhận yêu cầu"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Nhận email hoặc tin nhắn Stop Sell từ khách sạn / SCM.",
+       "Ghi nhận vào follow-up file để tránh trùng task."
+      ]
+     },
+     {
+      "t": "para",
+      "text": "Các cột cần điền trong follow-up file: Country (ví dụ SG), Channel, OMH hotel name, PIC, RQ Via (ví dụ EMAIL), Request type (STOPSELL), Status, Issue (ví dụ SS)."
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Cột RQ Via trong follow-up file phải được cập nhật chính xác, để khi có vấn đề phát sinh có thể dễ dàng truy ra nguyên nhân gốc."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 2 – Thực hiện Stop Sell trên ELLIS"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Thực hiện Stop Sell trên ELLIS đúng như khách sạn yêu cầu (khách sạn, room type và ngày).",
+       "Ví dụ: email khách sạn yêu cầu close out \"All Room Type\" cho một số khoảng ngày và \"Twin Rooms\" cho các ngày khác — áp dụng riêng từng room type và từng khoảng ngày trên màn hình Rate & Allotment.",
+       "Nếu yêu cầu Stop Sell có file đính kèm, phải áp dụng TẤT CẢ các file đính kèm, không chỉ nội dung khách sạn viết.",
+       "Nếu tên đầy đủ của khách sạn không hiển thị trên Rate and ALM, search bằng tên rút gọn của khách sạn."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 3 – Reply khách sạn"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi thực hiện Stop Sell trên ELLIS, reply email của khách sạn để xác nhận đã nhận được yêu cầu và đã áp dụng đầy đủ trên ELLIS."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Bước 4 – Double check và đóng case"
+     },
+     {
+      "t": "list",
+      "ordered": false,
+      "items": [
+       "Sau khi hoàn tất task Stop Sell, một thành viên khác trong team phải double check trên ELLIS.",
+       "Điền tên thành viên double check vào follow-up file.",
+       "Đóng case (Status = CLOSED) khi double check xong."
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Trường hợp đặc biệt"
+     },
+     {
+      "t": "table",
+      "head": [
+       "Tình huống",
+       "Cách xử lý"
+      ],
+      "rows": [
+       [
+        "Status khách sạn là Pending (khách sạn đã tự cập nhật ALM trên ELLIS)",
+        "Vẫn thực hiện Stop Sell. Việc này tránh để khách sạn sau đó bị mở bán lại với allotment sai, đồng thời giữ ALM chính xác, nên không cần check lại Stop Sell nữa."
+       ],
+       [
+        "Khách sạn dùng CMS nhưng vẫn gửi email Stop Sell",
+        "Reply thông báo cho khách sạn rằng họ cần thực hiện Stop Sell ở phía CMS."
+       ],
+       [
+        "Khách sạn chưa có ALM trên ELLIS từ trước",
+        "VNOP không thể thực hiện Stop Sell kể cả khi khách sạn gửi yêu cầu. Team SCM phải thông báo cho VNOP khi ALM mới được tạo trên ELLIS; sau đó VNOP kiểm tra và áp dụng email Stop Sell mới nhất."
+       ],
+       [
+        "Yêu cầu có file đính kèm",
+        "Áp dụng tất cả các file đính kèm, không chỉ nội dung khách sạn viết."
+       ],
+       [
+        "Tên đầy đủ của khách sạn không hiển thị trên Rate and ALM",
+        "Check bằng tên rút gọn của khách sạn."
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": "Lưu ý"
+     },
+     {
+      "t": "callout",
+      "v": "note",
+      "title": "",
+      "lines": [
+       "Luôn check follow-up file trước để tránh trùng task.",
+       "Stop Sell là task ưu tiên — xử lý trước các công việc thường ngày để tránh loss và compensation.",
+       "Mọi Stop Sell phải được thành viên thứ hai double check trước khi đóng case."
       ]
      }
     ]
